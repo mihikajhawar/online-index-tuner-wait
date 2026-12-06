@@ -1,0 +1,622 @@
+[main] n=100000 seed=0 bp=0.3 noisy        Oracle                                     cum=   6202.0 ms churn=  1 delay=nan
+[main] n=100000 seed=0 bp=0.3 noisy        Immediate                                  cum=   7448.7 ms churn= 31 delay=nan
+[main] n=100000 seed=0 bp=0.3 noisy        CostAmortized(b=1.0)                       cum=   8080.2 ms churn= 31 delay=nan
+[main] n=100000 seed=0 bp=0.3 noisy        Sustained(k=3,d=0.2)                       cum=   6430.5 ms churn=  1 delay=nan
+[main] n=100000 seed=0 bp=0.3 noisy        Fixed                                      cum=   5648.3 ms churn=  1 delay=nan
+[main] n=100000 seed=0 bp=0.3 noisy        NoIndex                                    cum=  10065.2 ms churn=  0 delay=nan
+[main] n=100000 seed=0 bp=0.3 noisy_drift  Oracle                                     cum=   5469.3 ms churn=  3 delay=0
+[main] n=100000 seed=0 bp=0.3 noisy_drift  Immediate                                  cum=   6642.5 ms churn= 29 delay=1
+[main] n=100000 seed=0 bp=0.3 noisy_drift  CostAmortized(b=1.0)                       cum=   6532.0 ms churn= 29 delay=1
+[main] n=100000 seed=0 bp=0.3 noisy_drift  Sustained(k=3,d=0.2)                       cum=   5428.3 ms churn=  3 delay=8
+[main] n=100000 seed=0 bp=0.3 noisy_drift  Fixed                                      cum=   6110.4 ms churn=  1 delay=20
+[main] n=100000 seed=0 bp=0.3 noisy_drift  NoIndex                                    cum=  10674.9 ms churn=  0 delay=20
+[main] n=100000 seed=1 bp=0.3 noisy        NoIndex                                    cum=  10275.2 ms churn=  0 delay=nan
+[main] n=100000 seed=1 bp=0.3 noisy        Oracle                                     cum=   5015.8 ms churn=  1 delay=nan
+[main] n=100000 seed=1 bp=0.3 noisy        Immediate                                  cum=   6768.4 ms churn= 27 delay=nan
+[main] n=100000 seed=1 bp=0.3 noisy        Sustained(k=3,d=0.2)                       cum=   5265.9 ms churn=  1 delay=nan
+[main] n=100000 seed=1 bp=0.3 noisy        CostAmortized(b=1.0)                       cum=   6915.0 ms churn= 27 delay=nan
+[main] n=100000 seed=1 bp=0.3 noisy        Fixed                                      cum=   4822.4 ms churn=  1 delay=nan
+[main] n=100000 seed=1 bp=0.3 noisy_drift  NoIndex                                    cum=  10588.5 ms churn=  0 delay=20
+[main] n=100000 seed=1 bp=0.3 noisy_drift  Oracle                                     cum=   6121.8 ms churn=  3 delay=0
+[main] n=100000 seed=1 bp=0.3 noisy_drift  Immediate                                  cum=   6948.4 ms churn= 33 delay=1
+[main] n=100000 seed=1 bp=0.3 noisy_drift  Sustained(k=3,d=0.2)                       cum=   6164.0 ms churn=  3 delay=13
+[main] n=100000 seed=1 bp=0.3 noisy_drift  CostAmortized(b=1.0)                       cum=   7091.7 ms churn= 33 delay=1
+[main] n=100000 seed=1 bp=0.3 noisy_drift  Fixed                                      cum=   6906.8 ms churn=  1 delay=20
+[main] n=100000 seed=2 bp=0.3 noisy        CostAmortized(b=1.0)                       cum=   8342.5 ms churn= 41 delay=nan
+[main] n=100000 seed=2 bp=0.3 noisy        Fixed                                      cum=   6143.7 ms churn=  1 delay=nan
+[main] n=100000 seed=2 bp=0.3 noisy        Sustained(k=3,d=0.2)                       cum=   5793.4 ms churn=  1 delay=nan
+[main] n=100000 seed=2 bp=0.3 noisy        Oracle                                     cum=   6028.3 ms churn=  1 delay=nan
+[main] n=100000 seed=2 bp=0.3 noisy        Immediate                                  cum=   8207.4 ms churn= 41 delay=nan
+[main] n=100000 seed=2 bp=0.3 noisy        NoIndex                                    cum=  10203.4 ms churn=  0 delay=nan
+[main] n=100000 seed=2 bp=0.3 noisy_drift  CostAmortized(b=1.0)                       cum=   7287.6 ms churn= 37 delay=1
+[main] n=100000 seed=2 bp=0.3 noisy_drift  Fixed                                      cum=   7311.0 ms churn=  1 delay=20
+[main] n=100000 seed=2 bp=0.3 noisy_drift  Sustained(k=3,d=0.2)                       cum=   6505.9 ms churn=  3 delay=8
+[main] n=100000 seed=2 bp=0.3 noisy_drift  Oracle                                     cum=   5809.4 ms churn=  3 delay=0
+[main] n=100000 seed=2 bp=0.3 noisy_drift  Immediate                                  cum=   7793.5 ms churn= 37 delay=1
+[main] n=100000 seed=2 bp=0.3 noisy_drift  NoIndex                                    cum=  10588.3 ms churn=  0 delay=20
+[main] n=100000 seed=3 bp=0.3 noisy        CostAmortized(b=1.0)                       cum=   8621.2 ms churn= 47 delay=nan
+[main] n=100000 seed=3 bp=0.3 noisy        Fixed                                      cum=   6984.0 ms churn=  1 delay=nan
+[main] n=100000 seed=3 bp=0.3 noisy        NoIndex                                    cum=  11180.6 ms churn=  0 delay=nan
+[main] n=100000 seed=3 bp=0.3 noisy        Sustained(k=3,d=0.2)                       cum=   6624.5 ms churn=  1 delay=nan
+[main] n=100000 seed=3 bp=0.3 noisy        Oracle                                     cum=   6696.3 ms churn=  1 delay=nan
+[main] n=100000 seed=3 bp=0.3 noisy        Immediate                                  cum=   8655.5 ms churn= 47 delay=nan
+[main] n=100000 seed=3 bp=0.3 noisy_drift  CostAmortized(b=1.0)                       cum=   6154.3 ms churn= 25 delay=1
+[main] n=100000 seed=3 bp=0.3 noisy_drift  Fixed                                      cum=   6506.6 ms churn=  1 delay=20
+[main] n=100000 seed=3 bp=0.3 noisy_drift  NoIndex                                    cum=  10199.2 ms churn=  0 delay=20
+[main] n=100000 seed=3 bp=0.3 noisy_drift  Sustained(k=3,d=0.2)                       cum=   5530.5 ms churn=  3 delay=3
+[main] n=100000 seed=3 bp=0.3 noisy_drift  Oracle                                     cum=   5290.6 ms churn=  3 delay=0
+[main] n=100000 seed=3 bp=0.3 noisy_drift  Immediate                                  cum=   6826.4 ms churn= 25 delay=1
+[main] n=100000 seed=4 bp=0.3 noisy        Oracle                                     cum=   4537.0 ms churn=  1 delay=nan
+[main] n=100000 seed=4 bp=0.3 noisy        Sustained(k=3,d=0.2)                       cum=   4336.8 ms churn=  1 delay=nan
+[main] n=100000 seed=4 bp=0.3 noisy        CostAmortized(b=1.0)                       cum=   5243.2 ms churn= 13 delay=nan
+[main] n=100000 seed=4 bp=0.3 noisy        NoIndex                                    cum=  12165.9 ms churn=  0 delay=nan
+[main] n=100000 seed=4 bp=0.3 noisy        Immediate                                  cum=   5687.8 ms churn= 13 delay=nan
+[main] n=100000 seed=4 bp=0.3 noisy        Fixed                                      cum=   5674.8 ms churn=  1 delay=nan
+[main] n=100000 seed=4 bp=0.3 noisy_drift  Oracle                                     cum=   5666.7 ms churn=  3 delay=0
+[main] n=100000 seed=4 bp=0.3 noisy_drift  Sustained(k=3,d=0.2)                       cum=   6352.3 ms churn=  3 delay=7
+[main] n=100000 seed=4 bp=0.3 noisy_drift  CostAmortized(b=1.0)                       cum=   8830.9 ms churn= 39 delay=3
+[main] n=100000 seed=4 bp=0.3 noisy_drift  NoIndex                                    cum=  10742.5 ms churn=  0 delay=20
+[main] n=100000 seed=4 bp=0.3 noisy_drift  Immediate                                  cum=   8909.1 ms churn= 39 delay=3
+[main] n=100000 seed=4 bp=0.3 noisy_drift  Fixed                                      cum=   8576.4 ms churn=  1 delay=20
+[main] n=100000 seed=5 bp=0.3 noisy        Immediate                                  cum=   7801.9 ms churn= 33 delay=nan
+[main] n=100000 seed=5 bp=0.3 noisy        Oracle                                     cum=   5521.4 ms churn=  1 delay=nan
+[main] n=100000 seed=5 bp=0.3 noisy        CostAmortized(b=1.0)                       cum=   8607.6 ms churn= 33 delay=nan
+[main] n=100000 seed=5 bp=0.3 noisy        Sustained(k=3,d=0.2)                       cum=   6496.7 ms churn=  1 delay=nan
+[main] n=100000 seed=5 bp=0.3 noisy        NoIndex                                    cum=  11471.5 ms churn=  0 delay=nan
+[main] n=100000 seed=5 bp=0.3 noisy        Fixed                                      cum=   6862.2 ms churn=  1 delay=nan
+[main] n=100000 seed=5 bp=0.3 noisy_drift  Immediate                                  cum=   7702.4 ms churn= 27 delay=3
+[main] n=100000 seed=5 bp=0.3 noisy_drift  Oracle                                     cum=   5879.8 ms churn=  3 delay=0
+[main] n=100000 seed=5 bp=0.3 noisy_drift  CostAmortized(b=1.0)                       cum=   7103.7 ms churn= 27 delay=3
+[main] n=100000 seed=5 bp=0.3 noisy_drift  Sustained(k=3,d=0.2)                       cum=   5588.6 ms churn=  3 delay=8
+[main] n=100000 seed=5 bp=0.3 noisy_drift  NoIndex                                    cum=  10872.0 ms churn=  0 delay=20
+[main] n=100000 seed=5 bp=0.3 noisy_drift  Fixed                                      cum=   7799.7 ms churn=  1 delay=20
+[main] n=100000 seed=6 bp=0.3 noisy        CostAmortized(b=1.0)                       cum=   8592.3 ms churn= 39 delay=nan
+[main] n=100000 seed=6 bp=0.3 noisy        Fixed                                      cum=   6028.3 ms churn=  1 delay=nan
+[main] n=100000 seed=6 bp=0.3 noisy        NoIndex                                    cum=  10720.1 ms churn=  0 delay=nan
+[main] n=100000 seed=6 bp=0.3 noisy        Sustained(k=3,d=0.2)                       cum=   6477.1 ms churn=  1 delay=nan
+[main] n=100000 seed=6 bp=0.3 noisy        Oracle                                     cum=   6475.3 ms churn=  1 delay=nan
+[main] n=100000 seed=6 bp=0.3 noisy        Immediate                                  cum=   8077.8 ms churn= 39 delay=nan
+[main] n=100000 seed=6 bp=0.3 noisy_drift  CostAmortized(b=1.0)                       cum=   6321.4 ms churn= 23 delay=1
+[main] n=100000 seed=6 bp=0.3 noisy_drift  Fixed                                      cum=   7819.2 ms churn=  1 delay=20
+[main] n=100000 seed=6 bp=0.3 noisy_drift  NoIndex                                    cum=  11019.9 ms churn=  0 delay=20
+[main] n=100000 seed=6 bp=0.3 noisy_drift  Sustained(k=3,d=0.2)                       cum=   5356.4 ms churn=  3 delay=3
+[main] n=100000 seed=6 bp=0.3 noisy_drift  Oracle                                     cum=   4727.7 ms churn=  3 delay=0
+[main] n=100000 seed=6 bp=0.3 noisy_drift  Immediate                                  cum=   6475.4 ms churn= 23 delay=1
+[main] n=100000 seed=7 bp=0.3 noisy        Immediate                                  cum=   6462.2 ms churn= 29 delay=nan
+[main] n=100000 seed=7 bp=0.3 noisy        Fixed                                      cum=   5453.6 ms churn=  1 delay=nan
+[main] n=100000 seed=7 bp=0.3 noisy        NoIndex                                    cum=  12284.7 ms churn=  0 delay=nan
+[main] n=100000 seed=7 bp=0.3 noisy        CostAmortized(b=1.0)                       cum=   7289.8 ms churn= 29 delay=nan
+[main] n=100000 seed=7 bp=0.3 noisy        Sustained(k=3,d=0.2)                       cum=   5397.3 ms churn=  1 delay=nan
+[main] n=100000 seed=7 bp=0.3 noisy        Oracle                                     cum=   5971.7 ms churn=  1 delay=nan
+[main] n=100000 seed=7 bp=0.3 noisy_drift  Immediate                                  cum=   7861.6 ms churn= 37 delay=3
+[main] n=100000 seed=7 bp=0.3 noisy_drift  Fixed                                      cum=   7419.8 ms churn=  1 delay=20
+[main] n=100000 seed=7 bp=0.3 noisy_drift  NoIndex                                    cum=  11047.4 ms churn=  0 delay=20
+[main] n=100000 seed=7 bp=0.3 noisy_drift  CostAmortized(b=1.0)                       cum=   8565.8 ms churn= 37 delay=3
+[main] n=100000 seed=7 bp=0.3 noisy_drift  Sustained(k=3,d=0.2)                       cum=   7660.3 ms churn=  3 delay=18
+[main] n=100000 seed=7 bp=0.3 noisy_drift  Oracle                                     cum=   5822.8 ms churn=  3 delay=0
+[main] n=100000 seed=8 bp=0.3 noisy        NoIndex                                    cum=  11117.9 ms churn=  0 delay=nan
+[main] n=100000 seed=8 bp=0.3 noisy        Fixed                                      cum=   6071.4 ms churn=  1 delay=nan
+[main] n=100000 seed=8 bp=0.3 noisy        CostAmortized(b=1.0)                       cum=   8751.4 ms churn= 37 delay=nan
+[main] n=100000 seed=8 bp=0.3 noisy        Oracle                                     cum=   6133.0 ms churn=  1 delay=nan
+[main] n=100000 seed=8 bp=0.3 noisy        Immediate                                  cum=   8458.2 ms churn= 37 delay=nan
+[main] n=100000 seed=8 bp=0.3 noisy        Sustained(k=3,d=0.2)                       cum=   5717.5 ms churn=  1 delay=nan
+[main] n=100000 seed=8 bp=0.3 noisy_drift  NoIndex                                    cum=  10826.2 ms churn=  0 delay=20
+[main] n=100000 seed=8 bp=0.3 noisy_drift  Fixed                                      cum=   7764.4 ms churn=  1 delay=20
+[main] n=100000 seed=8 bp=0.3 noisy_drift  CostAmortized(b=1.0)                       cum=   7066.4 ms churn= 27 delay=1
+[main] n=100000 seed=8 bp=0.3 noisy_drift  Oracle                                     cum=   5296.9 ms churn=  3 delay=0
+[main] n=100000 seed=8 bp=0.3 noisy_drift  Immediate                                  cum=   7033.2 ms churn= 27 delay=1
+[main] n=100000 seed=8 bp=0.3 noisy_drift  Sustained(k=3,d=0.2)                       cum=   6025.0 ms churn=  3 delay=5
+[main] n=100000 seed=9 bp=0.3 noisy        CostAmortized(b=1.0)                       cum=   7019.5 ms churn= 29 delay=nan
+[main] n=100000 seed=9 bp=0.3 noisy        Fixed                                      cum=   5729.5 ms churn=  1 delay=nan
+[main] n=100000 seed=9 bp=0.3 noisy        Immediate                                  cum=   7624.8 ms churn= 29 delay=nan
+[main] n=100000 seed=9 bp=0.3 noisy        Sustained(k=3,d=0.2)                       cum=   5328.7 ms churn=  1 delay=nan
+[main] n=100000 seed=9 bp=0.3 noisy        NoIndex                                    cum=  11080.2 ms churn=  0 delay=nan
+[main] n=100000 seed=9 bp=0.3 noisy        Oracle                                     cum=   4801.6 ms churn=  1 delay=nan
+[main] n=100000 seed=9 bp=0.3 noisy_drift  CostAmortized(b=1.0)                       cum=   6265.4 ms churn= 23 delay=1
+[main] n=100000 seed=9 bp=0.3 noisy_drift  Fixed                                      cum=   7318.8 ms churn=  1 delay=20
+[main] n=100000 seed=9 bp=0.3 noisy_drift  Immediate                                  cum=   6655.5 ms churn= 23 delay=1
+[main] n=100000 seed=9 bp=0.3 noisy_drift  Sustained(k=3,d=0.2)                       cum=   5071.4 ms churn=  3 delay=3
+[main] n=100000 seed=9 bp=0.3 noisy_drift  NoIndex                                    cum=  10855.8 ms churn=  0 delay=20
+[main] n=100000 seed=9 bp=0.3 noisy_drift  Oracle                                     cum=   5202.6 ms churn=  3 delay=0
+phase main finished in 889 s
+[ablation] n=100000 seed=0 bp=0.3 abrupt       Sustained(k=2,d=0.2)                       cum=   3815.6 ms churn=  3 delay=2
+[ablation] n=100000 seed=0 bp=0.3 abrupt       CostAmortized(b=8.0)                       cum=   4554.5 ms churn=  3 delay=5
+[ablation] n=100000 seed=0 bp=0.3 abrupt       CostAmortized(b=16.0)                      cum=   5135.2 ms churn=  3 delay=9
+[ablation] n=100000 seed=0 bp=0.3 abrupt       Sustained(k=6,d=0.2)                       cum=   4978.3 ms churn=  3 delay=6
+[ablation] n=100000 seed=0 bp=0.3 abrupt       CostAmortized: no build cost (b=0)         cum=   3618.8 ms churn=  3 delay=1
+[ablation] n=100000 seed=0 bp=0.3 abrupt       CostAmortized(b=4.0)                       cum=   4147.2 ms churn=  3 delay=3
+[ablation] n=100000 seed=0 bp=0.3 abrupt       Sustained(k=3,d=0.4)                       cum=   4455.8 ms churn=  3 delay=3
+[ablation] n=100000 seed=0 bp=0.3 abrupt       Sustained(k=4,d=0.2)                       cum=   4522.2 ms churn=  3 delay=4
+[ablation] n=100000 seed=0 bp=0.3 abrupt       Sustained: no margin (k=3,d=0)             cum=   4559.6 ms churn=  3 delay=3
+[ablation] n=100000 seed=0 bp=0.3 abrupt       Sustained: no persistence (k=1,d=0.2)      cum=   4114.3 ms churn=  3 delay=1
+[ablation] n=100000 seed=0 bp=0.3 gradual      Sustained(k=2,d=0.2)                       cum=   4585.3 ms churn=  3 delay=6
+[ablation] n=100000 seed=0 bp=0.3 gradual      CostAmortized(b=8.0)                       cum=   4780.3 ms churn=  3 delay=9
+[ablation] n=100000 seed=0 bp=0.3 gradual      CostAmortized(b=16.0)                      cum=   6139.6 ms churn=  3 delay=14
+[ablation] n=100000 seed=0 bp=0.3 gradual      Sustained(k=6,d=0.2)                       cum=   4924.0 ms churn=  3 delay=10
+[ablation] n=100000 seed=0 bp=0.3 gradual      CostAmortized: no build cost (b=0)         cum=   3999.1 ms churn=  3 delay=0
+[ablation] n=100000 seed=0 bp=0.3 gradual      CostAmortized(b=4.0)                       cum=   4447.5 ms churn=  3 delay=6
+[ablation] n=100000 seed=0 bp=0.3 gradual      Sustained(k=3,d=0.4)                       cum=   5026.6 ms churn=  3 delay=10
+[ablation] n=100000 seed=0 bp=0.3 gradual      Sustained(k=4,d=0.2)                       cum=   4413.1 ms churn=  3 delay=8
+[ablation] n=100000 seed=0 bp=0.3 gradual      Sustained: no margin (k=3,d=0)             cum=   4066.3 ms churn=  3 delay=2
+[ablation] n=100000 seed=0 bp=0.3 gradual      Sustained: no persistence (k=1,d=0.2)      cum=   4235.8 ms churn=  3 delay=3
+[ablation] n=100000 seed=0 bp=0.3 noisy        Sustained(k=2,d=0.2)                       cum=   8543.8 ms churn= 19 delay=nan
+[ablation] n=100000 seed=0 bp=0.3 noisy        CostAmortized(b=8.0)                       cum=   5863.0 ms churn=  1 delay=nan
+[ablation] n=100000 seed=0 bp=0.3 noisy        CostAmortized(b=16.0)                      cum=   5955.2 ms churn=  1 delay=nan
+[ablation] n=100000 seed=0 bp=0.3 noisy        Sustained(k=6,d=0.2)                       cum=   5836.8 ms churn=  1 delay=nan
+[ablation] n=100000 seed=0 bp=0.3 noisy        CostAmortized: no build cost (b=0)         cum=   7663.1 ms churn= 31 delay=nan
+[ablation] n=100000 seed=0 bp=0.3 noisy        CostAmortized(b=4.0)                       cum=   7052.4 ms churn=  9 delay=nan
+[ablation] n=100000 seed=0 bp=0.3 noisy        Sustained(k=3,d=0.4)                       cum=   5788.2 ms churn=  1 delay=nan
+[ablation] n=100000 seed=0 bp=0.3 noisy        Sustained(k=4,d=0.2)                       cum=   5409.4 ms churn=  1 delay=nan
+[ablation] n=100000 seed=0 bp=0.3 noisy        Sustained: no margin (k=3,d=0)             cum=   6324.1 ms churn=  1 delay=nan
+[ablation] n=100000 seed=0 bp=0.3 noisy        Sustained: no persistence (k=1,d=0.2)      cum=   6927.9 ms churn= 31 delay=nan
+[ablation] n=100000 seed=0 bp=0.3 noisy_drift  Sustained(k=2,d=0.2)                       cum=   6446.1 ms churn= 11 delay=7
+[ablation] n=100000 seed=0 bp=0.3 noisy_drift  CostAmortized(b=8.0)                       cum=   5523.8 ms churn=  3 delay=8
+[ablation] n=100000 seed=0 bp=0.3 noisy_drift  CostAmortized(b=16.0)                      cum=   6165.6 ms churn=  3 delay=16
+[ablation] n=100000 seed=0 bp=0.3 noisy_drift  Sustained(k=6,d=0.2)                       cum=   6070.8 ms churn=  3 delay=11
+[ablation] n=100000 seed=0 bp=0.3 noisy_drift  CostAmortized: no build cost (b=0)         cum=   6676.6 ms churn= 29 delay=1
+[ablation] n=100000 seed=0 bp=0.3 noisy_drift  CostAmortized(b=4.0)                       cum=   6240.0 ms churn= 11 delay=7
+[ablation] n=100000 seed=0 bp=0.3 noisy_drift  Sustained(k=3,d=0.4)                       cum=   5077.0 ms churn=  3 delay=8
+[ablation] n=100000 seed=0 bp=0.3 noisy_drift  Sustained(k=4,d=0.2)                       cum=   5559.2 ms churn=  3 delay=9
+[ablation] n=100000 seed=0 bp=0.3 noisy_drift  Sustained: no margin (k=3,d=0)             cum=   5683.6 ms churn=  3 delay=8
+[ablation] n=100000 seed=0 bp=0.3 noisy_drift  Sustained: no persistence (k=1,d=0.2)      cum=   6802.5 ms churn= 29 delay=1
+[ablation] n=100000 seed=0 bp=0.3 noisy_drift_chained Sustained(k=2,d=0.2)                       cum=   6540.3 ms churn= 13 delay=0
+[ablation] n=100000 seed=0 bp=0.3 noisy_drift_chained CostAmortized(b=8.0)                       cum=   6127.1 ms churn=  3 delay=4
+[ablation] n=100000 seed=0 bp=0.3 noisy_drift_chained CostAmortized(b=16.0)                      cum=   6795.0 ms churn=  3 delay=12
+[ablation] n=100000 seed=0 bp=0.3 noisy_drift_chained Sustained(k=6,d=0.2)                       cum=   6850.9 ms churn=  3 delay=7
+[ablation] n=100000 seed=0 bp=0.3 noisy_drift_chained CostAmortized: no build cost (b=0)         cum=   7177.4 ms churn= 29 delay=0
+[ablation] n=100000 seed=0 bp=0.3 noisy_drift_chained CostAmortized(b=4.0)                       cum=   6961.1 ms churn= 13 delay=2
+[ablation] n=100000 seed=0 bp=0.3 noisy_drift_chained Sustained(k=3,d=0.4)                       cum=   6363.7 ms churn=  5 delay=4
+[ablation] n=100000 seed=0 bp=0.3 noisy_drift_chained Sustained(k=4,d=0.2)                       cum=   6706.3 ms churn=  3 delay=5
+[ablation] n=100000 seed=0 bp=0.3 noisy_drift_chained Sustained: no margin (k=3,d=0)             cum=   6552.6 ms churn=  5 delay=4
+[ablation] n=100000 seed=0 bp=0.3 noisy_drift_chained Sustained: no persistence (k=1,d=0.2)      cum=   7785.9 ms churn= 29 delay=0
+[ablation] n=100000 seed=1 bp=0.3 abrupt       Sustained(k=4,d=0.2)                       cum=   4622.8 ms churn=  3 delay=4
+[ablation] n=100000 seed=1 bp=0.3 abrupt       Sustained: no persistence (k=1,d=0.2)      cum=   4481.3 ms churn=  3 delay=1
+[ablation] n=100000 seed=1 bp=0.3 abrupt       Sustained(k=2,d=0.2)                       cum=   5439.4 ms churn=  3 delay=2
+[ablation] n=100000 seed=1 bp=0.3 abrupt       Sustained: no margin (k=3,d=0)             cum=   4131.4 ms churn=  3 delay=3
+[ablation] n=100000 seed=1 bp=0.3 abrupt       CostAmortized(b=8.0)                       cum=   4255.0 ms churn=  3 delay=4
+[ablation] n=100000 seed=1 bp=0.3 abrupt       Sustained(k=6,d=0.2)                       cum=   4303.6 ms churn=  3 delay=6
+[ablation] n=100000 seed=1 bp=0.3 abrupt       Sustained(k=3,d=0.4)                       cum=   4294.1 ms churn=  3 delay=3
+[ablation] n=100000 seed=1 bp=0.3 abrupt       CostAmortized: no build cost (b=0)         cum=   4032.1 ms churn=  3 delay=1
+[ablation] n=100000 seed=1 bp=0.3 abrupt       CostAmortized(b=4.0)                       cum=   4595.6 ms churn=  3 delay=2
+[ablation] n=100000 seed=1 bp=0.3 abrupt       CostAmortized(b=16.0)                      cum=   5112.6 ms churn=  3 delay=8
+[ablation] n=100000 seed=1 bp=0.3 gradual      Sustained(k=4,d=0.2)                       cum=   5749.6 ms churn=  3 delay=8
+[ablation] n=100000 seed=1 bp=0.3 gradual      Sustained: no persistence (k=1,d=0.2)      cum=   5303.0 ms churn=  3 delay=3
+[ablation] n=100000 seed=1 bp=0.3 gradual      Sustained(k=2,d=0.2)                       cum=   5392.6 ms churn=  3 delay=6
+[ablation] n=100000 seed=1 bp=0.3 gradual      Sustained: no margin (k=3,d=0)             cum=   4896.7 ms churn=  3 delay=4
+[ablation] n=100000 seed=1 bp=0.3 gradual      CostAmortized(b=8.0)                       cum=   5960.2 ms churn=  3 delay=9
+[ablation] n=100000 seed=1 bp=0.3 gradual      Sustained(k=6,d=0.2)                       cum=   5826.1 ms churn=  3 delay=10
+[ablation] n=100000 seed=1 bp=0.3 gradual      Sustained(k=3,d=0.4)                       cum=   5156.0 ms churn=  3 delay=9
+[ablation] n=100000 seed=1 bp=0.3 gradual      CostAmortized: no build cost (b=0)         cum=   4361.9 ms churn=  3 delay=2
+[ablation] n=100000 seed=1 bp=0.3 gradual      CostAmortized(b=4.0)                       cum=   4787.4 ms churn=  3 delay=7
+[ablation] n=100000 seed=1 bp=0.3 gradual      CostAmortized(b=16.0)                      cum=   5898.5 ms churn=  3 delay=12
+[ablation] n=100000 seed=1 bp=0.3 noisy        Sustained(k=4,d=0.2)                       cum=   5633.7 ms churn=  1 delay=nan
+[ablation] n=100000 seed=1 bp=0.3 noisy        Sustained: no persistence (k=1,d=0.2)      cum=   7093.3 ms churn= 27 delay=nan
+[ablation] n=100000 seed=1 bp=0.3 noisy        Sustained(k=2,d=0.2)                       cum=   5836.7 ms churn=  5 delay=nan
+[ablation] n=100000 seed=1 bp=0.3 noisy        Sustained: no margin (k=3,d=0)             cum=   5312.8 ms churn=  1 delay=nan
+[ablation] n=100000 seed=1 bp=0.3 noisy        CostAmortized(b=8.0)                       cum=   5406.6 ms churn=  1 delay=nan
+[ablation] n=100000 seed=1 bp=0.3 noisy        Sustained(k=6,d=0.2)                       cum=   5587.5 ms churn=  1 delay=nan
+[ablation] n=100000 seed=1 bp=0.3 noisy        Sustained(k=3,d=0.4)                       cum=   5197.6 ms churn=  1 delay=nan
+[ablation] n=100000 seed=1 bp=0.3 noisy        CostAmortized: no build cost (b=0)         cum=   6509.9 ms churn= 27 delay=nan
+[ablation] n=100000 seed=1 bp=0.3 noisy        CostAmortized(b=4.0)                       cum=   5367.4 ms churn=  5 delay=nan
+[ablation] n=100000 seed=1 bp=0.3 noisy        CostAmortized(b=16.0)                      cum=   5194.1 ms churn=  1 delay=nan
+[ablation] n=100000 seed=1 bp=0.3 noisy_drift  Sustained(k=4,d=0.2)                       cum=   6480.2 ms churn=  3 delay=14
+[ablation] n=100000 seed=1 bp=0.3 noisy_drift  Sustained: no persistence (k=1,d=0.2)      cum=   7117.5 ms churn= 33 delay=1
+[ablation] n=100000 seed=1 bp=0.3 noisy_drift  Sustained(k=2,d=0.2)                       cum=   8862.7 ms churn= 21 delay=8
+[ablation] n=100000 seed=1 bp=0.3 noisy_drift  Sustained: no margin (k=3,d=0)             cum=   6718.7 ms churn=  3 delay=13
+[ablation] n=100000 seed=1 bp=0.3 noisy_drift  CostAmortized(b=8.0)                       cum=   7507.8 ms churn=  7 delay=14
+[ablation] n=100000 seed=1 bp=0.3 noisy_drift  Sustained(k=6,d=0.2)                       cum=   6837.4 ms churn=  3 delay=16
+[ablation] n=100000 seed=1 bp=0.3 noisy_drift  Sustained(k=3,d=0.4)                       cum=   6490.7 ms churn=  3 delay=13
+[ablation] n=100000 seed=1 bp=0.3 noisy_drift  CostAmortized: no build cost (b=0)         cum=   7498.9 ms churn= 33 delay=1
+[ablation] n=100000 seed=1 bp=0.3 noisy_drift  CostAmortized(b=4.0)                       cum=   8574.4 ms churn= 21 delay=8
+[ablation] n=100000 seed=1 bp=0.3 noisy_drift  CostAmortized(b=16.0)                      cum=   7206.5 ms churn=  1 delay=20
+[ablation] n=100000 seed=1 bp=0.3 noisy_drift_chained Sustained(k=4,d=0.2)                       cum=   8837.0 ms churn=  7 delay=8
+[ablation] n=100000 seed=1 bp=0.3 noisy_drift_chained Sustained: no persistence (k=1,d=0.2)      cum=   7073.3 ms churn= 27 delay=0
+[ablation] n=100000 seed=1 bp=0.3 noisy_drift_chained Sustained(k=2,d=0.2)                       cum=   9237.7 ms churn= 23 delay=1
+[ablation] n=100000 seed=1 bp=0.3 noisy_drift_chained Sustained: no margin (k=3,d=0)             cum=   8349.2 ms churn=  9 delay=2
+[ablation] n=100000 seed=1 bp=0.3 noisy_drift_chained CostAmortized(b=8.0)                       cum=   8316.6 ms churn=  7 delay=5
+[ablation] n=100000 seed=1 bp=0.3 noisy_drift_chained Sustained(k=6,d=0.2)                       cum=   7923.2 ms churn=  3 delay=10
+[ablation] n=100000 seed=1 bp=0.3 noisy_drift_chained Sustained(k=3,d=0.4)                       cum=   7079.7 ms churn=  9 delay=2
+[ablation] n=100000 seed=1 bp=0.3 noisy_drift_chained CostAmortized: no build cost (b=0)         cum=   6505.8 ms churn= 27 delay=0
+[ablation] n=100000 seed=1 bp=0.3 noisy_drift_chained CostAmortized(b=4.0)                       cum=   8290.9 ms churn= 23 delay=1
+[ablation] n=100000 seed=1 bp=0.3 noisy_drift_chained CostAmortized(b=16.0)                      cum=   9489.2 ms churn=  3 delay=19
+[ablation] n=100000 seed=2 bp=0.3 abrupt       CostAmortized(b=16.0)                      cum=   4803.8 ms churn=  3 delay=9
+[ablation] n=100000 seed=2 bp=0.3 abrupt       Sustained(k=3,d=0.4)                       cum=   4176.5 ms churn=  3 delay=3
+[ablation] n=100000 seed=2 bp=0.3 abrupt       CostAmortized: no build cost (b=0)         cum=   4110.6 ms churn=  3 delay=1
+[ablation] n=100000 seed=2 bp=0.3 abrupt       Sustained: no persistence (k=1,d=0.2)      cum=   3990.3 ms churn=  3 delay=1
+[ablation] n=100000 seed=2 bp=0.3 abrupt       Sustained: no margin (k=3,d=0)             cum=   3873.0 ms churn=  3 delay=3
+[ablation] n=100000 seed=2 bp=0.3 abrupt       CostAmortized(b=4.0)                       cum=   4069.4 ms churn=  3 delay=3
+[ablation] n=100000 seed=2 bp=0.3 abrupt       Sustained(k=4,d=0.2)                       cum=   4538.0 ms churn=  3 delay=4
+[ablation] n=100000 seed=2 bp=0.3 abrupt       Sustained(k=6,d=0.2)                       cum=   5289.7 ms churn=  3 delay=6
+[ablation] n=100000 seed=2 bp=0.3 abrupt       Sustained(k=2,d=0.2)                       cum=   4249.9 ms churn=  3 delay=2
+[ablation] n=100000 seed=2 bp=0.3 abrupt       CostAmortized(b=8.0)                       cum=   4704.5 ms churn=  3 delay=5
+[ablation] n=100000 seed=2 bp=0.3 gradual      CostAmortized(b=16.0)                      cum=   6571.1 ms churn=  3 delay=14
+[ablation] n=100000 seed=2 bp=0.3 gradual      Sustained(k=3,d=0.4)                       cum=   5339.8 ms churn=  3 delay=9
+[ablation] n=100000 seed=2 bp=0.3 gradual      CostAmortized: no build cost (b=0)         cum=   4486.6 ms churn= 11 delay=0
+[ablation] n=100000 seed=2 bp=0.3 gradual      Sustained: no persistence (k=1,d=0.2)      cum=   4256.6 ms churn=  3 delay=0
+[ablation] n=100000 seed=2 bp=0.3 gradual      Sustained: no margin (k=3,d=0)             cum=   4396.9 ms churn=  3 delay=2
+[ablation] n=100000 seed=2 bp=0.3 gradual      CostAmortized(b=4.0)                       cum=   4781.6 ms churn=  3 delay=7
+[ablation] n=100000 seed=2 bp=0.3 gradual      Sustained(k=4,d=0.2)                       cum=   4556.2 ms churn=  3 delay=8
+[ablation] n=100000 seed=2 bp=0.3 gradual      Sustained(k=6,d=0.2)                       cum=   4671.6 ms churn=  3 delay=10
+[ablation] n=100000 seed=2 bp=0.3 gradual      Sustained(k=2,d=0.2)                       cum=   4915.8 ms churn=  3 delay=6
+[ablation] n=100000 seed=2 bp=0.3 gradual      CostAmortized(b=8.0)                       cum=   5333.0 ms churn=  3 delay=10
+[ablation] n=100000 seed=2 bp=0.3 noisy        CostAmortized(b=16.0)                      cum=   6465.2 ms churn=  1 delay=nan
+[ablation] n=100000 seed=2 bp=0.3 noisy        Sustained(k=3,d=0.4)                       cum=   6278.1 ms churn=  1 delay=nan
+[ablation] n=100000 seed=2 bp=0.3 noisy        CostAmortized: no build cost (b=0)         cum=   9244.8 ms churn= 41 delay=nan
+[ablation] n=100000 seed=2 bp=0.3 noisy        Sustained: no persistence (k=1,d=0.2)      cum=   8358.2 ms churn= 41 delay=nan
+[ablation] n=100000 seed=2 bp=0.3 noisy        Sustained: no margin (k=3,d=0)             cum=   6278.3 ms churn=  1 delay=nan
+[ablation] n=100000 seed=2 bp=0.3 noisy        CostAmortized(b=4.0)                       cum=   6970.0 ms churn=  9 delay=nan
+[ablation] n=100000 seed=2 bp=0.3 noisy        Sustained(k=4,d=0.2)                       cum=   6052.8 ms churn=  1 delay=nan
+[ablation] n=100000 seed=2 bp=0.3 noisy        Sustained(k=6,d=0.2)                       cum=   6509.5 ms churn=  1 delay=nan
+[ablation] n=100000 seed=2 bp=0.3 noisy        Sustained(k=2,d=0.2)                       cum=   7279.6 ms churn= 11 delay=nan
+[ablation] n=100000 seed=2 bp=0.3 noisy        CostAmortized(b=8.0)                       cum=   6575.0 ms churn=  1 delay=nan
+[ablation] n=100000 seed=2 bp=0.3 noisy_drift  CostAmortized(b=16.0)                      cum=   7841.7 ms churn=  3 delay=18
+[ablation] n=100000 seed=2 bp=0.3 noisy_drift  Sustained(k=3,d=0.4)                       cum=   7234.6 ms churn=  3 delay=8
+[ablation] n=100000 seed=2 bp=0.3 noisy_drift  CostAmortized: no build cost (b=0)         cum=   7693.4 ms churn= 37 delay=1
+[ablation] n=100000 seed=2 bp=0.3 noisy_drift  Sustained: no persistence (k=1,d=0.2)      cum=   7831.4 ms churn= 37 delay=1
+[ablation] n=100000 seed=2 bp=0.3 noisy_drift  Sustained: no margin (k=3,d=0)             cum=   6392.6 ms churn=  3 delay=8
+[ablation] n=100000 seed=2 bp=0.3 noisy_drift  CostAmortized(b=4.0)                       cum=   7335.7 ms churn=  9 delay=8
+[ablation] n=100000 seed=2 bp=0.3 noisy_drift  Sustained(k=4,d=0.2)                       cum=   7603.3 ms churn=  1 delay=20
+[ablation] n=100000 seed=2 bp=0.3 noisy_drift  Sustained(k=6,d=0.2)                       cum=   7583.4 ms churn=  1 delay=20
+[ablation] n=100000 seed=2 bp=0.3 noisy_drift  Sustained(k=2,d=0.2)                       cum=   7051.8 ms churn= 13 delay=7
+[ablation] n=100000 seed=2 bp=0.3 noisy_drift  CostAmortized(b=8.0)                       cum=   7021.3 ms churn=  3 delay=8
+[ablation] n=100000 seed=2 bp=0.3 noisy_drift_chained CostAmortized(b=16.0)                      cum=   7465.5 ms churn=  3 delay=20
+[ablation] n=100000 seed=2 bp=0.3 noisy_drift_chained Sustained(k=3,d=0.4)                       cum=   7723.0 ms churn=  7 delay=19
+[ablation] n=100000 seed=2 bp=0.3 noisy_drift_chained CostAmortized: no build cost (b=0)         cum=   7895.8 ms churn= 31 delay=2
+[ablation] n=100000 seed=2 bp=0.3 noisy_drift_chained Sustained: no persistence (k=1,d=0.2)      cum=   7237.7 ms churn= 31 delay=2
+[ablation] n=100000 seed=2 bp=0.3 noisy_drift_chained Sustained: no margin (k=3,d=0)             cum=   6860.5 ms churn=  7 delay=19
+[ablation] n=100000 seed=2 bp=0.3 noisy_drift_chained CostAmortized(b=4.0)                       cum=   6728.3 ms churn=  7 delay=19
+[ablation] n=100000 seed=2 bp=0.3 noisy_drift_chained Sustained(k=4,d=0.2)                       cum=   7255.5 ms churn=  3 delay=20
+[ablation] n=100000 seed=2 bp=0.3 noisy_drift_chained Sustained(k=6,d=0.2)                       cum=   7112.6 ms churn=  1 delay=20
+[ablation] n=100000 seed=2 bp=0.3 noisy_drift_chained Sustained(k=2,d=0.2)                       cum=   7459.5 ms churn= 19 delay=3
+[ablation] n=100000 seed=2 bp=0.3 noisy_drift_chained CostAmortized(b=8.0)                       cum=   7243.7 ms churn=  5 delay=20
+[ablation] n=100000 seed=3 bp=0.3 abrupt       Sustained(k=3,d=0.4)                       cum=   4157.2 ms churn=  3 delay=3
+[ablation] n=100000 seed=3 bp=0.3 abrupt       Sustained: no persistence (k=1,d=0.2)      cum=   3786.6 ms churn=  3 delay=1
+[ablation] n=100000 seed=3 bp=0.3 abrupt       CostAmortized: no build cost (b=0)         cum=   4176.9 ms churn=  3 delay=1
+[ablation] n=100000 seed=3 bp=0.3 abrupt       CostAmortized(b=16.0)                      cum=   4968.8 ms churn=  3 delay=7
+[ablation] n=100000 seed=3 bp=0.3 abrupt       CostAmortized(b=8.0)                       cum=   5274.3 ms churn=  3 delay=4
+[ablation] n=100000 seed=3 bp=0.3 abrupt       Sustained: no margin (k=3,d=0)             cum=   4051.3 ms churn=  3 delay=3
+[ablation] n=100000 seed=3 bp=0.3 abrupt       Sustained(k=4,d=0.2)                       cum=   4625.1 ms churn=  3 delay=4
+[ablation] n=100000 seed=3 bp=0.3 abrupt       Sustained(k=6,d=0.2)                       cum=   5001.6 ms churn=  3 delay=6
+[ablation] n=100000 seed=3 bp=0.3 abrupt       CostAmortized(b=4.0)                       cum=   4335.8 ms churn=  3 delay=2
+[ablation] n=100000 seed=3 bp=0.3 abrupt       Sustained(k=2,d=0.2)                       cum=   4550.2 ms churn=  3 delay=2
+[ablation] n=100000 seed=3 bp=0.3 gradual      Sustained(k=3,d=0.4)                       cum=   5151.1 ms churn=  3 delay=9
+[ablation] n=100000 seed=3 bp=0.3 gradual      Sustained: no persistence (k=1,d=0.2)      cum=   4011.4 ms churn=  3 delay=3
+[ablation] n=100000 seed=3 bp=0.3 gradual      CostAmortized: no build cost (b=0)         cum=   4270.9 ms churn=  7 delay=0
+[ablation] n=100000 seed=3 bp=0.3 gradual      CostAmortized(b=16.0)                      cum=   5206.9 ms churn=  3 delay=12
+[ablation] n=100000 seed=3 bp=0.3 gradual      CostAmortized(b=8.0)                       cum=   4858.7 ms churn=  3 delay=8
+[ablation] n=100000 seed=3 bp=0.3 gradual      Sustained: no margin (k=3,d=0)             cum=   4946.2 ms churn=  3 delay=4
+[ablation] n=100000 seed=3 bp=0.3 gradual      Sustained(k=4,d=0.2)                       cum=   4577.0 ms churn=  3 delay=6
+[ablation] n=100000 seed=3 bp=0.3 gradual      Sustained(k=6,d=0.2)                       cum=   4521.4 ms churn=  3 delay=8
+[ablation] n=100000 seed=3 bp=0.3 gradual      CostAmortized(b=4.0)                       cum=   5022.1 ms churn=  3 delay=7
+[ablation] n=100000 seed=3 bp=0.3 gradual      Sustained(k=2,d=0.2)                       cum=   4348.9 ms churn=  3 delay=4
+[ablation] n=100000 seed=3 bp=0.3 noisy        Sustained(k=3,d=0.4)                       cum=   6285.9 ms churn=  1 delay=nan
+[ablation] n=100000 seed=3 bp=0.3 noisy        Sustained: no persistence (k=1,d=0.2)      cum=   9222.9 ms churn= 47 delay=nan
+[ablation] n=100000 seed=3 bp=0.3 noisy        CostAmortized: no build cost (b=0)         cum=   9608.3 ms churn= 47 delay=nan
+[ablation] n=100000 seed=3 bp=0.3 noisy        CostAmortized(b=16.0)                      cum=   6859.1 ms churn=  1 delay=nan
+[ablation] n=100000 seed=3 bp=0.3 noisy        CostAmortized(b=8.0)                       cum=   6633.0 ms churn=  1 delay=nan
+[ablation] n=100000 seed=3 bp=0.3 noisy        Sustained: no margin (k=3,d=0)             cum=   7225.1 ms churn=  1 delay=nan
+[ablation] n=100000 seed=3 bp=0.3 noisy        Sustained(k=4,d=0.2)                       cum=   6920.3 ms churn=  1 delay=nan
+[ablation] n=100000 seed=3 bp=0.3 noisy        Sustained(k=6,d=0.2)                       cum=   7319.1 ms churn=  1 delay=nan
+[ablation] n=100000 seed=3 bp=0.3 noisy        CostAmortized(b=4.0)                       cum=   7021.9 ms churn=  5 delay=nan
+[ablation] n=100000 seed=3 bp=0.3 noisy        Sustained(k=2,d=0.2)                       cum=  10415.5 ms churn= 21 delay=nan
+[ablation] n=100000 seed=3 bp=0.3 noisy_drift  Sustained(k=3,d=0.4)                       cum=   5395.1 ms churn=  3 delay=3
+[ablation] n=100000 seed=3 bp=0.3 noisy_drift  Sustained: no persistence (k=1,d=0.2)      cum=   6877.9 ms churn= 25 delay=1
+[ablation] n=100000 seed=3 bp=0.3 noisy_drift  CostAmortized: no build cost (b=0)         cum=   6396.1 ms churn= 25 delay=1
+[ablation] n=100000 seed=3 bp=0.3 noisy_drift  CostAmortized(b=16.0)                      cum=   7156.3 ms churn=  3 delay=10
+[ablation] n=100000 seed=3 bp=0.3 noisy_drift  CostAmortized(b=8.0)                       cum=   5864.7 ms churn=  3 delay=4
+[ablation] n=100000 seed=3 bp=0.3 noisy_drift  Sustained: no margin (k=3,d=0)             cum=   6198.9 ms churn=  3 delay=3
+[ablation] n=100000 seed=3 bp=0.3 noisy_drift  Sustained(k=4,d=0.2)                       cum=   5724.7 ms churn=  3 delay=4
+[ablation] n=100000 seed=3 bp=0.3 noisy_drift  Sustained(k=6,d=0.2)                       cum=   6708.0 ms churn=  1 delay=20
+[ablation] n=100000 seed=3 bp=0.3 noisy_drift  CostAmortized(b=4.0)                       cum=   7017.2 ms churn= 11 delay=2
+[ablation] n=100000 seed=3 bp=0.3 noisy_drift  Sustained(k=2,d=0.2)                       cum=   7520.9 ms churn= 15 delay=2
+[ablation] n=100000 seed=3 bp=0.3 noisy_drift_chained Sustained(k=3,d=0.4)                       cum=   6720.2 ms churn=  7 delay=7
+[ablation] n=100000 seed=3 bp=0.3 noisy_drift_chained Sustained: no persistence (k=1,d=0.2)      cum=   5670.6 ms churn= 21 delay=1
+[ablation] n=100000 seed=3 bp=0.3 noisy_drift_chained CostAmortized: no build cost (b=0)         cum=   6146.1 ms churn= 21 delay=1
+[ablation] n=100000 seed=3 bp=0.3 noisy_drift_chained CostAmortized(b=16.0)                      cum=   6282.2 ms churn=  3 delay=18
+[ablation] n=100000 seed=3 bp=0.3 noisy_drift_chained CostAmortized(b=8.0)                       cum=   5593.6 ms churn=  3 delay=6
+[ablation] n=100000 seed=3 bp=0.3 noisy_drift_chained Sustained: no margin (k=3,d=0)             cum=   6176.5 ms churn=  7 delay=7
+[ablation] n=100000 seed=3 bp=0.3 noisy_drift_chained Sustained(k=4,d=0.2)                       cum=   6740.8 ms churn=  7 delay=8
+[ablation] n=100000 seed=3 bp=0.3 noisy_drift_chained Sustained(k=6,d=0.2)                       cum=   6979.8 ms churn=  1 delay=20
+[ablation] n=100000 seed=3 bp=0.3 noisy_drift_chained CostAmortized(b=4.0)                       cum=   6598.4 ms churn= 13 delay=2
+[ablation] n=100000 seed=3 bp=0.3 noisy_drift_chained Sustained(k=2,d=0.2)                       cum=   7177.5 ms churn= 17 delay=2
+[ablation] n=100000 seed=4 bp=0.3 abrupt       CostAmortized(b=4.0)                       cum=   3908.8 ms churn=  3 delay=3
+[ablation] n=100000 seed=4 bp=0.3 abrupt       CostAmortized(b=8.0)                       cum=   4052.7 ms churn=  3 delay=5
+[ablation] n=100000 seed=4 bp=0.3 abrupt       CostAmortized: no build cost (b=0)         cum=   3434.8 ms churn=  3 delay=1
+[ablation] n=100000 seed=4 bp=0.3 abrupt       Sustained: no persistence (k=1,d=0.2)      cum=   3732.8 ms churn=  3 delay=1
+[ablation] n=100000 seed=4 bp=0.3 abrupt       Sustained(k=3,d=0.4)                       cum=   4119.0 ms churn=  3 delay=3
+[ablation] n=100000 seed=4 bp=0.3 abrupt       CostAmortized(b=16.0)                      cum=   4721.8 ms churn=  3 delay=9
+[ablation] n=100000 seed=4 bp=0.3 abrupt       Sustained(k=4,d=0.2)                       cum=   3622.8 ms churn=  3 delay=4
+[ablation] n=100000 seed=4 bp=0.3 abrupt       Sustained(k=6,d=0.2)                       cum=   4409.1 ms churn=  3 delay=6
+[ablation] n=100000 seed=4 bp=0.3 abrupt       Sustained(k=2,d=0.2)                       cum=   3386.2 ms churn=  3 delay=2
+[ablation] n=100000 seed=4 bp=0.3 abrupt       Sustained: no margin (k=3,d=0)             cum=   3746.2 ms churn=  3 delay=3
+[ablation] n=100000 seed=4 bp=0.3 gradual      CostAmortized(b=4.0)                       cum=   4643.9 ms churn=  3 delay=6
+[ablation] n=100000 seed=4 bp=0.3 gradual      CostAmortized(b=8.0)                       cum=   4729.1 ms churn=  3 delay=9
+[ablation] n=100000 seed=4 bp=0.3 gradual      CostAmortized: no build cost (b=0)         cum=   4107.4 ms churn=  3 delay=1
+[ablation] n=100000 seed=4 bp=0.3 gradual      Sustained: no persistence (k=1,d=0.2)      cum=   4027.7 ms churn=  3 delay=1
+[ablation] n=100000 seed=4 bp=0.3 gradual      Sustained(k=3,d=0.4)                       cum=   4912.1 ms churn=  3 delay=8
+[ablation] n=100000 seed=4 bp=0.3 gradual      CostAmortized(b=16.0)                      cum=   5582.4 ms churn=  3 delay=13
+[ablation] n=100000 seed=4 bp=0.3 gradual      Sustained(k=4,d=0.2)                       cum=   4738.6 ms churn=  3 delay=7
+[ablation] n=100000 seed=4 bp=0.3 gradual      Sustained(k=6,d=0.2)                       cum=   4887.1 ms churn=  3 delay=9
+[ablation] n=100000 seed=4 bp=0.3 gradual      Sustained(k=2,d=0.2)                       cum=   4250.9 ms churn=  3 delay=5
+[ablation] n=100000 seed=4 bp=0.3 gradual      Sustained: no margin (k=3,d=0)             cum=   4171.0 ms churn=  3 delay=3
+[ablation] n=100000 seed=4 bp=0.3 noisy        CostAmortized(b=4.0)                       cum=   5352.6 ms churn=  5 delay=nan
+[ablation] n=100000 seed=4 bp=0.3 noisy        CostAmortized(b=8.0)                       cum=   4685.0 ms churn=  1 delay=nan
+[ablation] n=100000 seed=4 bp=0.3 noisy        CostAmortized: no build cost (b=0)         cum=   5974.7 ms churn= 13 delay=nan
+[ablation] n=100000 seed=4 bp=0.3 noisy        Sustained: no persistence (k=1,d=0.2)      cum=   4584.7 ms churn= 13 delay=nan
+[ablation] n=100000 seed=4 bp=0.3 noisy        Sustained(k=3,d=0.4)                       cum=   4153.8 ms churn=  1 delay=nan
+[ablation] n=100000 seed=4 bp=0.3 noisy        CostAmortized(b=16.0)                      cum=   4417.0 ms churn=  1 delay=nan
+[ablation] n=100000 seed=4 bp=0.3 noisy        Sustained(k=4,d=0.2)                       cum=   4216.6 ms churn=  1 delay=nan
+[ablation] n=100000 seed=4 bp=0.3 noisy        Sustained(k=6,d=0.2)                       cum=   4091.8 ms churn=  1 delay=nan
+[ablation] n=100000 seed=4 bp=0.3 noisy        Sustained(k=2,d=0.2)                       cum=   5294.7 ms churn=  5 delay=nan
+[ablation] n=100000 seed=4 bp=0.3 noisy        Sustained: no margin (k=3,d=0)             cum=   5593.0 ms churn=  1 delay=nan
+[ablation] n=100000 seed=4 bp=0.3 noisy_drift  CostAmortized(b=4.0)                       cum=   6855.0 ms churn=  3 delay=7
+[ablation] n=100000 seed=4 bp=0.3 noisy_drift  CostAmortized(b=8.0)                       cum=  10153.7 ms churn=  3 delay=9
+[ablation] n=100000 seed=4 bp=0.3 noisy_drift  CostAmortized: no build cost (b=0)         cum=  10900.6 ms churn= 39 delay=3
+[ablation] n=100000 seed=4 bp=0.3 noisy_drift  Sustained: no persistence (k=1,d=0.2)      cum=   9466.2 ms churn= 39 delay=3
+[ablation] n=100000 seed=4 bp=0.3 noisy_drift  Sustained(k=3,d=0.4)                       cum=   6727.4 ms churn=  3 delay=7
+[ablation] n=100000 seed=4 bp=0.3 noisy_drift  CostAmortized(b=16.0)                      cum=   7588.5 ms churn=  3 delay=14
+[ablation] n=100000 seed=4 bp=0.3 noisy_drift  Sustained(k=4,d=0.2)                       cum=   7306.4 ms churn=  3 delay=8
+[ablation] n=100000 seed=4 bp=0.3 noisy_drift  Sustained(k=6,d=0.2)                       cum=   8013.9 ms churn=  3 delay=10
+[ablation] n=100000 seed=4 bp=0.3 noisy_drift  Sustained(k=2,d=0.2)                       cum=   6940.5 ms churn=  9 delay=6
+[ablation] n=100000 seed=4 bp=0.3 noisy_drift  Sustained: no margin (k=3,d=0)             cum=   6528.0 ms churn=  3 delay=7
+[ablation] n=100000 seed=4 bp=0.3 noisy_drift_chained CostAmortized(b=4.0)                       cum=   8300.8 ms churn= 15 delay=3
+[ablation] n=100000 seed=4 bp=0.3 noisy_drift_chained CostAmortized(b=8.0)                       cum=   7433.9 ms churn=  3 delay=6
+[ablation] n=100000 seed=4 bp=0.3 noisy_drift_chained CostAmortized: no build cost (b=0)         cum=   7957.5 ms churn= 37 delay=1
+[ablation] n=100000 seed=4 bp=0.3 noisy_drift_chained Sustained: no persistence (k=1,d=0.2)      cum=   9225.9 ms churn= 37 delay=1
+[ablation] n=100000 seed=4 bp=0.3 noisy_drift_chained Sustained(k=3,d=0.4)                       cum=   9069.6 ms churn=  7 delay=3
+[ablation] n=100000 seed=4 bp=0.3 noisy_drift_chained CostAmortized(b=16.0)                      cum=   7738.6 ms churn=  3 delay=18
+[ablation] n=100000 seed=4 bp=0.3 noisy_drift_chained Sustained(k=4,d=0.2)                       cum=   7647.9 ms churn=  3 delay=4
+[ablation] n=100000 seed=4 bp=0.3 noisy_drift_chained Sustained(k=6,d=0.2)                       cum=   8416.6 ms churn=  1 delay=20
+[ablation] n=100000 seed=4 bp=0.3 noisy_drift_chained Sustained(k=2,d=0.2)                       cum=   7951.3 ms churn= 19 delay=2
+[ablation] n=100000 seed=4 bp=0.3 noisy_drift_chained Sustained: no margin (k=3,d=0)             cum=   8175.8 ms churn=  7 delay=3
+[ablation] n=100000 seed=5 bp=0.3 abrupt       Sustained(k=2,d=0.2)                       cum=   4210.6 ms churn=  3 delay=2
+[ablation] n=100000 seed=5 bp=0.3 abrupt       Sustained(k=6,d=0.2)                       cum=   4889.1 ms churn=  3 delay=6
+[ablation] n=100000 seed=5 bp=0.3 abrupt       Sustained(k=3,d=0.4)                       cum=   4421.7 ms churn=  3 delay=3
+[ablation] n=100000 seed=5 bp=0.3 abrupt       Sustained: no margin (k=3,d=0)             cum=   4509.6 ms churn=  3 delay=3
+[ablation] n=100000 seed=5 bp=0.3 abrupt       Sustained(k=4,d=0.2)                       cum=   5171.5 ms churn=  3 delay=4
+[ablation] n=100000 seed=5 bp=0.3 abrupt       CostAmortized: no build cost (b=0)         cum=   4303.1 ms churn=  3 delay=1
+[ablation] n=100000 seed=5 bp=0.3 abrupt       CostAmortized(b=8.0)                       cum=   4374.6 ms churn=  3 delay=2
+[ablation] n=100000 seed=5 bp=0.3 abrupt       Sustained: no persistence (k=1,d=0.2)      cum=   3776.5 ms churn=  3 delay=1
+[ablation] n=100000 seed=5 bp=0.3 abrupt       CostAmortized(b=4.0)                       cum=   4172.5 ms churn=  3 delay=1
+[ablation] n=100000 seed=5 bp=0.3 abrupt       CostAmortized(b=16.0)                      cum=   5362.6 ms churn=  3 delay=5
+[ablation] n=100000 seed=5 bp=0.3 gradual      Sustained(k=2,d=0.2)                       cum=   4399.2 ms churn=  3 delay=5
+[ablation] n=100000 seed=5 bp=0.3 gradual      Sustained(k=6,d=0.2)                       cum=   5355.0 ms churn=  3 delay=9
+[ablation] n=100000 seed=5 bp=0.3 gradual      Sustained(k=3,d=0.4)                       cum=   6072.0 ms churn=  3 delay=10
+[ablation] n=100000 seed=5 bp=0.3 gradual      Sustained: no margin (k=3,d=0)             cum=   4643.5 ms churn=  3 delay=2
+[ablation] n=100000 seed=5 bp=0.3 gradual      Sustained(k=4,d=0.2)                       cum=   4690.7 ms churn=  3 delay=7
+[ablation] n=100000 seed=5 bp=0.3 gradual      CostAmortized: no build cost (b=0)         cum=   4804.0 ms churn=  3 delay=0
+[ablation] n=100000 seed=5 bp=0.3 gradual      CostAmortized(b=8.0)                       cum=   5307.3 ms churn=  3 delay=5
+[ablation] n=100000 seed=5 bp=0.3 gradual      Sustained: no persistence (k=1,d=0.2)      cum=   4133.3 ms churn=  3 delay=0
+[ablation] n=100000 seed=5 bp=0.3 gradual      CostAmortized(b=4.0)                       cum=   4727.4 ms churn=  3 delay=2
+[ablation] n=100000 seed=5 bp=0.3 gradual      CostAmortized(b=16.0)                      cum=   4781.0 ms churn=  3 delay=8
+[ablation] n=100000 seed=5 bp=0.3 noisy        Sustained(k=2,d=0.2)                       cum=   7647.3 ms churn=  9 delay=nan
+[ablation] n=100000 seed=5 bp=0.3 noisy        Sustained(k=6,d=0.2)                       cum=   5956.9 ms churn=  1 delay=nan
+[ablation] n=100000 seed=5 bp=0.3 noisy        Sustained(k=3,d=0.4)                       cum=   5832.8 ms churn=  1 delay=nan
+[ablation] n=100000 seed=5 bp=0.3 noisy        Sustained: no margin (k=3,d=0)             cum=   5512.9 ms churn=  1 delay=nan
+[ablation] n=100000 seed=5 bp=0.3 noisy        Sustained(k=4,d=0.2)                       cum=   6365.3 ms churn=  1 delay=nan
+[ablation] n=100000 seed=5 bp=0.3 noisy        CostAmortized: no build cost (b=0)         cum=   8111.0 ms churn= 33 delay=nan
+[ablation] n=100000 seed=5 bp=0.3 noisy        CostAmortized(b=8.0)                       cum=   6436.8 ms churn=  1 delay=nan
+[ablation] n=100000 seed=5 bp=0.3 noisy        Sustained: no persistence (k=1,d=0.2)      cum=   8882.8 ms churn= 33 delay=nan
+[ablation] n=100000 seed=5 bp=0.3 noisy        CostAmortized(b=4.0)                       cum=   8732.6 ms churn= 13 delay=nan
+[ablation] n=100000 seed=5 bp=0.3 noisy        CostAmortized(b=16.0)                      cum=   6338.1 ms churn=  1 delay=nan
+[ablation] n=100000 seed=5 bp=0.3 noisy_drift  Sustained(k=2,d=0.2)                       cum=   7356.3 ms churn= 15 delay=7
+[ablation] n=100000 seed=5 bp=0.3 noisy_drift  Sustained(k=6,d=0.2)                       cum=   6719.9 ms churn=  3 delay=11
+[ablation] n=100000 seed=5 bp=0.3 noisy_drift  Sustained(k=3,d=0.4)                       cum=   6648.4 ms churn=  3 delay=8
+[ablation] n=100000 seed=5 bp=0.3 noisy_drift  Sustained: no margin (k=3,d=0)             cum=   7932.5 ms churn=  3 delay=8
+[ablation] n=100000 seed=5 bp=0.3 noisy_drift  Sustained(k=4,d=0.2)                       cum=   7443.3 ms churn=  3 delay=9
+[ablation] n=100000 seed=5 bp=0.3 noisy_drift  CostAmortized: no build cost (b=0)         cum=   7865.2 ms churn= 27 delay=3
+[ablation] n=100000 seed=5 bp=0.3 noisy_drift  CostAmortized(b=8.0)                       cum=   6985.4 ms churn=  3 delay=8
+[ablation] n=100000 seed=5 bp=0.3 noisy_drift  Sustained: no persistence (k=1,d=0.2)      cum=   8790.8 ms churn= 27 delay=3
+[ablation] n=100000 seed=5 bp=0.3 noisy_drift  CostAmortized(b=4.0)                       cum=   8167.1 ms churn= 21 delay=3
+[ablation] n=100000 seed=5 bp=0.3 noisy_drift  CostAmortized(b=16.0)                      cum=   7028.8 ms churn=  3 delay=10
+[ablation] n=100000 seed=5 bp=0.3 noisy_drift_chained Sustained(k=2,d=0.2)                       cum=   8499.5 ms churn= 21 delay=1
+[ablation] n=100000 seed=5 bp=0.3 noisy_drift_chained Sustained(k=6,d=0.2)                       cum=  10400.8 ms churn=  3 delay=5
+[ablation] n=100000 seed=5 bp=0.3 noisy_drift_chained Sustained(k=3,d=0.4)                       cum=   7653.3 ms churn=  3 delay=2
+[ablation] n=100000 seed=5 bp=0.3 noisy_drift_chained Sustained: no margin (k=3,d=0)             cum=   7047.0 ms churn=  3 delay=2
+[ablation] n=100000 seed=5 bp=0.3 noisy_drift_chained Sustained(k=4,d=0.2)                       cum=   8276.7 ms churn=  3 delay=3
+[ablation] n=100000 seed=5 bp=0.3 noisy_drift_chained CostAmortized: no build cost (b=0)         cum=   7651.5 ms churn= 25 delay=0
+[ablation] n=100000 seed=5 bp=0.3 noisy_drift_chained CostAmortized(b=8.0)                       cum=   7696.3 ms churn=  7 delay=4
+[ablation] n=100000 seed=5 bp=0.3 noisy_drift_chained Sustained: no persistence (k=1,d=0.2)      cum=   7696.1 ms churn= 25 delay=0
+[ablation] n=100000 seed=5 bp=0.3 noisy_drift_chained CostAmortized(b=4.0)                       cum=   9069.1 ms churn= 21 delay=1
+[ablation] n=100000 seed=5 bp=0.3 noisy_drift_chained CostAmortized(b=16.0)                      cum=   7454.8 ms churn=  3 delay=4
+[ablation] n=100000 seed=6 bp=0.3 abrupt       CostAmortized(b=16.0)                      cum=   5430.7 ms churn=  3 delay=10
+[ablation] n=100000 seed=6 bp=0.3 abrupt       Sustained: no margin (k=3,d=0)             cum=   4532.6 ms churn=  3 delay=3
+[ablation] n=100000 seed=6 bp=0.3 abrupt       CostAmortized: no build cost (b=0)         cum=   4999.6 ms churn=  3 delay=1
+[ablation] n=100000 seed=6 bp=0.3 abrupt       CostAmortized(b=8.0)                       cum=   5868.0 ms churn=  3 delay=5
+[ablation] n=100000 seed=6 bp=0.3 abrupt       Sustained(k=6,d=0.2)                       cum=   5439.2 ms churn=  3 delay=6
+[ablation] n=100000 seed=6 bp=0.3 abrupt       Sustained(k=3,d=0.4)                       cum=   4964.6 ms churn=  3 delay=3
+[ablation] n=100000 seed=6 bp=0.3 abrupt       Sustained: no persistence (k=1,d=0.2)      cum=   4667.4 ms churn=  3 delay=1
+[ablation] n=100000 seed=6 bp=0.3 abrupt       CostAmortized(b=4.0)                       cum=   5585.2 ms churn=  3 delay=3
+[ablation] n=100000 seed=6 bp=0.3 abrupt       Sustained(k=4,d=0.2)                       cum=   5103.3 ms churn=  3 delay=4
+[ablation] n=100000 seed=6 bp=0.3 abrupt       Sustained(k=2,d=0.2)                       cum=   4853.4 ms churn=  3 delay=2
+[ablation] n=100000 seed=6 bp=0.3 gradual      CostAmortized(b=16.0)                      cum=   7634.2 ms churn=  3 delay=14
+[ablation] n=100000 seed=6 bp=0.3 gradual      Sustained: no margin (k=3,d=0)             cum=   5180.2 ms churn=  3 delay=3
+[ablation] n=100000 seed=6 bp=0.3 gradual      CostAmortized: no build cost (b=0)         cum=   4696.7 ms churn=  3 delay=3
+[ablation] n=100000 seed=6 bp=0.3 gradual      CostAmortized(b=8.0)                       cum=   5758.8 ms churn=  3 delay=9
+[ablation] n=100000 seed=6 bp=0.3 gradual      Sustained(k=6,d=0.2)                       cum=   6125.6 ms churn=  3 delay=10
+[ablation] n=100000 seed=6 bp=0.3 gradual      Sustained(k=3,d=0.4)                       cum=   5318.0 ms churn=  3 delay=7
+[ablation] n=100000 seed=6 bp=0.3 gradual      Sustained: no persistence (k=1,d=0.2)      cum=   5198.3 ms churn=  3 delay=3
+[ablation] n=100000 seed=6 bp=0.3 gradual      CostAmortized(b=4.0)                       cum=   6058.1 ms churn=  3 delay=7
+[ablation] n=100000 seed=6 bp=0.3 gradual      Sustained(k=4,d=0.2)                       cum=   5843.7 ms churn=  3 delay=8
+[ablation] n=100000 seed=6 bp=0.3 gradual      Sustained(k=2,d=0.2)                       cum=   6034.4 ms churn=  3 delay=6
+[ablation] n=100000 seed=6 bp=0.3 noisy        CostAmortized(b=16.0)                      cum=   7071.3 ms churn=  1 delay=nan
+[ablation] n=100000 seed=6 bp=0.3 noisy        Sustained: no margin (k=3,d=0)             cum=   7120.0 ms churn=  1 delay=nan
+[ablation] n=100000 seed=6 bp=0.3 noisy        CostAmortized: no build cost (b=0)         cum=   8969.9 ms churn= 39 delay=nan
+[ablation] n=100000 seed=6 bp=0.3 noisy        CostAmortized(b=8.0)                       cum=   8060.8 ms churn=  1 delay=nan
+[ablation] n=100000 seed=6 bp=0.3 noisy        Sustained(k=6,d=0.2)                       cum=   8031.7 ms churn=  1 delay=nan
+[ablation] n=100000 seed=6 bp=0.3 noisy        Sustained(k=3,d=0.4)                       cum=   9495.0 ms churn=  1 delay=nan
+[ablation] n=100000 seed=6 bp=0.3 noisy        Sustained: no persistence (k=1,d=0.2)      cum=   9501.3 ms churn= 39 delay=nan
+[ablation] n=100000 seed=6 bp=0.3 noisy        CostAmortized(b=4.0)                       cum=   9138.2 ms churn= 13 delay=nan
+[ablation] n=100000 seed=6 bp=0.3 noisy        Sustained(k=4,d=0.2)                       cum=   6765.4 ms churn=  1 delay=nan
+[ablation] n=100000 seed=6 bp=0.3 noisy        Sustained(k=2,d=0.2)                       cum=   9500.0 ms churn= 23 delay=nan
+[ablation] n=100000 seed=6 bp=0.3 noisy_drift  CostAmortized(b=16.0)                      cum=   6909.1 ms churn=  3 delay=13
+[ablation] n=100000 seed=6 bp=0.3 noisy_drift  Sustained: no margin (k=3,d=0)             cum=   6060.3 ms churn=  3 delay=3
+[ablation] n=100000 seed=6 bp=0.3 noisy_drift  CostAmortized: no build cost (b=0)         cum=   7282.1 ms churn= 23 delay=1
+[ablation] n=100000 seed=6 bp=0.3 noisy_drift  CostAmortized(b=8.0)                       cum=   6444.5 ms churn=  3 delay=5
+[ablation] n=100000 seed=6 bp=0.3 noisy_drift  Sustained(k=6,d=0.2)                       cum=   8645.7 ms churn=  1 delay=20
+[ablation] n=100000 seed=6 bp=0.3 noisy_drift  Sustained(k=3,d=0.4)                       cum=   5679.9 ms churn=  3 delay=3
+[ablation] n=100000 seed=6 bp=0.3 noisy_drift  Sustained: no persistence (k=1,d=0.2)      cum=   6938.1 ms churn= 23 delay=1
+[ablation] n=100000 seed=6 bp=0.3 noisy_drift  CostAmortized(b=4.0)                       cum=   7126.3 ms churn=  7 delay=3
+[ablation] n=100000 seed=6 bp=0.3 noisy_drift  Sustained(k=4,d=0.2)                       cum=   6782.3 ms churn=  3 delay=4
+[ablation] n=100000 seed=6 bp=0.3 noisy_drift  Sustained(k=2,d=0.2)                       cum=   7483.9 ms churn= 11 delay=2
+[ablation] n=100000 seed=6 bp=0.3 noisy_drift_chained CostAmortized(b=16.0)                      cum=   7491.9 ms churn=  3 delay=14
+[ablation] n=100000 seed=6 bp=0.3 noisy_drift_chained Sustained: no margin (k=3,d=0)             cum=   6510.5 ms churn=  3 delay=3
+[ablation] n=100000 seed=6 bp=0.3 noisy_drift_chained CostAmortized: no build cost (b=0)         cum=   7331.5 ms churn= 25 delay=1
+[ablation] n=100000 seed=6 bp=0.3 noisy_drift_chained CostAmortized(b=8.0)                       cum=   7033.1 ms churn=  3 delay=6
+[ablation] n=100000 seed=6 bp=0.3 noisy_drift_chained Sustained(k=6,d=0.2)                       cum=   7634.0 ms churn=  1 delay=20
+[ablation] n=100000 seed=6 bp=0.3 noisy_drift_chained Sustained(k=3,d=0.4)                       cum=   6570.1 ms churn=  3 delay=3
+[ablation] n=100000 seed=6 bp=0.3 noisy_drift_chained Sustained: no persistence (k=1,d=0.2)      cum=   8035.3 ms churn= 25 delay=1
+[ablation] n=100000 seed=6 bp=0.3 noisy_drift_chained CostAmortized(b=4.0)                       cum=   6614.3 ms churn=  7 delay=3
+[ablation] n=100000 seed=6 bp=0.3 noisy_drift_chained Sustained(k=4,d=0.2)                       cum=   7370.9 ms churn=  3 delay=16
+[ablation] n=100000 seed=6 bp=0.3 noisy_drift_chained Sustained(k=2,d=0.2)                       cum=   7227.3 ms churn= 11 delay=2
+[ablation] n=100000 seed=7 bp=0.3 abrupt       CostAmortized: no build cost (b=0)         cum=   4901.1 ms churn=  3 delay=1
+[ablation] n=100000 seed=7 bp=0.3 abrupt       CostAmortized(b=8.0)                       cum=   5241.7 ms churn=  3 delay=4
+[ablation] n=100000 seed=7 bp=0.3 abrupt       CostAmortized(b=16.0)                      cum=   6793.1 ms churn=  3 delay=9
+[ablation] n=100000 seed=7 bp=0.3 abrupt       CostAmortized(b=4.0)                       cum=   4359.7 ms churn=  3 delay=2
+[ablation] n=100000 seed=7 bp=0.3 abrupt       Sustained(k=6,d=0.2)                       cum=   4996.7 ms churn=  3 delay=6
+[ablation] n=100000 seed=7 bp=0.3 abrupt       Sustained: no margin (k=3,d=0)             cum=   5251.7 ms churn=  3 delay=3
+[ablation] n=100000 seed=7 bp=0.3 abrupt       Sustained(k=2,d=0.2)                       cum=   4367.0 ms churn=  3 delay=2
+[ablation] n=100000 seed=7 bp=0.3 abrupt       Sustained(k=3,d=0.4)                       cum=   4760.2 ms churn=  3 delay=3
+[ablation] n=100000 seed=7 bp=0.3 abrupt       Sustained: no persistence (k=1,d=0.2)      cum=   4751.0 ms churn=  3 delay=1
+[ablation] n=100000 seed=7 bp=0.3 abrupt       Sustained(k=4,d=0.2)                       cum=   4143.5 ms churn=  3 delay=4
+[ablation] n=100000 seed=7 bp=0.3 gradual      CostAmortized: no build cost (b=0)         cum=   5213.5 ms churn=  3 delay=2
+[ablation] n=100000 seed=7 bp=0.3 gradual      CostAmortized(b=8.0)                       cum=   5697.7 ms churn=  3 delay=11
+[ablation] n=100000 seed=7 bp=0.3 gradual      CostAmortized(b=16.0)                      cum=   5930.4 ms churn=  3 delay=16
+[ablation] n=100000 seed=7 bp=0.3 gradual      CostAmortized(b=4.0)                       cum=   5234.7 ms churn=  3 delay=9
+[ablation] n=100000 seed=7 bp=0.3 gradual      Sustained(k=6,d=0.2)                       cum=   5395.3 ms churn=  3 delay=9
+[ablation] n=100000 seed=7 bp=0.3 gradual      Sustained: no margin (k=3,d=0)             cum=   5262.1 ms churn=  3 delay=4
+[ablation] n=100000 seed=7 bp=0.3 gradual      Sustained(k=2,d=0.2)                       cum=   5262.1 ms churn=  3 delay=5
+[ablation] n=100000 seed=7 bp=0.3 gradual      Sustained(k=3,d=0.4)                       cum=   5771.9 ms churn=  3 delay=11
+[ablation] n=100000 seed=7 bp=0.3 gradual      Sustained: no persistence (k=1,d=0.2)      cum=   5488.8 ms churn=  3 delay=4
+[ablation] n=100000 seed=7 bp=0.3 gradual      Sustained(k=4,d=0.2)                       cum=   4997.5 ms churn=  3 delay=7
+[ablation] n=100000 seed=7 bp=0.3 noisy        CostAmortized: no build cost (b=0)         cum=   7126.3 ms churn= 29 delay=nan
+[ablation] n=100000 seed=7 bp=0.3 noisy        CostAmortized(b=8.0)                       cum=   5667.9 ms churn=  1 delay=nan
+[ablation] n=100000 seed=7 bp=0.3 noisy        CostAmortized(b=16.0)                      cum=   5899.9 ms churn=  1 delay=nan
+[ablation] n=100000 seed=7 bp=0.3 noisy        CostAmortized(b=4.0)                       cum=   6133.8 ms churn=  5 delay=nan
+[ablation] n=100000 seed=7 bp=0.3 noisy        Sustained(k=6,d=0.2)                       cum=   6216.4 ms churn=  1 delay=nan
+[ablation] n=100000 seed=7 bp=0.3 noisy        Sustained: no margin (k=3,d=0)             cum=   5867.0 ms churn=  1 delay=nan
+[ablation] n=100000 seed=7 bp=0.3 noisy        Sustained(k=2,d=0.2)                       cum=   7483.6 ms churn= 13 delay=nan
+[ablation] n=100000 seed=7 bp=0.3 noisy        Sustained(k=3,d=0.4)                       cum=   5858.7 ms churn=  1 delay=nan
+[ablation] n=100000 seed=7 bp=0.3 noisy        Sustained: no persistence (k=1,d=0.2)      cum=   7692.0 ms churn= 29 delay=nan
+[ablation] n=100000 seed=7 bp=0.3 noisy        Sustained(k=4,d=0.2)                       cum=   5987.5 ms churn=  1 delay=nan
+[ablation] n=100000 seed=7 bp=0.3 noisy_drift  CostAmortized: no build cost (b=0)         cum=  10030.2 ms churn= 37 delay=3
+[ablation] n=100000 seed=7 bp=0.3 noisy_drift  CostAmortized(b=8.0)                       cum=   7675.9 ms churn=  3 delay=20
+[ablation] n=100000 seed=7 bp=0.3 noisy_drift  CostAmortized(b=16.0)                      cum=   7930.8 ms churn=  3 delay=18
+[ablation] n=100000 seed=7 bp=0.3 noisy_drift  CostAmortized(b=4.0)                       cum=   6285.3 ms churn=  5 delay=17
+[ablation] n=100000 seed=7 bp=0.3 noisy_drift  Sustained(k=6,d=0.2)                       cum=   6744.3 ms churn=  1 delay=20
+[ablation] n=100000 seed=7 bp=0.3 noisy_drift  Sustained: no margin (k=3,d=0)             cum=   7066.4 ms churn=  3 delay=18
+[ablation] n=100000 seed=7 bp=0.3 noisy_drift  Sustained(k=2,d=0.2)                       cum=   7776.5 ms churn= 11 delay=6
+[ablation] n=100000 seed=7 bp=0.3 noisy_drift  Sustained(k=3,d=0.4)                       cum=   7933.9 ms churn=  3 delay=18
+[ablation] n=100000 seed=7 bp=0.3 noisy_drift  Sustained: no persistence (k=1,d=0.2)      cum=   7902.0 ms churn= 37 delay=3
+[ablation] n=100000 seed=7 bp=0.3 noisy_drift  Sustained(k=4,d=0.2)                       cum=   7016.2 ms churn=  1 delay=20
+[ablation] n=100000 seed=7 bp=0.3 noisy_drift_chained CostAmortized: no build cost (b=0)         cum=   9474.0 ms churn= 43 delay=3
+[ablation] n=100000 seed=7 bp=0.3 noisy_drift_chained CostAmortized(b=8.0)                       cum=   7738.2 ms churn=  3 delay=20
+[ablation] n=100000 seed=7 bp=0.3 noisy_drift_chained CostAmortized(b=16.0)                      cum=   8727.7 ms churn=  3 delay=20
+[ablation] n=100000 seed=7 bp=0.3 noisy_drift_chained CostAmortized(b=4.0)                       cum=   7841.3 ms churn= 11 delay=0
+[ablation] n=100000 seed=7 bp=0.3 noisy_drift_chained Sustained(k=6,d=0.2)                       cum=   7299.2 ms churn=  1 delay=20
+[ablation] n=100000 seed=7 bp=0.3 noisy_drift_chained Sustained: no margin (k=3,d=0)             cum=   8456.0 ms churn=  5 delay=0
+[ablation] n=100000 seed=7 bp=0.3 noisy_drift_chained Sustained(k=2,d=0.2)                       cum=   9133.9 ms churn= 11 delay=0
+[ablation] n=100000 seed=7 bp=0.3 noisy_drift_chained Sustained(k=3,d=0.4)                       cum=   9419.3 ms churn=  3 delay=20
+[ablation] n=100000 seed=7 bp=0.3 noisy_drift_chained Sustained: no persistence (k=1,d=0.2)      cum=  10521.6 ms churn= 43 delay=3
+[ablation] n=100000 seed=7 bp=0.3 noisy_drift_chained Sustained(k=4,d=0.2)                       cum=   7599.4 ms churn=  3 delay=20
+[ablation] n=100000 seed=8 bp=0.3 abrupt       CostAmortized(b=8.0)                       cum=   4238.3 ms churn=  3 delay=5
+[ablation] n=100000 seed=8 bp=0.3 abrupt       Sustained(k=3,d=0.4)                       cum=   4243.0 ms churn=  3 delay=3
+[ablation] n=100000 seed=8 bp=0.3 abrupt       CostAmortized: no build cost (b=0)         cum=   3611.6 ms churn=  3 delay=1
+[ablation] n=100000 seed=8 bp=0.3 abrupt       Sustained(k=2,d=0.2)                       cum=   3538.3 ms churn=  3 delay=2
+[ablation] n=100000 seed=8 bp=0.3 abrupt       CostAmortized(b=16.0)                      cum=   5136.6 ms churn=  3 delay=9
+[ablation] n=100000 seed=8 bp=0.3 abrupt       Sustained: no margin (k=3,d=0)             cum=   4509.8 ms churn=  3 delay=3
+[ablation] n=100000 seed=8 bp=0.3 abrupt       Sustained: no persistence (k=1,d=0.2)      cum=   3693.2 ms churn=  3 delay=1
+[ablation] n=100000 seed=8 bp=0.3 abrupt       Sustained(k=6,d=0.2)                       cum=   6246.0 ms churn=  3 delay=6
+[ablation] n=100000 seed=8 bp=0.3 abrupt       CostAmortized(b=4.0)                       cum=   4879.3 ms churn=  3 delay=3
+[ablation] n=100000 seed=8 bp=0.3 abrupt       Sustained(k=4,d=0.2)                       cum=   4312.7 ms churn=  3 delay=4
+[ablation] n=100000 seed=8 bp=0.3 gradual      CostAmortized(b=8.0)                       cum=   5732.3 ms churn=  3 delay=9
+[ablation] n=100000 seed=8 bp=0.3 gradual      Sustained(k=3,d=0.4)                       cum=   5792.0 ms churn=  3 delay=10
+[ablation] n=100000 seed=8 bp=0.3 gradual      CostAmortized: no build cost (b=0)         cum=   4578.3 ms churn=  3 delay=2
+[ablation] n=100000 seed=8 bp=0.3 gradual      Sustained(k=2,d=0.2)                       cum=   4847.4 ms churn=  3 delay=4
+[ablation] n=100000 seed=8 bp=0.3 gradual      CostAmortized(b=16.0)                      cum=   6368.3 ms churn=  3 delay=14
+[ablation] n=100000 seed=8 bp=0.3 gradual      Sustained: no margin (k=3,d=0)             cum=   4419.1 ms churn=  3 delay=4
+[ablation] n=100000 seed=8 bp=0.3 gradual      Sustained: no persistence (k=1,d=0.2)      cum=   4001.8 ms churn=  3 delay=3
+[ablation] n=100000 seed=8 bp=0.3 gradual      Sustained(k=6,d=0.2)                       cum=   4686.1 ms churn=  3 delay=8
+[ablation] n=100000 seed=8 bp=0.3 gradual      CostAmortized(b=4.0)                       cum=   5458.2 ms churn=  3 delay=7
+[ablation] n=100000 seed=8 bp=0.3 gradual      Sustained(k=4,d=0.2)                       cum=   5154.8 ms churn=  3 delay=6
+[ablation] n=100000 seed=8 bp=0.3 noisy        CostAmortized(b=8.0)                       cum=   5740.7 ms churn=  1 delay=nan
+[ablation] n=100000 seed=8 bp=0.3 noisy        Sustained(k=3,d=0.4)                       cum=   6472.1 ms churn=  1 delay=nan
+[ablation] n=100000 seed=8 bp=0.3 noisy        CostAmortized: no build cost (b=0)         cum=   8761.7 ms churn= 37 delay=nan
+[ablation] n=100000 seed=8 bp=0.3 noisy        Sustained(k=2,d=0.2)                       cum=   8055.2 ms churn=  9 delay=nan
+[ablation] n=100000 seed=8 bp=0.3 noisy        CostAmortized(b=16.0)                      cum=   6299.7 ms churn=  1 delay=nan
+[ablation] n=100000 seed=8 bp=0.3 noisy        Sustained: no margin (k=3,d=0)             cum=   6315.0 ms churn=  1 delay=nan
+[ablation] n=100000 seed=8 bp=0.3 noisy        Sustained: no persistence (k=1,d=0.2)      cum=   8172.8 ms churn= 37 delay=nan
+[ablation] n=100000 seed=8 bp=0.3 noisy        Sustained(k=6,d=0.2)                       cum=   6793.6 ms churn=  1 delay=nan
+[ablation] n=100000 seed=8 bp=0.3 noisy        CostAmortized(b=4.0)                       cum=   7967.1 ms churn=  9 delay=nan
+[ablation] n=100000 seed=8 bp=0.3 noisy        Sustained(k=4,d=0.2)                       cum=   6180.1 ms churn=  1 delay=nan
+[ablation] n=100000 seed=8 bp=0.3 noisy_drift  CostAmortized(b=8.0)                       cum=   6003.8 ms churn=  3 delay=7
+[ablation] n=100000 seed=8 bp=0.3 noisy_drift  Sustained(k=3,d=0.4)                       cum=   5627.7 ms churn=  3 delay=5
+[ablation] n=100000 seed=8 bp=0.3 noisy_drift  CostAmortized: no build cost (b=0)         cum=   7006.0 ms churn= 27 delay=1
+[ablation] n=100000 seed=8 bp=0.3 noisy_drift  Sustained(k=2,d=0.2)                       cum=   6260.8 ms churn= 11 delay=4
+[ablation] n=100000 seed=8 bp=0.3 noisy_drift  CostAmortized(b=16.0)                      cum=   6674.0 ms churn=  3 delay=14
+[ablation] n=100000 seed=8 bp=0.3 noisy_drift  Sustained: no margin (k=3,d=0)             cum=   6514.8 ms churn=  3 delay=5
+[ablation] n=100000 seed=8 bp=0.3 noisy_drift  Sustained: no persistence (k=1,d=0.2)      cum=   7429.8 ms churn= 27 delay=1
+[ablation] n=100000 seed=8 bp=0.3 noisy_drift  Sustained(k=6,d=0.2)                       cum=   6782.7 ms churn=  3 delay=8
+[ablation] n=100000 seed=8 bp=0.3 noisy_drift  CostAmortized(b=4.0)                       cum=   6733.9 ms churn= 11 delay=5
+[ablation] n=100000 seed=8 bp=0.3 noisy_drift  Sustained(k=4,d=0.2)                       cum=   6457.9 ms churn=  3 delay=6
+[ablation] n=100000 seed=8 bp=0.3 noisy_drift_chained CostAmortized(b=8.0)                       cum=   8128.5 ms churn=  3 delay=7
+[ablation] n=100000 seed=8 bp=0.3 noisy_drift_chained Sustained(k=3,d=0.4)                       cum=   6939.6 ms churn=  3 delay=3
+[ablation] n=100000 seed=8 bp=0.3 noisy_drift_chained CostAmortized: no build cost (b=0)         cum=   7848.0 ms churn= 31 delay=1
+[ablation] n=100000 seed=8 bp=0.3 noisy_drift_chained Sustained(k=2,d=0.2)                       cum=   7108.3 ms churn= 11 delay=2
+[ablation] n=100000 seed=8 bp=0.3 noisy_drift_chained CostAmortized(b=16.0)                      cum=   7425.5 ms churn=  3 delay=16
+[ablation] n=100000 seed=8 bp=0.3 noisy_drift_chained Sustained: no margin (k=3,d=0)             cum=   5883.0 ms churn=  3 delay=3
+[ablation] n=100000 seed=8 bp=0.3 noisy_drift_chained Sustained: no persistence (k=1,d=0.2)      cum=   7862.8 ms churn= 31 delay=1
+[ablation] n=100000 seed=8 bp=0.3 noisy_drift_chained Sustained(k=6,d=0.2)                       cum=   6941.5 ms churn=  1 delay=20
+[ablation] n=100000 seed=8 bp=0.3 noisy_drift_chained CostAmortized(b=4.0)                       cum=   6432.9 ms churn= 11 delay=3
+[ablation] n=100000 seed=8 bp=0.3 noisy_drift_chained Sustained(k=4,d=0.2)                       cum=   5375.6 ms churn=  3 delay=4
+[ablation] n=100000 seed=9 bp=0.3 abrupt       Sustained(k=6,d=0.2)                       cum=   4556.9 ms churn=  3 delay=6
+[ablation] n=100000 seed=9 bp=0.3 abrupt       CostAmortized(b=4.0)                       cum=   3480.7 ms churn=  3 delay=2
+[ablation] n=100000 seed=9 bp=0.3 abrupt       Sustained: no margin (k=3,d=0)             cum=   4214.8 ms churn=  3 delay=3
+[ablation] n=100000 seed=9 bp=0.3 abrupt       Sustained(k=2,d=0.2)                       cum=   4013.3 ms churn=  3 delay=2
+[ablation] n=100000 seed=9 bp=0.3 abrupt       CostAmortized(b=8.0)                       cum=   4345.2 ms churn=  3 delay=3
+[ablation] n=100000 seed=9 bp=0.3 abrupt       CostAmortized(b=16.0)                      cum=   4968.5 ms churn=  3 delay=5
+[ablation] n=100000 seed=9 bp=0.3 abrupt       Sustained(k=4,d=0.2)                       cum=   5153.2 ms churn=  3 delay=4
+[ablation] n=100000 seed=9 bp=0.3 abrupt       Sustained: no persistence (k=1,d=0.2)      cum=   4046.5 ms churn=  3 delay=1
+[ablation] n=100000 seed=9 bp=0.3 abrupt       Sustained(k=3,d=0.4)                       cum=   4195.7 ms churn=  3 delay=3
+[ablation] n=100000 seed=9 bp=0.3 abrupt       CostAmortized: no build cost (b=0)         cum=   4125.4 ms churn=  3 delay=1
+[ablation] n=100000 seed=9 bp=0.3 gradual      Sustained(k=6,d=0.2)                       cum=   4462.0 ms churn=  3 delay=8
+[ablation] n=100000 seed=9 bp=0.3 gradual      CostAmortized(b=4.0)                       cum=   4255.0 ms churn=  3 delay=3
+[ablation] n=100000 seed=9 bp=0.3 gradual      Sustained: no margin (k=3,d=0)             cum=   4778.0 ms churn=  3 delay=4
+[ablation] n=100000 seed=9 bp=0.3 gradual      Sustained(k=2,d=0.2)                       cum=   4320.9 ms churn=  3 delay=4
+[ablation] n=100000 seed=9 bp=0.3 gradual      CostAmortized(b=8.0)                       cum=   4309.6 ms churn=  3 delay=4
+[ablation] n=100000 seed=9 bp=0.3 gradual      CostAmortized(b=16.0)                      cum=   5029.6 ms churn=  3 delay=8
+[ablation] n=100000 seed=9 bp=0.3 gradual      Sustained(k=4,d=0.2)                       cum=   4698.1 ms churn=  3 delay=6
+[ablation] n=100000 seed=9 bp=0.3 gradual      Sustained: no persistence (k=1,d=0.2)      cum=   3943.6 ms churn=  3 delay=3
+[ablation] n=100000 seed=9 bp=0.3 gradual      Sustained(k=3,d=0.4)                       cum=   4549.9 ms churn=  3 delay=10
+[ablation] n=100000 seed=9 bp=0.3 gradual      CostAmortized: no build cost (b=0)         cum=   4465.8 ms churn=  7 delay=0
+[ablation] n=100000 seed=9 bp=0.3 noisy        Sustained(k=6,d=0.2)                       cum=   5516.5 ms churn=  1 delay=nan
+[ablation] n=100000 seed=9 bp=0.3 noisy        CostAmortized(b=4.0)                       cum=   6064.7 ms churn=  9 delay=nan
+[ablation] n=100000 seed=9 bp=0.3 noisy        Sustained: no margin (k=3,d=0)             cum=   4900.3 ms churn=  1 delay=nan
+[ablation] n=100000 seed=9 bp=0.3 noisy        Sustained(k=2,d=0.2)                       cum=   6513.0 ms churn=  9 delay=nan
+[ablation] n=100000 seed=9 bp=0.3 noisy        CostAmortized(b=8.0)                       cum=   5254.9 ms churn=  1 delay=nan
+[ablation] n=100000 seed=9 bp=0.3 noisy        CostAmortized(b=16.0)                      cum=   5618.6 ms churn=  1 delay=nan
+[ablation] n=100000 seed=9 bp=0.3 noisy        Sustained(k=4,d=0.2)                       cum=   5267.4 ms churn=  1 delay=nan
+[ablation] n=100000 seed=9 bp=0.3 noisy        Sustained: no persistence (k=1,d=0.2)      cum=   6949.6 ms churn= 29 delay=nan
+[ablation] n=100000 seed=9 bp=0.3 noisy        Sustained(k=3,d=0.4)                       cum=   5363.5 ms churn=  1 delay=nan
+[ablation] n=100000 seed=9 bp=0.3 noisy        CostAmortized: no build cost (b=0)         cum=   7108.9 ms churn= 29 delay=nan
+[ablation] n=100000 seed=9 bp=0.3 noisy_drift  Sustained(k=6,d=0.2)                       cum=   7411.4 ms churn=  3 delay=12
+[ablation] n=100000 seed=9 bp=0.3 noisy_drift  CostAmortized(b=4.0)                       cum=   7005.6 ms churn= 11 delay=2
+[ablation] n=100000 seed=9 bp=0.3 noisy_drift  Sustained: no margin (k=3,d=0)             cum=   5592.4 ms churn=  3 delay=3
+[ablation] n=100000 seed=9 bp=0.3 noisy_drift  Sustained(k=2,d=0.2)                       cum=   5446.9 ms churn=  9 delay=2
+[ablation] n=100000 seed=9 bp=0.3 noisy_drift  CostAmortized(b=8.0)                       cum=   5354.8 ms churn=  3 delay=3
+[ablation] n=100000 seed=9 bp=0.3 noisy_drift  CostAmortized(b=16.0)                      cum=   5655.4 ms churn=  3 delay=8
+[ablation] n=100000 seed=9 bp=0.3 noisy_drift  Sustained(k=4,d=0.2)                       cum=   5733.0 ms churn=  3 delay=10
+[ablation] n=100000 seed=9 bp=0.3 noisy_drift  Sustained: no persistence (k=1,d=0.2)      cum=   6235.3 ms churn= 23 delay=1
+[ablation] n=100000 seed=9 bp=0.3 noisy_drift  Sustained(k=3,d=0.4)                       cum=   5366.5 ms churn=  3 delay=3
+[ablation] n=100000 seed=9 bp=0.3 noisy_drift  CostAmortized: no build cost (b=0)         cum=   6531.3 ms churn= 23 delay=1
+[ablation] n=100000 seed=9 bp=0.3 noisy_drift_chained Sustained(k=6,d=0.2)                       cum=   7424.0 ms churn=  3 delay=9
+[ablation] n=100000 seed=9 bp=0.3 noisy_drift_chained CostAmortized(b=4.0)                       cum=   7106.6 ms churn=  9 delay=4
+[ablation] n=100000 seed=9 bp=0.3 noisy_drift_chained Sustained: no margin (k=3,d=0)             cum=   6088.6 ms churn=  3 delay=6
+[ablation] n=100000 seed=9 bp=0.3 noisy_drift_chained Sustained(k=2,d=0.2)                       cum=   6393.1 ms churn= 13 delay=5
+[ablation] n=100000 seed=9 bp=0.3 noisy_drift_chained CostAmortized(b=8.0)                       cum=   5874.9 ms churn=  3 delay=5
+[ablation] n=100000 seed=9 bp=0.3 noisy_drift_chained CostAmortized(b=16.0)                      cum=   5993.2 ms churn=  3 delay=8
+[ablation] n=100000 seed=9 bp=0.3 noisy_drift_chained Sustained(k=4,d=0.2)                       cum=   6239.8 ms churn=  3 delay=7
+[ablation] n=100000 seed=9 bp=0.3 noisy_drift_chained Sustained: no persistence (k=1,d=0.2)      cum=   6090.5 ms churn= 23 delay=1
+[ablation] n=100000 seed=9 bp=0.3 noisy_drift_chained Sustained(k=3,d=0.4)                       cum=   5235.8 ms churn=  3 delay=6
+[ablation] n=100000 seed=9 bp=0.3 noisy_drift_chained CostAmortized: no build cost (b=0)         cum=   6483.1 ms churn= 23 delay=1
+phase ablation finished in 3090 s

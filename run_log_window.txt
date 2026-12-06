@@ -1,0 +1,421 @@
+[window] seed=700 W= 10 abrupt          Replay learner           cum=  2920.7 churn=3
+[window] seed=700 W= 10 abrupt          WFA (WFIT core)          cum=  2958.7 churn=3
+[window] seed=700 W= 10 abrupt          APSC                     cum=  2582.5 churn=3
+[window] seed=700 W= 10 abrupt          Oracle                   cum=  2573.9 churn=3
+[window] seed=700 W= 10 abrupt          Sustained(k=3,d=0.2)     cum=  2769.1 churn=3
+[window] seed=700 W= 10 abrupt          CostAmortized(b=1.0)     cum=  2777.5 churn=3
+[window] seed=700 W= 10 abrupt          Immediate                cum=  2548.5 churn=3
+[window] seed=700 W= 50 abrupt          Replay learner           cum=  3044.9 churn=3
+[window] seed=700 W= 50 abrupt          APSC                     cum=  3095.4 churn=3
+[window] seed=700 W= 50 abrupt          CostAmortized(b=1.0)     cum=  2988.8 churn=3
+[window] seed=700 W= 50 abrupt          Immediate                cum=  2837.6 churn=3
+[window] seed=700 W= 50 abrupt          Oracle                   cum=  2727.7 churn=3
+[window] seed=700 W= 50 abrupt          WFA (WFIT core)          cum=  3034.8 churn=3
+[window] seed=700 W= 50 abrupt          Sustained(k=3,d=0.2)     cum=  3201.7 churn=3
+[window] seed=700 W=100 abrupt          APSC                     cum=  3460.3 churn=3
+[window] seed=700 W=100 abrupt          WFA (WFIT core)          cum=  2960.0 churn=3
+[window] seed=700 W=100 abrupt          Immediate                cum=  3173.8 churn=3
+[window] seed=700 W=100 abrupt          Replay learner           cum=  3330.2 churn=3
+[window] seed=700 W=100 abrupt          CostAmortized(b=1.0)     cum=  3238.8 churn=3
+[window] seed=700 W=100 abrupt          Oracle                   cum=  2654.2 churn=3
+[window] seed=700 W=100 abrupt          Sustained(k=3,d=0.2)     cum=  3737.9 churn=3
+[window] seed=700 W= 10 noisy           Replay learner           cum=  4181.3 churn=37
+[window] seed=700 W= 10 noisy           WFA (WFIT core)          cum=  5842.2 churn=41
+[window] seed=700 W= 10 noisy           APSC                     cum=  4167.1 churn=37
+[window] seed=700 W= 10 noisy           Oracle                   cum=  4352.6 churn=1
+[window] seed=700 W= 10 noisy           Sustained(k=3,d=0.2)     cum=  5328.6 churn=41
+[window] seed=700 W= 10 noisy           CostAmortized(b=1.0)     cum=  4806.9 churn=41
+[window] seed=700 W= 10 noisy           Immediate                cum=  4088.2 churn=41
+[window] seed=700 W= 50 noisy           Replay learner           cum=  4302.4 churn=1
+[window] seed=700 W= 50 noisy           APSC                     cum=  5185.0 churn=5
+[window] seed=700 W= 50 noisy           CostAmortized(b=1.0)     cum=  5889.2 churn=41
+[window] seed=700 W= 50 noisy           Immediate                cum=  6074.5 churn=41
+[window] seed=700 W= 50 noisy           Oracle                   cum=  4522.9 churn=1
+[window] seed=700 W= 50 noisy           WFA (WFIT core)          cum=  5897.4 churn=39
+[window] seed=700 W= 50 noisy           Sustained(k=3,d=0.2)     cum=  3991.7 churn=1
+[window] seed=700 W=100 noisy           APSC                     cum=  4862.9 churn=5
+[window] seed=700 W=100 noisy           WFA (WFIT core)          cum=  4709.6 churn=7
+[window] seed=700 W=100 noisy           Immediate                cum=  4801.9 churn=15
+[window] seed=700 W=100 noisy           Replay learner           cum=  4511.8 churn=1
+[window] seed=700 W=100 noisy           CostAmortized(b=1.0)     cum=  5303.1 churn=17
+[window] seed=700 W=100 noisy           Oracle                   cum=  4738.2 churn=1
+[window] seed=700 W=100 noisy           Sustained(k=3,d=0.2)     cum=  4451.1 churn=1
+[window] seed=700 W= 10 noisy_drift     Replay learner           cum=  4569.0 churn=51
+[window] seed=700 W= 10 noisy_drift     WFA (WFIT core)          cum=  6098.3 churn=47
+[window] seed=700 W= 10 noisy_drift     APSC                     cum=  4710.3 churn=51
+[window] seed=700 W= 10 noisy_drift     Oracle                   cum=  4637.7 churn=3
+[window] seed=700 W= 10 noisy_drift     Sustained(k=3,d=0.2)     cum=  5226.5 churn=43
+[window] seed=700 W= 10 noisy_drift     CostAmortized(b=1.0)     cum=  5192.5 churn=47
+[window] seed=700 W= 10 noisy_drift     Immediate                cum=  4570.8 churn=53
+[window] seed=700 W= 50 noisy_drift     Replay learner           cum=  5349.4 churn=1
+[window] seed=700 W= 50 noisy_drift     APSC                     cum=  5638.5 churn=7
+[window] seed=700 W= 50 noisy_drift     CostAmortized(b=1.0)     cum=  6657.8 churn=47
+[window] seed=700 W= 50 noisy_drift     Immediate                cum=  6739.0 churn=47
+[window] seed=700 W= 50 noisy_drift     Oracle                   cum=  4575.8 churn=3
+[window] seed=700 W= 50 noisy_drift     WFA (WFIT core)          cum=  6776.8 churn=45
+[window] seed=700 W= 50 noisy_drift     Sustained(k=3,d=0.2)     cum=  4794.9 churn=3
+[window] seed=700 W=100 noisy_drift     APSC                     cum=  5714.6 churn=1
+[window] seed=700 W=100 noisy_drift     WFA (WFIT core)          cum=  5518.6 churn=11
+[window] seed=700 W=100 noisy_drift     Immediate                cum=  6502.7 churn=29
+[window] seed=700 W=100 noisy_drift     Replay learner           cum=  5422.9 churn=1
+[window] seed=700 W=100 noisy_drift     CostAmortized(b=1.0)     cum=  6415.1 churn=23
+[window] seed=700 W=100 noisy_drift     Oracle                   cum=  4840.0 churn=3
+[window] seed=700 W=100 noisy_drift     Sustained(k=3,d=0.2)     cum=  5621.0 churn=1
+[window] seed=700 W= 10 noisy_drift_L3  Replay learner           cum=  3100.1 churn=19
+[window] seed=700 W= 10 noisy_drift_L3  WFA (WFIT core)          cum=  3959.8 churn=19
+[window] seed=700 W= 10 noisy_drift_L3  APSC                     cum=  3285.2 churn=19
+[window] seed=700 W= 10 noisy_drift_L3  Oracle                   cum=  4062.0 churn=3
+[window] seed=700 W= 10 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=  3830.6 churn=19
+[window] seed=700 W= 10 noisy_drift_L3  CostAmortized(b=1.0)     cum=  3752.7 churn=19
+[window] seed=700 W= 10 noisy_drift_L3  Immediate                cum=  3164.5 churn=19
+[window] seed=700 W= 50 noisy_drift_L3  Replay learner           cum=  4662.8 churn=19
+[window] seed=700 W= 50 noisy_drift_L3  APSC                     cum=  4420.9 churn=19
+[window] seed=700 W= 50 noisy_drift_L3  CostAmortized(b=1.0)     cum=  3949.5 churn=19
+[window] seed=700 W= 50 noisy_drift_L3  Immediate                cum=  4236.1 churn=19
+[window] seed=700 W= 50 noisy_drift_L3  Oracle                   cum=  4557.6 churn=3
+[window] seed=700 W= 50 noisy_drift_L3  WFA (WFIT core)          cum=  4523.0 churn=15
+[window] seed=700 W= 50 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=  5995.0 churn=15
+[window] seed=700 W=100 noisy_drift_L3  APSC                     cum=  4438.0 churn=3
+[window] seed=700 W=100 noisy_drift_L3  WFA (WFIT core)          cum=  5211.1 churn=15
+[window] seed=700 W=100 noisy_drift_L3  Immediate                cum=  4813.6 churn=17
+[window] seed=700 W=100 noisy_drift_L3  Replay learner           cum=  5630.2 churn=13
+[window] seed=700 W=100 noisy_drift_L3  CostAmortized(b=1.0)     cum=  5078.3 churn=15
+[window] seed=700 W=100 noisy_drift_L3  Oracle                   cum=  4758.0 churn=3
+[window] seed=700 W=100 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=  5443.0 churn=3
+[window] seed=701 W= 10 abrupt          APSC                     cum=  2822.1 churn=3
+[window] seed=701 W= 10 abrupt          Immediate                cum=  2966.0 churn=7
+[window] seed=701 W= 10 abrupt          Sustained(k=3,d=0.2)     cum=  2743.3 churn=3
+[window] seed=701 W= 10 abrupt          WFA (WFIT core)          cum=  2901.9 churn=3
+[window] seed=701 W= 10 abrupt          Oracle                   cum=  2643.6 churn=3
+[window] seed=701 W= 10 abrupt          CostAmortized(b=1.0)     cum=  2767.4 churn=3
+[window] seed=701 W= 10 abrupt          Replay learner           cum=  3022.7 churn=3
+[window] seed=701 W= 50 abrupt          CostAmortized(b=1.0)     cum=  3073.0 churn=3
+[window] seed=701 W= 50 abrupt          APSC                     cum=  3246.7 churn=3
+[window] seed=701 W= 50 abrupt          Immediate                cum=  3140.3 churn=3
+[window] seed=701 W= 50 abrupt          Oracle                   cum=  3037.5 churn=3
+[window] seed=701 W= 50 abrupt          Replay learner           cum=  2976.4 churn=3
+[window] seed=701 W= 50 abrupt          Sustained(k=3,d=0.2)     cum=  3138.6 churn=3
+[window] seed=701 W= 50 abrupt          WFA (WFIT core)          cum=  2939.5 churn=3
+[window] seed=701 W=100 abrupt          CostAmortized(b=1.0)     cum=  3099.3 churn=3
+[window] seed=701 W=100 abrupt          Replay learner           cum=  3458.1 churn=3
+[window] seed=701 W=100 abrupt          Oracle                   cum=  2885.5 churn=3
+[window] seed=701 W=100 abrupt          APSC                     cum=  3399.3 churn=3
+[window] seed=701 W=100 abrupt          Immediate                cum=  3221.4 churn=3
+[window] seed=701 W=100 abrupt          Sustained(k=3,d=0.2)     cum=  3594.3 churn=3
+[window] seed=701 W=100 abrupt          WFA (WFIT core)          cum=  3172.4 churn=3
+[window] seed=701 W= 10 noisy           APSC                     cum=  3879.3 churn=37
+[window] seed=701 W= 10 noisy           Immediate                cum=  4022.9 churn=37
+[window] seed=701 W= 10 noisy           Sustained(k=3,d=0.2)     cum=  4635.5 churn=33
+[window] seed=701 W= 10 noisy           WFA (WFIT core)          cum=  4994.2 churn=29
+[window] seed=701 W= 10 noisy           Oracle                   cum=  4177.5 churn=1
+[window] seed=701 W= 10 noisy           CostAmortized(b=1.0)     cum=  4317.5 churn=33
+[window] seed=701 W= 10 noisy           Replay learner           cum=  3961.8 churn=37
+[window] seed=701 W= 50 noisy           CostAmortized(b=1.0)     cum=  5561.4 churn=31
+[window] seed=701 W= 50 noisy           APSC                     cum=  4383.8 churn=5
+[window] seed=701 W= 50 noisy           Immediate                cum=  5733.6 churn=31
+[window] seed=701 W= 50 noisy           Oracle                   cum=  3510.4 churn=1
+[window] seed=701 W= 50 noisy           Replay learner           cum=  4271.1 churn=5
+[window] seed=701 W= 50 noisy           Sustained(k=3,d=0.2)     cum=  3969.1 churn=1
+[window] seed=701 W= 50 noisy           WFA (WFIT core)          cum=  5408.7 churn=29
+[window] seed=701 W=100 noisy           CostAmortized(b=1.0)     cum=  4374.7 churn=5
+[window] seed=701 W=100 noisy           Replay learner           cum=  4102.3 churn=1
+[window] seed=701 W=100 noisy           Oracle                   cum=  4168.3 churn=1
+[window] seed=701 W=100 noisy           APSC                     cum=  3830.0 churn=1
+[window] seed=701 W=100 noisy           Immediate                cum=  4414.7 churn=9
+[window] seed=701 W=100 noisy           Sustained(k=3,d=0.2)     cum=  3916.4 churn=1
+[window] seed=701 W=100 noisy           WFA (WFIT core)          cum=  4379.6 churn=5
+[window] seed=701 W= 10 noisy_drift     APSC                     cum=  4131.4 churn=41
+[window] seed=701 W= 10 noisy_drift     Immediate                cum=  3995.5 churn=41
+[window] seed=701 W= 10 noisy_drift     Sustained(k=3,d=0.2)     cum=  4531.9 churn=37
+[window] seed=701 W= 10 noisy_drift     WFA (WFIT core)          cum=  5147.9 churn=37
+[window] seed=701 W= 10 noisy_drift     Oracle                   cum=  4298.8 churn=3
+[window] seed=701 W= 10 noisy_drift     CostAmortized(b=1.0)     cum=  4756.4 churn=37
+[window] seed=701 W= 10 noisy_drift     Replay learner           cum=  4374.4 churn=41
+[window] seed=701 W= 50 noisy_drift     CostAmortized(b=1.0)     cum=  5715.2 churn=35
+[window] seed=701 W= 50 noisy_drift     APSC                     cum=  5333.5 churn=7
+[window] seed=701 W= 50 noisy_drift     Immediate                cum=  5797.7 churn=35
+[window] seed=701 W= 50 noisy_drift     Oracle                   cum=  4908.4 churn=3
+[window] seed=701 W= 50 noisy_drift     Replay learner           cum=  5823.0 churn=7
+[window] seed=701 W= 50 noisy_drift     Sustained(k=3,d=0.2)     cum=  4723.3 churn=3
+[window] seed=701 W= 50 noisy_drift     WFA (WFIT core)          cum=  5820.7 churn=35
+[window] seed=701 W=100 noisy_drift     CostAmortized(b=1.0)     cum=  5713.5 churn=15
+[window] seed=701 W=100 noisy_drift     Replay learner           cum=  4755.5 churn=5
+[window] seed=701 W=100 noisy_drift     Oracle                   cum=  4317.2 churn=3
+[window] seed=701 W=100 noisy_drift     APSC                     cum=  4377.4 churn=3
+[window] seed=701 W=100 noisy_drift     Immediate                cum=  5337.8 churn=21
+[window] seed=701 W=100 noisy_drift     Sustained(k=3,d=0.2)     cum=  5868.1 churn=1
+[window] seed=701 W=100 noisy_drift     WFA (WFIT core)          cum=  5867.7 churn=15
+[window] seed=701 W= 10 noisy_drift_L3  APSC                     cum=  2965.2 churn=9
+[window] seed=701 W= 10 noisy_drift_L3  Immediate                cum=  2903.7 churn=9
+[window] seed=701 W= 10 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=  3000.7 churn=9
+[window] seed=701 W= 10 noisy_drift_L3  WFA (WFIT core)          cum=  3475.3 churn=7
+[window] seed=701 W= 10 noisy_drift_L3  Oracle                   cum=  3181.1 churn=3
+[window] seed=701 W= 10 noisy_drift_L3  CostAmortized(b=1.0)     cum=  2952.5 churn=9
+[window] seed=701 W= 10 noisy_drift_L3  Replay learner           cum=  3335.1 churn=9
+[window] seed=701 W= 50 noisy_drift_L3  CostAmortized(b=1.0)     cum=  3149.5 churn=7
+[window] seed=701 W= 50 noisy_drift_L3  APSC                     cum=  3600.1 churn=7
+[window] seed=701 W= 50 noisy_drift_L3  Immediate                cum=  3321.5 churn=7
+[window] seed=701 W= 50 noisy_drift_L3  Oracle                   cum=  3400.6 churn=3
+[window] seed=701 W= 50 noisy_drift_L3  Replay learner           cum=  3371.4 churn=7
+[window] seed=701 W= 50 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=  3902.4 churn=7
+[window] seed=701 W= 50 noisy_drift_L3  WFA (WFIT core)          cum=  3335.1 churn=7
+[window] seed=701 W=100 noisy_drift_L3  CostAmortized(b=1.0)     cum=  3869.7 churn=7
+[window] seed=701 W=100 noisy_drift_L3  Replay learner           cum=  4452.9 churn=7
+[window] seed=701 W=100 noisy_drift_L3  Oracle                   cum=  3593.0 churn=3
+[window] seed=701 W=100 noisy_drift_L3  APSC                     cum=  3446.0 churn=3
+[window] seed=701 W=100 noisy_drift_L3  Immediate                cum=  3754.3 churn=7
+[window] seed=701 W=100 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=  4236.2 churn=3
+[window] seed=701 W=100 noisy_drift_L3  WFA (WFIT core)          cum=  3889.4 churn=7
+[window] seed=702 W= 10 abrupt          Oracle                   cum=  2518.9 churn=3
+[window] seed=702 W= 10 abrupt          CostAmortized(b=1.0)     cum=  2743.5 churn=3
+[window] seed=702 W= 10 abrupt          APSC                     cum=  2776.1 churn=3
+[window] seed=702 W= 10 abrupt          Immediate                cum=  2843.4 churn=7
+[window] seed=702 W= 10 abrupt          Replay learner           cum=  2881.6 churn=3
+[window] seed=702 W= 10 abrupt          WFA (WFIT core)          cum=  3050.1 churn=3
+[window] seed=702 W= 10 abrupt          Sustained(k=3,d=0.2)     cum=  2798.9 churn=3
+[window] seed=702 W= 50 abrupt          Replay learner           cum=  3107.2 churn=3
+[window] seed=702 W= 50 abrupt          Oracle                   cum=  2961.0 churn=3
+[window] seed=702 W= 50 abrupt          APSC                     cum=  3080.5 churn=3
+[window] seed=702 W= 50 abrupt          WFA (WFIT core)          cum=  2973.7 churn=3
+[window] seed=702 W= 50 abrupt          Immediate                cum=  3059.8 churn=3
+[window] seed=702 W= 50 abrupt          Sustained(k=3,d=0.2)     cum=  3243.5 churn=3
+[window] seed=702 W= 50 abrupt          CostAmortized(b=1.0)     cum=  3009.1 churn=3
+[window] seed=702 W=100 abrupt          CostAmortized(b=1.0)     cum=  3274.9 churn=3
+[window] seed=702 W=100 abrupt          Sustained(k=3,d=0.2)     cum=  3534.3 churn=3
+[window] seed=702 W=100 abrupt          Oracle                   cum=  2879.9 churn=3
+[window] seed=702 W=100 abrupt          Replay learner           cum=  3415.0 churn=3
+[window] seed=702 W=100 abrupt          APSC                     cum=  3330.8 churn=3
+[window] seed=702 W=100 abrupt          WFA (WFIT core)          cum=  3230.0 churn=3
+[window] seed=702 W=100 abrupt          Immediate                cum=  3203.4 churn=3
+[window] seed=702 W= 10 noisy           Oracle                   cum=  4117.0 churn=1
+[window] seed=702 W= 10 noisy           CostAmortized(b=1.0)     cum=  4147.4 churn=33
+[window] seed=702 W= 10 noisy           APSC                     cum=  3990.7 churn=33
+[window] seed=702 W= 10 noisy           Immediate                cum=  3843.2 churn=33
+[window] seed=702 W= 10 noisy           Replay learner           cum=  3906.7 churn=33
+[window] seed=702 W= 10 noisy           WFA (WFIT core)          cum=  4931.9 churn=33
+[window] seed=702 W= 10 noisy           Sustained(k=3,d=0.2)     cum=  4607.1 churn=33
+[window] seed=702 W= 50 noisy           Replay learner           cum=  4756.2 churn=5
+[window] seed=702 W= 50 noisy           Oracle                   cum=  3997.3 churn=1
+[window] seed=702 W= 50 noisy           APSC                     cum=  4367.4 churn=5
+[window] seed=702 W= 50 noisy           WFA (WFIT core)          cum=  5040.6 churn=25
+[window] seed=702 W= 50 noisy           Immediate                cum=  5215.9 churn=33
+[window] seed=702 W= 50 noisy           Sustained(k=3,d=0.2)     cum=  4268.2 churn=1
+[window] seed=702 W= 50 noisy           CostAmortized(b=1.0)     cum=  5208.1 churn=33
+[window] seed=702 W=100 noisy           CostAmortized(b=1.0)     cum=  4691.2 churn=9
+[window] seed=702 W=100 noisy           Sustained(k=3,d=0.2)     cum=  4465.6 churn=1
+[window] seed=702 W=100 noisy           Oracle                   cum=  4511.5 churn=1
+[window] seed=702 W=100 noisy           Replay learner           cum=  4014.1 churn=1
+[window] seed=702 W=100 noisy           APSC                     cum=  5034.7 churn=5
+[window] seed=702 W=100 noisy           WFA (WFIT core)          cum=  4841.5 churn=9
+[window] seed=702 W=100 noisy           Immediate                cum=  4994.9 churn=13
+[window] seed=702 W= 10 noisy_drift     Oracle                   cum=  4151.8 churn=3
+[window] seed=702 W= 10 noisy_drift     CostAmortized(b=1.0)     cum=  4472.2 churn=43
+[window] seed=702 W= 10 noisy_drift     APSC                     cum=  3999.1 churn=35
+[window] seed=702 W= 10 noisy_drift     Immediate                cum=  4291.9 churn=43
+[window] seed=702 W= 10 noisy_drift     Replay learner           cum=  4568.4 churn=41
+[window] seed=702 W= 10 noisy_drift     WFA (WFIT core)          cum=  5505.4 churn=29
+[window] seed=702 W= 10 noisy_drift     Sustained(k=3,d=0.2)     cum=  5142.9 churn=43
+[window] seed=702 W= 50 noisy_drift     Replay learner           cum=  5363.2 churn=1
+[window] seed=702 W= 50 noisy_drift     Oracle                   cum=  4366.2 churn=3
+[window] seed=702 W= 50 noisy_drift     APSC                     cum=  4775.9 churn=7
+[window] seed=702 W= 50 noisy_drift     WFA (WFIT core)          cum=  5884.6 churn=39
+[window] seed=702 W= 50 noisy_drift     Immediate                cum=  6266.5 churn=43
+[window] seed=702 W= 50 noisy_drift     Sustained(k=3,d=0.2)     cum=  4808.6 churn=3
+[window] seed=702 W= 50 noisy_drift     CostAmortized(b=1.0)     cum=  6120.6 churn=43
+[window] seed=702 W=100 noisy_drift     CostAmortized(b=1.0)     cum=  4753.4 churn=7
+[window] seed=702 W=100 noisy_drift     Sustained(k=3,d=0.2)     cum=  4802.3 churn=3
+[window] seed=702 W=100 noisy_drift     Oracle                   cum=  4453.8 churn=3
+[window] seed=702 W=100 noisy_drift     Replay learner           cum=  5202.0 churn=5
+[window] seed=702 W=100 noisy_drift     APSC                     cum=  4961.6 churn=7
+[window] seed=702 W=100 noisy_drift     WFA (WFIT core)          cum=  4755.2 churn=7
+[window] seed=702 W=100 noisy_drift     Immediate                cum=  5110.4 churn=13
+[window] seed=702 W= 10 noisy_drift_L3  Oracle                   cum=  3664.2 churn=3
+[window] seed=702 W= 10 noisy_drift_L3  CostAmortized(b=1.0)     cum=  3338.3 churn=17
+[window] seed=702 W= 10 noisy_drift_L3  APSC                     cum=  3460.2 churn=17
+[window] seed=702 W= 10 noisy_drift_L3  Immediate                cum=  2897.9 churn=17
+[window] seed=702 W= 10 noisy_drift_L3  Replay learner           cum=  3245.5 churn=17
+[window] seed=702 W= 10 noisy_drift_L3  WFA (WFIT core)          cum=  3772.9 churn=15
+[window] seed=702 W= 10 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=  3456.7 churn=17
+[window] seed=702 W= 50 noisy_drift_L3  Replay learner           cum=  3968.9 churn=15
+[window] seed=702 W= 50 noisy_drift_L3  Oracle                   cum=  3802.4 churn=3
+[window] seed=702 W= 50 noisy_drift_L3  APSC                     cum=  3946.0 churn=15
+[window] seed=702 W= 50 noisy_drift_L3  WFA (WFIT core)          cum=  4030.7 churn=15
+[window] seed=702 W= 50 noisy_drift_L3  Immediate                cum=  3857.2 churn=15
+[window] seed=702 W= 50 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=  5485.9 churn=13
+[window] seed=702 W= 50 noisy_drift_L3  CostAmortized(b=1.0)     cum=  3748.8 churn=15
+[window] seed=702 W=100 noisy_drift_L3  CostAmortized(b=1.0)     cum=  5343.5 churn=15
+[window] seed=702 W=100 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=  5036.6 churn=3
+[window] seed=702 W=100 noisy_drift_L3  Oracle                   cum=  3997.3 churn=3
+[window] seed=702 W=100 noisy_drift_L3  Replay learner           cum=  5303.2 churn=3
+[window] seed=702 W=100 noisy_drift_L3  APSC                     cum=  5765.6 churn=7
+[window] seed=702 W=100 noisy_drift_L3  WFA (WFIT core)          cum=  5458.3 churn=15
+[window] seed=702 W=100 noisy_drift_L3  Immediate                cum=  5736.4 churn=15
+[window] seed=703 W= 10 abrupt          Replay learner           cum=  2937.4 churn=3
+[window] seed=703 W= 10 abrupt          Sustained(k=3,d=0.2)     cum=  2888.8 churn=3
+[window] seed=703 W= 10 abrupt          CostAmortized(b=1.0)     cum=  2728.2 churn=3
+[window] seed=703 W= 10 abrupt          Oracle                   cum=  2656.7 churn=3
+[window] seed=703 W= 10 abrupt          Immediate                cum=  3040.0 churn=7
+[window] seed=703 W= 10 abrupt          APSC                     cum=  2810.3 churn=3
+[window] seed=703 W= 10 abrupt          WFA (WFIT core)          cum=  3377.5 churn=3
+[window] seed=703 W= 50 abrupt          Immediate                cum=  2600.3 churn=3
+[window] seed=703 W= 50 abrupt          CostAmortized(b=1.0)     cum=  2644.9 churn=3
+[window] seed=703 W= 50 abrupt          Oracle                   cum=  2695.4 churn=3
+[window] seed=703 W= 50 abrupt          Sustained(k=3,d=0.2)     cum=  3329.8 churn=3
+[window] seed=703 W= 50 abrupt          Replay learner           cum=  2878.9 churn=3
+[window] seed=703 W= 50 abrupt          APSC                     cum=  2828.8 churn=3
+[window] seed=703 W= 50 abrupt          WFA (WFIT core)          cum=  2853.4 churn=3
+[window] seed=703 W=100 abrupt          WFA (WFIT core)          cum=  2981.1 churn=3
+[window] seed=703 W=100 abrupt          CostAmortized(b=1.0)     cum=  3026.6 churn=3
+[window] seed=703 W=100 abrupt          Sustained(k=3,d=0.2)     cum=  3446.9 churn=3
+[window] seed=703 W=100 abrupt          Oracle                   cum=  2964.3 churn=3
+[window] seed=703 W=100 abrupt          APSC                     cum=  3342.6 churn=3
+[window] seed=703 W=100 abrupt          Immediate                cum=  2908.3 churn=3
+[window] seed=703 W=100 abrupt          Replay learner           cum=  3267.5 churn=3
+[window] seed=703 W= 10 noisy           Replay learner           cum=  3951.8 churn=25
+[window] seed=703 W= 10 noisy           Sustained(k=3,d=0.2)     cum=  3828.7 churn=21
+[window] seed=703 W= 10 noisy           CostAmortized(b=1.0)     cum=  4085.2 churn=21
+[window] seed=703 W= 10 noisy           Oracle                   cum=  3695.0 churn=1
+[window] seed=703 W= 10 noisy           Immediate                cum=  3234.5 churn=25
+[window] seed=703 W= 10 noisy           APSC                     cum=  3623.3 churn=25
+[window] seed=703 W= 10 noisy           WFA (WFIT core)          cum=  4124.2 churn=21
+[window] seed=703 W= 50 noisy           Immediate                cum=  4568.5 churn=21
+[window] seed=703 W= 50 noisy           CostAmortized(b=1.0)     cum=  4336.2 churn=21
+[window] seed=703 W= 50 noisy           Oracle                   cum=  3721.6 churn=1
+[window] seed=703 W= 50 noisy           Sustained(k=3,d=0.2)     cum=  3778.0 churn=1
+[window] seed=703 W= 50 noisy           Replay learner           cum=  4122.0 churn=5
+[window] seed=703 W= 50 noisy           APSC                     cum=  4181.0 churn=5
+[window] seed=703 W= 50 noisy           WFA (WFIT core)          cum=  4661.9 churn=21
+[window] seed=703 W=100 noisy           WFA (WFIT core)          cum=  4536.6 churn=9
+[window] seed=703 W=100 noisy           CostAmortized(b=1.0)     cum=  4571.5 churn=9
+[window] seed=703 W=100 noisy           Sustained(k=3,d=0.2)     cum=  4112.2 churn=1
+[window] seed=703 W=100 noisy           Oracle                   cum=  3842.8 churn=1
+[window] seed=703 W=100 noisy           APSC                     cum=  3840.0 churn=1
+[window] seed=703 W=100 noisy           Immediate                cum=  4915.9 churn=13
+[window] seed=703 W=100 noisy           Replay learner           cum=  4088.9 churn=1
+[window] seed=703 W= 10 noisy_drift     Replay learner           cum=  3719.7 churn=27
+[window] seed=703 W= 10 noisy_drift     Sustained(k=3,d=0.2)     cum=  4177.7 churn=27
+[window] seed=703 W= 10 noisy_drift     CostAmortized(b=1.0)     cum=  4342.8 churn=27
+[window] seed=703 W= 10 noisy_drift     Oracle                   cum=  3600.3 churn=3
+[window] seed=703 W= 10 noisy_drift     Immediate                cum=  3704.9 churn=27
+[window] seed=703 W= 10 noisy_drift     APSC                     cum=  3645.6 churn=27
+[window] seed=703 W= 10 noisy_drift     WFA (WFIT core)          cum=  4556.2 churn=21
+[window] seed=703 W= 50 noisy_drift     Immediate                cum=  5095.5 churn=25
+[window] seed=703 W= 50 noisy_drift     CostAmortized(b=1.0)     cum=  5175.4 churn=25
+[window] seed=703 W= 50 noisy_drift     Oracle                   cum=  3808.7 churn=3
+[window] seed=703 W= 50 noisy_drift     Sustained(k=3,d=0.2)     cum=  3632.4 churn=3
+[window] seed=703 W= 50 noisy_drift     Replay learner           cum=  4898.5 churn=7
+[window] seed=703 W= 50 noisy_drift     APSC                     cum=  4835.1 churn=9
+[window] seed=703 W= 50 noisy_drift     WFA (WFIT core)          cum=  4784.0 churn=21
+[window] seed=703 W=100 noisy_drift     WFA (WFIT core)          cum=  4647.9 churn=7
+[window] seed=703 W=100 noisy_drift     CostAmortized(b=1.0)     cum=  4441.5 churn=7
+[window] seed=703 W=100 noisy_drift     Sustained(k=3,d=0.2)     cum=  4612.3 churn=3
+[window] seed=703 W=100 noisy_drift     Oracle                   cum=  3495.5 churn=3
+[window] seed=703 W=100 noisy_drift     APSC                     cum=  4569.3 churn=3
+[window] seed=703 W=100 noisy_drift     Immediate                cum=  5127.0 churn=15
+[window] seed=703 W=100 noisy_drift     Replay learner           cum=  5040.0 churn=3
+[window] seed=703 W= 10 noisy_drift_L3  Replay learner           cum=  3358.3 churn=23
+[window] seed=703 W= 10 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=  3946.7 churn=19
+[window] seed=703 W= 10 noisy_drift_L3  CostAmortized(b=1.0)     cum=  3650.4 churn=19
+[window] seed=703 W= 10 noisy_drift_L3  Oracle                   cum=  4874.2 churn=3
+[window] seed=703 W= 10 noisy_drift_L3  Immediate                cum=  3328.8 churn=23
+[window] seed=703 W= 10 noisy_drift_L3  APSC                     cum=  3352.7 churn=19
+[window] seed=703 W= 10 noisy_drift_L3  WFA (WFIT core)          cum=  5384.5 churn=17
+[window] seed=703 W= 50 noisy_drift_L3  Immediate                cum=  4667.6 churn=19
+[window] seed=703 W= 50 noisy_drift_L3  CostAmortized(b=1.0)     cum=  4844.4 churn=19
+[window] seed=703 W= 50 noisy_drift_L3  Oracle                   cum=  6336.6 churn=3
+[window] seed=703 W= 50 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=  7248.2 churn=15
+[window] seed=703 W= 50 noisy_drift_L3  Replay learner           cum=  5015.3 churn=17
+[window] seed=703 W= 50 noisy_drift_L3  APSC                     cum=  4235.5 churn=19
+[window] seed=703 W= 50 noisy_drift_L3  WFA (WFIT core)          cum=  4810.3 churn=19
+[window] seed=703 W=100 noisy_drift_L3  WFA (WFIT core)          cum=  5679.7 churn=15
+[window] seed=703 W=100 noisy_drift_L3  CostAmortized(b=1.0)     cum=  5733.1 churn=15
+[window] seed=703 W=100 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=  6142.4 churn=3
+[window] seed=703 W=100 noisy_drift_L3  Oracle                   cum=  4908.4 churn=3
+[window] seed=703 W=100 noisy_drift_L3  APSC                     cum=  4634.4 churn=3
+[window] seed=703 W=100 noisy_drift_L3  Immediate                cum=  5975.8 churn=17
+[window] seed=703 W=100 noisy_drift_L3  Replay learner           cum=  5335.0 churn=3
+[window] seed=704 W= 10 abrupt          Oracle                   cum=  2976.7 churn=3
+[window] seed=704 W= 10 abrupt          Sustained(k=3,d=0.2)     cum=  2474.4 churn=3
+[window] seed=704 W= 10 abrupt          WFA (WFIT core)          cum=  3276.1 churn=3
+[window] seed=704 W= 10 abrupt          Replay learner           cum=  2932.7 churn=3
+[window] seed=704 W= 10 abrupt          CostAmortized(b=1.0)     cum=  2748.8 churn=3
+[window] seed=704 W= 10 abrupt          APSC                     cum=  2865.8 churn=3
+[window] seed=704 W= 10 abrupt          Immediate                cum=  3244.6 churn=3
+[window] seed=704 W= 50 abrupt          CostAmortized(b=1.0)     cum=  2850.7 churn=3
+[window] seed=704 W= 50 abrupt          APSC                     cum=  3412.6 churn=3
+[window] seed=704 W= 50 abrupt          WFA (WFIT core)          cum=  3416.8 churn=3
+[window] seed=704 W= 50 abrupt          Replay learner           cum=  3029.3 churn=3
+[window] seed=704 W= 50 abrupt          Sustained(k=3,d=0.2)     cum=  3136.3 churn=3
+[window] seed=704 W= 50 abrupt          Immediate                cum=  3099.3 churn=3
+[window] seed=704 W= 50 abrupt          Oracle                   cum=  3077.7 churn=3
+[window] seed=704 W=100 abrupt          APSC                     cum=  4022.3 churn=3
+[window] seed=704 W=100 abrupt          CostAmortized(b=1.0)     cum=  3800.0 churn=3
+[window] seed=704 W=100 abrupt          Replay learner           cum=  4109.8 churn=3
+[window] seed=704 W=100 abrupt          Oracle                   cum=  3045.2 churn=3
+[window] seed=704 W=100 abrupt          Immediate                cum=  3048.7 churn=3
+[window] seed=704 W=100 abrupt          WFA (WFIT core)          cum=  3165.0 churn=3
+[window] seed=704 W=100 abrupt          Sustained(k=3,d=0.2)     cum=  3608.4 churn=3
+[window] seed=704 W= 10 noisy           Oracle                   cum=  3872.1 churn=1
+[window] seed=704 W= 10 noisy           Sustained(k=3,d=0.2)     cum=  4914.0 churn=37
+[window] seed=704 W= 10 noisy           WFA (WFIT core)          cum=  5594.7 churn=31
+[window] seed=704 W= 10 noisy           Replay learner           cum=  5461.6 churn=23
+[window] seed=704 W= 10 noisy           CostAmortized(b=1.0)     cum=  4597.8 churn=37
+[window] seed=704 W= 10 noisy           APSC                     cum=  4315.7 churn=37
+[window] seed=704 W= 10 noisy           Immediate                cum=  4413.8 churn=37
+[window] seed=704 W= 50 noisy           CostAmortized(b=1.0)     cum=  6560.5 churn=35
+[window] seed=704 W= 50 noisy           APSC                     cum=  4660.6 churn=3
+[window] seed=704 W= 50 noisy           WFA (WFIT core)          cum=  6800.2 churn=31
+[window] seed=704 W= 50 noisy           Replay learner           cum=  4087.8 churn=1
+[window] seed=704 W= 50 noisy           Sustained(k=3,d=0.2)     cum=  4282.7 churn=1
+[window] seed=704 W= 50 noisy           Immediate                cum=  6192.3 churn=35
+[window] seed=704 W= 50 noisy           Oracle                   cum=  4311.0 churn=1
+[window] seed=704 W=100 noisy           APSC                     cum=  4193.5 churn=3
+[window] seed=704 W=100 noisy           CostAmortized(b=1.0)     cum=  5612.5 churn=13
+[window] seed=704 W=100 noisy           Replay learner           cum=  4310.0 churn=1
+[window] seed=704 W=100 noisy           Oracle                   cum=  4209.1 churn=1
+[window] seed=704 W=100 noisy           Immediate                cum=  5590.7 churn=19
+[window] seed=704 W=100 noisy           WFA (WFIT core)          cum=  4242.6 churn=3
+[window] seed=704 W=100 noisy           Sustained(k=3,d=0.2)     cum=  4494.1 churn=1
+[window] seed=704 W= 10 noisy_drift     Oracle                   cum=  3988.1 churn=3
+[window] seed=704 W= 10 noisy_drift     Sustained(k=3,d=0.2)     cum=  4634.7 churn=29
+[window] seed=704 W= 10 noisy_drift     WFA (WFIT core)          cum=  5108.8 churn=25
+[window] seed=704 W= 10 noisy_drift     Replay learner           cum=  4121.1 churn=29
+[window] seed=704 W= 10 noisy_drift     CostAmortized(b=1.0)     cum=  4779.2 churn=29
+[window] seed=704 W= 10 noisy_drift     APSC                     cum=  4150.3 churn=29
+[window] seed=704 W= 10 noisy_drift     Immediate                cum=  3908.3 churn=29
+[window] seed=704 W= 50 noisy_drift     CostAmortized(b=1.0)     cum=  5539.0 churn=29
+[window] seed=704 W= 50 noisy_drift     APSC                     cum=  5630.1 churn=25
+[window] seed=704 W= 50 noisy_drift     WFA (WFIT core)          cum=  4972.9 churn=21
+[window] seed=704 W= 50 noisy_drift     Replay learner           cum=  5067.2 churn=7
+[window] seed=704 W= 50 noisy_drift     Sustained(k=3,d=0.2)     cum=  4750.1 churn=3
+[window] seed=704 W= 50 noisy_drift     Immediate                cum=  5350.2 churn=29
+[window] seed=704 W= 50 noisy_drift     Oracle                   cum=  3971.5 churn=3
+[window] seed=704 W=100 noisy_drift     APSC                     cum=  4952.0 churn=7
+[window] seed=704 W=100 noisy_drift     CostAmortized(b=1.0)     cum=  5122.8 churn=13
+[window] seed=704 W=100 noisy_drift     Replay learner           cum=  5064.9 churn=7
+[window] seed=704 W=100 noisy_drift     Oracle                   cum=  4130.2 churn=3
+[window] seed=704 W=100 noisy_drift     Immediate                cum=  4537.9 churn=13
+[window] seed=704 W=100 noisy_drift     WFA (WFIT core)          cum=  4484.9 churn=5
+[window] seed=704 W=100 noisy_drift     Sustained(k=3,d=0.2)     cum=  5719.6 churn=1
+[window] seed=704 W= 10 noisy_drift_L3  Oracle                   cum=  3567.8 churn=3
+[window] seed=704 W= 10 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=  3296.1 churn=13
+[window] seed=704 W= 10 noisy_drift_L3  WFA (WFIT core)          cum=  3753.1 churn=13
+[window] seed=704 W= 10 noisy_drift_L3  Replay learner           cum=  3245.2 churn=13
+[window] seed=704 W= 10 noisy_drift_L3  CostAmortized(b=1.0)     cum=  3207.4 churn=13
+[window] seed=704 W= 10 noisy_drift_L3  APSC                     cum=  3207.4 churn=13
+[window] seed=704 W= 10 noisy_drift_L3  Immediate                cum=  2918.2 churn=13
+[window] seed=704 W= 50 noisy_drift_L3  CostAmortized(b=1.0)     cum=  3668.4 churn=11
+[window] seed=704 W= 50 noisy_drift_L3  APSC                     cum=  3739.6 churn=11
+[window] seed=704 W= 50 noisy_drift_L3  WFA (WFIT core)          cum=  3842.8 churn=11
+[window] seed=704 W= 50 noisy_drift_L3  Replay learner           cum=  3751.6 churn=11
+[window] seed=704 W= 50 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=  4974.3 churn=11
+[window] seed=704 W= 50 noisy_drift_L3  Immediate                cum=  3701.6 churn=11
+[window] seed=704 W= 50 noisy_drift_L3  Oracle                   cum=  3747.9 churn=3
+[window] seed=704 W=100 noisy_drift_L3  APSC                     cum=  4488.9 churn=5
+[window] seed=704 W=100 noisy_drift_L3  CostAmortized(b=1.0)     cum=  4505.2 churn=11
+[window] seed=704 W=100 noisy_drift_L3  Replay learner           cum=  4646.6 churn=5
+[window] seed=704 W=100 noisy_drift_L3  Oracle                   cum=  3990.7 churn=3
+[window] seed=704 W=100 noisy_drift_L3  Immediate                cum=  4536.0 churn=11
+[window] seed=704 W=100 noisy_drift_L3  WFA (WFIT core)          cum=  4959.0 churn=11
+[window] seed=704 W=100 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=  4602.5 churn=3
+phase window finished in 1384 s

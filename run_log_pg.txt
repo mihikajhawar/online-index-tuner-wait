@@ -1,0 +1,721 @@
+[pg] seed=300 stable          Immediate                cum=   4976.0 ms churn=  1 delay=nan
+[pg] seed=300 stable          APSC-v2 (k0=3)           cum=   5444.4 ms churn=  1 delay=nan
+[pg] seed=300 stable          WFA (WFIT core)          cum=   5266.2 ms churn=  1 delay=nan
+[pg] seed=300 stable          CostAmortized(b=8.0)     cum=   5668.6 ms churn=  1 delay=nan
+[pg] seed=300 stable          CostAmortized(b=1.0)     cum=   5847.0 ms churn=  1 delay=nan
+[pg] seed=300 stable          Sustained(k=3,d=0.2)     cum=   5043.2 ms churn=  1 delay=nan
+[pg] seed=300 stable          Oracle                   cum=   5393.3 ms churn=  1 delay=nan
+[pg] seed=300 stable          APSC                     cum=   5091.8 ms churn=  1 delay=nan
+[pg] seed=300 abrupt          Immediate                cum=   5584.7 ms churn=  3 delay=1
+[pg] seed=300 abrupt          APSC-v2 (k0=3)           cum=   5955.9 ms churn=  3 delay=3
+[pg] seed=300 abrupt          WFA (WFIT core)          cum=   5267.0 ms churn=  3 delay=1
+[pg] seed=300 abrupt          CostAmortized(b=8.0)     cum=   5974.2 ms churn=  3 delay=3
+[pg] seed=300 abrupt          CostAmortized(b=1.0)     cum=   5246.9 ms churn=  3 delay=1
+[pg] seed=300 abrupt          Sustained(k=3,d=0.2)     cum=   5998.4 ms churn=  3 delay=3
+[pg] seed=300 abrupt          Oracle                   cum=   5585.2 ms churn=  3 delay=0
+[pg] seed=300 abrupt          APSC                     cum=   5823.5 ms churn=  3 delay=2
+[pg] seed=300 gradual         Immediate                cum=   6344.5 ms churn=  7 delay=0
+[pg] seed=300 gradual         APSC-v2 (k0=3)           cum=   6115.6 ms churn=  3 delay=4
+[pg] seed=300 gradual         WFA (WFIT core)          cum=   6626.8 ms churn=  3 delay=4
+[pg] seed=300 gradual         CostAmortized(b=8.0)     cum=   6529.8 ms churn=  3 delay=8
+[pg] seed=300 gradual         CostAmortized(b=1.0)     cum=   6431.0 ms churn=  3 delay=3
+[pg] seed=300 gradual         Sustained(k=3,d=0.2)     cum=   6925.5 ms churn=  3 delay=7
+[pg] seed=300 gradual         Oracle                   cum=   5707.2 ms churn=  3 delay=0
+[pg] seed=300 gradual         APSC                     cum=   5623.1 ms churn=  3 delay=4
+[pg] seed=300 noisy           Immediate                cum=   8456.3 ms churn= 29 delay=nan
+[pg] seed=300 noisy           APSC-v2 (k0=3)           cum=   7338.7 ms churn=  5 delay=nan
+[pg] seed=300 noisy           WFA (WFIT core)          cum=   8540.3 ms churn= 29 delay=nan
+[pg] seed=300 noisy           CostAmortized(b=8.0)     cum=   6949.8 ms churn=  1 delay=nan
+[pg] seed=300 noisy           CostAmortized(b=1.0)     cum=   8115.9 ms churn= 29 delay=nan
+[pg] seed=300 noisy           Sustained(k=3,d=0.2)     cum=   6583.3 ms churn=  1 delay=nan
+[pg] seed=300 noisy           Oracle                   cum=   6552.9 ms churn=  1 delay=nan
+[pg] seed=300 noisy           APSC                     cum=   7337.6 ms churn=  5 delay=nan
+[pg] seed=300 noisy_drift     Immediate                cum=  10228.3 ms churn= 39 delay=1
+[pg] seed=300 noisy_drift     APSC-v2 (k0=3)           cum=   9152.3 ms churn=  5 delay=3
+[pg] seed=300 noisy_drift     WFA (WFIT core)          cum=  10640.6 ms churn= 39 delay=1
+[pg] seed=300 noisy_drift     CostAmortized(b=8.0)     cum=   8825.8 ms churn=  7 delay=3
+[pg] seed=300 noisy_drift     CostAmortized(b=1.0)     cum=   9522.7 ms churn= 39 delay=1
+[pg] seed=300 noisy_drift     Sustained(k=3,d=0.2)     cum=   7824.1 ms churn=  3 delay=3
+[pg] seed=300 noisy_drift     Oracle                   cum=   6981.4 ms churn=  3 delay=0
+[pg] seed=300 noisy_drift     APSC                     cum=   8326.2 ms churn=  5 delay=3
+[pg] seed=300 noisy_drift_L1  Immediate                cum=  10655.2 ms churn= 45 delay=1
+[pg] seed=300 noisy_drift_L1  APSC-v2 (k0=3)           cum=   7044.1 ms churn=  3 delay=2
+[pg] seed=300 noisy_drift_L1  WFA (WFIT core)          cum=  10259.9 ms churn= 39 delay=1
+[pg] seed=300 noisy_drift_L1  CostAmortized(b=8.0)     cum=   6928.6 ms churn=  3 delay=5
+[pg] seed=300 noisy_drift_L1  CostAmortized(b=1.0)     cum=  10846.9 ms churn= 45 delay=1
+[pg] seed=300 noisy_drift_L1  Sustained(k=3,d=0.2)     cum=   7147.2 ms churn=  3 delay=3
+[pg] seed=300 noisy_drift_L1  Oracle                   cum=   7023.3 ms churn=  3 delay=0
+[pg] seed=300 noisy_drift_L1  APSC                     cum=   8451.6 ms churn=  3 delay=2
+[pg] seed=300 noisy_drift_L2  Immediate                cum=   7474.6 ms churn= 17 delay=1
+[pg] seed=300 noisy_drift_L2  APSC-v2 (k0=3)           cum=   6342.0 ms churn=  3 delay=3
+[pg] seed=300 noisy_drift_L2  WFA (WFIT core)          cum=   6719.3 ms churn= 17 delay=1
+[pg] seed=300 noisy_drift_L2  CostAmortized(b=8.0)     cum=   6299.0 ms churn=  3 delay=3
+[pg] seed=300 noisy_drift_L2  CostAmortized(b=1.0)     cum=   6592.8 ms churn= 17 delay=1
+[pg] seed=300 noisy_drift_L2  Sustained(k=3,d=0.2)     cum=   6783.7 ms churn=  3 delay=3
+[pg] seed=300 noisy_drift_L2  Oracle                   cum=   5526.7 ms churn=  3 delay=0
+[pg] seed=300 noisy_drift_L2  APSC                     cum=   7756.6 ms churn=  9 delay=3
+[pg] seed=300 noisy_drift_L3  Immediate                cum=   6971.9 ms churn= 19 delay=4
+[pg] seed=300 noisy_drift_L3  APSC-v2 (k0=3)           cum=   7093.6 ms churn= 19 delay=4
+[pg] seed=300 noisy_drift_L3  WFA (WFIT core)          cum=   7187.4 ms churn= 19 delay=4
+[pg] seed=300 noisy_drift_L3  CostAmortized(b=8.0)     cum=   9109.1 ms churn= 13 delay=0
+[pg] seed=300 noisy_drift_L3  CostAmortized(b=1.0)     cum=   7268.3 ms churn= 19 delay=4
+[pg] seed=300 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=   9976.0 ms churn= 13 delay=10
+[pg] seed=300 noisy_drift_L3  Oracle                   cum=   7274.7 ms churn=  3 delay=0
+[pg] seed=300 noisy_drift_L3  APSC                     cum=   7055.9 ms churn= 19 delay=4
+[pg] seed=300 noisy_drift_L5  Immediate                cum=   5274.5 ms churn=  7 delay=1
+[pg] seed=300 noisy_drift_L5  APSC-v2 (k0=3)           cum=   6394.1 ms churn=  7 delay=3
+[pg] seed=300 noisy_drift_L5  WFA (WFIT core)          cum=   5958.3 ms churn=  7 delay=2
+[pg] seed=300 noisy_drift_L5  CostAmortized(b=8.0)     cum=   6943.5 ms churn=  7 delay=3
+[pg] seed=300 noisy_drift_L5  CostAmortized(b=1.0)     cum=   5211.4 ms churn=  7 delay=1
+[pg] seed=300 noisy_drift_L5  Sustained(k=3,d=0.2)     cum=   6375.9 ms churn=  7 delay=3
+[pg] seed=300 noisy_drift_L5  Oracle                   cum=   5271.2 ms churn=  3 delay=0
+[pg] seed=300 noisy_drift_L5  APSC                     cum=   5469.8 ms churn=  7 delay=2
+[pg] seed=301 stable          Sustained(k=3,d=0.2)     cum=   4339.4 ms churn=  1 delay=nan
+[pg] seed=301 stable          CostAmortized(b=8.0)     cum=   4337.3 ms churn=  1 delay=nan
+[pg] seed=301 stable          WFA (WFIT core)          cum=   4431.5 ms churn=  1 delay=nan
+[pg] seed=301 stable          Oracle                   cum=   4501.7 ms churn=  1 delay=nan
+[pg] seed=301 stable          Immediate                cum=   4367.2 ms churn=  1 delay=nan
+[pg] seed=301 stable          CostAmortized(b=1.0)     cum=   4635.1 ms churn=  1 delay=nan
+[pg] seed=301 stable          APSC-v2 (k0=3)           cum=   4576.1 ms churn=  1 delay=nan
+[pg] seed=301 stable          APSC                     cum=   4473.3 ms churn=  1 delay=nan
+[pg] seed=301 abrupt          Sustained(k=3,d=0.2)     cum=   4936.3 ms churn=  3 delay=3
+[pg] seed=301 abrupt          CostAmortized(b=8.0)     cum=   5386.9 ms churn=  3 delay=4
+[pg] seed=301 abrupt          WFA (WFIT core)          cum=   4559.7 ms churn=  3 delay=1
+[pg] seed=301 abrupt          Oracle                   cum=   4550.5 ms churn=  3 delay=0
+[pg] seed=301 abrupt          Immediate                cum=   4584.1 ms churn=  3 delay=1
+[pg] seed=301 abrupt          CostAmortized(b=1.0)     cum=   4668.0 ms churn=  3 delay=1
+[pg] seed=301 abrupt          APSC-v2 (k0=3)           cum=   5107.7 ms churn=  3 delay=3
+[pg] seed=301 abrupt          APSC                     cum=   4794.2 ms churn=  3 delay=2
+[pg] seed=301 gradual         Sustained(k=3,d=0.2)     cum=   5527.7 ms churn=  3 delay=6
+[pg] seed=301 gradual         CostAmortized(b=8.0)     cum=   5656.9 ms churn=  3 delay=7
+[pg] seed=301 gradual         WFA (WFIT core)          cum=   5128.1 ms churn=  3 delay=4
+[pg] seed=301 gradual         Oracle                   cum=   5128.2 ms churn=  3 delay=0
+[pg] seed=301 gradual         Immediate                cum=   5146.8 ms churn=  3 delay=2
+[pg] seed=301 gradual         CostAmortized(b=1.0)     cum=   5328.8 ms churn=  3 delay=3
+[pg] seed=301 gradual         APSC-v2 (k0=3)           cum=   5548.9 ms churn=  3 delay=4
+[pg] seed=301 gradual         APSC                     cum=   4872.6 ms churn=  3 delay=3
+[pg] seed=301 noisy           Sustained(k=3,d=0.2)     cum=   6346.5 ms churn=  1 delay=nan
+[pg] seed=301 noisy           CostAmortized(b=8.0)     cum=   6495.3 ms churn=  1 delay=nan
+[pg] seed=301 noisy           WFA (WFIT core)          cum=   8955.3 ms churn= 31 delay=nan
+[pg] seed=301 noisy           Oracle                   cum=   6567.6 ms churn=  1 delay=nan
+[pg] seed=301 noisy           Immediate                cum=   9003.7 ms churn= 31 delay=nan
+[pg] seed=301 noisy           CostAmortized(b=1.0)     cum=   9341.1 ms churn= 31 delay=nan
+[pg] seed=301 noisy           APSC-v2 (k0=3)           cum=   6814.7 ms churn=  1 delay=nan
+[pg] seed=301 noisy           APSC                     cum=   7772.7 ms churn=  5 delay=nan
+[pg] seed=301 noisy_drift     Sustained(k=3,d=0.2)     cum=   6581.3 ms churn=  3 delay=3
+[pg] seed=301 noisy_drift     CostAmortized(b=8.0)     cum=   6978.8 ms churn=  3 delay=3
+[pg] seed=301 noisy_drift     WFA (WFIT core)          cum=   7887.9 ms churn= 27 delay=1
+[pg] seed=301 noisy_drift     Oracle                   cum=   6178.4 ms churn=  3 delay=0
+[pg] seed=301 noisy_drift     Immediate                cum=   7580.3 ms churn= 27 delay=1
+[pg] seed=301 noisy_drift     CostAmortized(b=1.0)     cum=   8266.3 ms churn= 27 delay=1
+[pg] seed=301 noisy_drift     APSC-v2 (k0=3)           cum=   6515.6 ms churn=  3 delay=0
+[pg] seed=301 noisy_drift     APSC                     cum=   7185.7 ms churn=  7 delay=0
+[pg] seed=301 noisy_drift_L1  Sustained(k=3,d=0.2)     cum=   7875.5 ms churn=  3 delay=13
+[pg] seed=301 noisy_drift_L1  CostAmortized(b=8.0)     cum=   7484.7 ms churn=  3 delay=9
+[pg] seed=301 noisy_drift_L1  WFA (WFIT core)          cum=  11567.3 ms churn= 51 delay=2
+[pg] seed=301 noisy_drift_L1  Oracle                   cum=   6980.8 ms churn=  3 delay=0
+[pg] seed=301 noisy_drift_L1  Immediate                cum=  11194.4 ms churn= 51 delay=2
+[pg] seed=301 noisy_drift_L1  CostAmortized(b=1.0)     cum=  11108.7 ms churn= 51 delay=2
+[pg] seed=301 noisy_drift_L1  APSC-v2 (k0=3)           cum=   7530.6 ms churn=  3 delay=7
+[pg] seed=301 noisy_drift_L1  APSC                     cum=   7996.6 ms churn=  3 delay=7
+[pg] seed=301 noisy_drift_L2  Sustained(k=3,d=0.2)     cum=   8410.9 ms churn=  3 delay=3
+[pg] seed=301 noisy_drift_L2  CostAmortized(b=8.0)     cum=   8274.4 ms churn=  3 delay=4
+[pg] seed=301 noisy_drift_L2  WFA (WFIT core)          cum=   7785.0 ms churn= 27 delay=1
+[pg] seed=301 noisy_drift_L2  Oracle                   cum=   6748.1 ms churn=  3 delay=0
+[pg] seed=301 noisy_drift_L2  Immediate                cum=   8080.4 ms churn= 27 delay=1
+[pg] seed=301 noisy_drift_L2  CostAmortized(b=1.0)     cum=   7582.5 ms churn= 27 delay=1
+[pg] seed=301 noisy_drift_L2  APSC-v2 (k0=3)           cum=   7275.7 ms churn=  3 delay=3
+[pg] seed=301 noisy_drift_L2  APSC                     cum=   8776.0 ms churn=  7 delay=3
+[pg] seed=301 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=   7614.1 ms churn=  9 delay=2
+[pg] seed=301 noisy_drift_L3  CostAmortized(b=8.0)     cum=   7901.7 ms churn=  7 delay=2
+[pg] seed=301 noisy_drift_L3  WFA (WFIT core)          cum=   6305.5 ms churn= 15 delay=0
+[pg] seed=301 noisy_drift_L3  Oracle                   cum=   6489.4 ms churn=  3 delay=0
+[pg] seed=301 noisy_drift_L3  Immediate                cum=   6621.0 ms churn= 15 delay=0
+[pg] seed=301 noisy_drift_L3  CostAmortized(b=1.0)     cum=   6132.7 ms churn= 15 delay=0
+[pg] seed=301 noisy_drift_L3  APSC-v2 (k0=3)           cum=   6451.3 ms churn= 15 delay=0
+[pg] seed=301 noisy_drift_L3  APSC                     cum=   6146.3 ms churn= 15 delay=0
+[pg] seed=301 noisy_drift_L5  Sustained(k=3,d=0.2)     cum=   5434.1 ms churn=  3 delay=9
+[pg] seed=301 noisy_drift_L5  CostAmortized(b=8.0)     cum=   6055.9 ms churn=  3 delay=10
+[pg] seed=301 noisy_drift_L5  WFA (WFIT core)          cum=   6265.0 ms churn=  7 delay=1
+[pg] seed=301 noisy_drift_L5  Oracle                   cum=   5679.6 ms churn=  3 delay=0
+[pg] seed=301 noisy_drift_L5  Immediate                cum=   5370.6 ms churn=  7 delay=1
+[pg] seed=301 noisy_drift_L5  CostAmortized(b=1.0)     cum=   5347.2 ms churn=  7 delay=1
+[pg] seed=301 noisy_drift_L5  APSC-v2 (k0=3)           cum=   5113.1 ms churn=  3 delay=8
+[pg] seed=301 noisy_drift_L5  APSC                     cum=   5445.7 ms churn=  3 delay=8
+[pg] seed=302 stable          APSC-v2 (k0=3)           cum=   4389.7 ms churn=  1 delay=nan
+[pg] seed=302 stable          APSC                     cum=   4710.1 ms churn=  1 delay=nan
+[pg] seed=302 stable          Oracle                   cum=   4839.1 ms churn=  1 delay=nan
+[pg] seed=302 stable          CostAmortized(b=1.0)     cum=   4688.9 ms churn=  1 delay=nan
+[pg] seed=302 stable          Immediate                cum=   4480.4 ms churn=  1 delay=nan
+[pg] seed=302 stable          CostAmortized(b=8.0)     cum=   4589.4 ms churn=  1 delay=nan
+[pg] seed=302 stable          WFA (WFIT core)          cum=   4537.3 ms churn=  1 delay=nan
+[pg] seed=302 stable          Sustained(k=3,d=0.2)     cum=   4481.7 ms churn=  1 delay=nan
+[pg] seed=302 abrupt          APSC-v2 (k0=3)           cum=   5175.6 ms churn=  3 delay=3
+[pg] seed=302 abrupt          APSC                     cum=   5019.9 ms churn=  3 delay=2
+[pg] seed=302 abrupt          Oracle                   cum=   4934.5 ms churn=  3 delay=0
+[pg] seed=302 abrupt          CostAmortized(b=1.0)     cum=   5038.2 ms churn=  3 delay=1
+[pg] seed=302 abrupt          Immediate                cum=   4926.3 ms churn=  3 delay=1
+[pg] seed=302 abrupt          CostAmortized(b=8.0)     cum=   5377.0 ms churn=  3 delay=3
+[pg] seed=302 abrupt          WFA (WFIT core)          cum=   5422.7 ms churn=  3 delay=1
+[pg] seed=302 abrupt          Sustained(k=3,d=0.2)     cum=   5644.2 ms churn=  3 delay=3
+[pg] seed=302 gradual         APSC-v2 (k0=3)           cum=   5436.5 ms churn=  3 delay=3
+[pg] seed=302 gradual         APSC                     cum=   5879.4 ms churn=  3 delay=3
+[pg] seed=302 gradual         Oracle                   cum=   6427.1 ms churn=  3 delay=0
+[pg] seed=302 gradual         CostAmortized(b=1.0)     cum=   5785.7 ms churn=  3 delay=0
+[pg] seed=302 gradual         Immediate                cum=   6060.6 ms churn=  7 delay=0
+[pg] seed=302 gradual         CostAmortized(b=8.0)     cum=   6367.9 ms churn=  3 delay=7
+[pg] seed=302 gradual         WFA (WFIT core)          cum=   5860.4 ms churn=  3 delay=5
+[pg] seed=302 gradual         Sustained(k=3,d=0.2)     cum=   6788.4 ms churn=  3 delay=8
+[pg] seed=302 noisy           APSC-v2 (k0=3)           cum=   7524.2 ms churn=  5 delay=nan
+[pg] seed=302 noisy           APSC                     cum=   7072.6 ms churn=  5 delay=nan
+[pg] seed=302 noisy           Oracle                   cum=   6310.5 ms churn=  1 delay=nan
+[pg] seed=302 noisy           CostAmortized(b=1.0)     cum=   8158.6 ms churn= 29 delay=nan
+[pg] seed=302 noisy           Immediate                cum=   8283.1 ms churn= 29 delay=nan
+[pg] seed=302 noisy           CostAmortized(b=8.0)     cum=   6826.2 ms churn=  1 delay=nan
+[pg] seed=302 noisy           WFA (WFIT core)          cum=   8361.4 ms churn= 25 delay=nan
+[pg] seed=302 noisy           Sustained(k=3,d=0.2)     cum=   6508.8 ms churn=  1 delay=nan
+[pg] seed=302 noisy_drift     APSC-v2 (k0=3)           cum=   6997.9 ms churn=  5 delay=3
+[pg] seed=302 noisy_drift     APSC                     cum=   7206.7 ms churn=  5 delay=3
+[pg] seed=302 noisy_drift     Oracle                   cum=   6153.1 ms churn=  3 delay=0
+[pg] seed=302 noisy_drift     CostAmortized(b=1.0)     cum=   8356.5 ms churn= 27 delay=1
+[pg] seed=302 noisy_drift     Immediate                cum=   7528.4 ms churn= 27 delay=1
+[pg] seed=302 noisy_drift     CostAmortized(b=8.0)     cum=   6471.1 ms churn=  3 delay=3
+[pg] seed=302 noisy_drift     WFA (WFIT core)          cum=   8230.5 ms churn= 27 delay=1
+[pg] seed=302 noisy_drift     Sustained(k=3,d=0.2)     cum=   6613.5 ms churn=  3 delay=3
+[pg] seed=302 noisy_drift_L1  APSC-v2 (k0=3)           cum=   6395.4 ms churn=  3 delay=1
+[pg] seed=302 noisy_drift_L1  APSC                     cum=   6223.6 ms churn=  3 delay=1
+[pg] seed=302 noisy_drift_L1  Oracle                   cum=   6055.0 ms churn=  3 delay=0
+[pg] seed=302 noisy_drift_L1  CostAmortized(b=1.0)     cum=   8773.3 ms churn= 27 delay=0
+[pg] seed=302 noisy_drift_L1  Immediate                cum=   8448.6 ms churn= 27 delay=0
+[pg] seed=302 noisy_drift_L1  CostAmortized(b=8.0)     cum=   6468.6 ms churn=  3 delay=2
+[pg] seed=302 noisy_drift_L1  WFA (WFIT core)          cum=   8195.9 ms churn= 27 delay=0
+[pg] seed=302 noisy_drift_L1  Sustained(k=3,d=0.2)     cum=   6534.5 ms churn=  3 delay=2
+[pg] seed=302 noisy_drift_L2  APSC-v2 (k0=3)           cum=   8878.0 ms churn=  3 delay=15
+[pg] seed=302 noisy_drift_L2  APSC                     cum=   9640.8 ms churn=  7 delay=15
+[pg] seed=302 noisy_drift_L2  Oracle                   cum=   7750.1 ms churn=  3 delay=0
+[pg] seed=302 noisy_drift_L2  CostAmortized(b=1.0)     cum=   8520.8 ms churn= 25 delay=3
+[pg] seed=302 noisy_drift_L2  Immediate                cum=   8221.1 ms churn= 25 delay=3
+[pg] seed=302 noisy_drift_L2  CostAmortized(b=8.0)     cum=   8786.6 ms churn=  7 delay=7
+[pg] seed=302 noisy_drift_L2  WFA (WFIT core)          cum=   8499.1 ms churn= 25 delay=3
+[pg] seed=302 noisy_drift_L2  Sustained(k=3,d=0.2)     cum=   9344.5 ms churn=  3 delay=15
+[pg] seed=302 noisy_drift_L3  APSC-v2 (k0=3)           cum=   7902.7 ms churn= 15 delay=1
+[pg] seed=302 noisy_drift_L3  APSC                     cum=   7831.0 ms churn= 15 delay=1
+[pg] seed=302 noisy_drift_L3  Oracle                   cum=   7369.0 ms churn=  3 delay=0
+[pg] seed=302 noisy_drift_L3  CostAmortized(b=1.0)     cum=   7030.9 ms churn= 15 delay=1
+[pg] seed=302 noisy_drift_L3  Immediate                cum=   6755.8 ms churn= 15 delay=1
+[pg] seed=302 noisy_drift_L3  CostAmortized(b=8.0)     cum=   8570.4 ms churn=  9 delay=3
+[pg] seed=302 noisy_drift_L3  WFA (WFIT core)          cum=   6776.5 ms churn= 15 delay=1
+[pg] seed=302 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=   9396.8 ms churn= 13 delay=3
+[pg] seed=302 noisy_drift_L5  APSC-v2 (k0=3)           cum=   6302.9 ms churn=  5 delay=7
+[pg] seed=302 noisy_drift_L5  APSC                     cum=   5699.9 ms churn=  5 delay=6
+[pg] seed=302 noisy_drift_L5  Oracle                   cum=   6305.4 ms churn=  3 delay=0
+[pg] seed=302 noisy_drift_L5  CostAmortized(b=1.0)     cum=   5595.5 ms churn=  5 delay=5
+[pg] seed=302 noisy_drift_L5  Immediate                cum=   5401.7 ms churn=  5 delay=5
+[pg] seed=302 noisy_drift_L5  CostAmortized(b=8.0)     cum=   6315.1 ms churn=  5 delay=7
+[pg] seed=302 noisy_drift_L5  WFA (WFIT core)          cum=   5798.1 ms churn=  5 delay=5
+[pg] seed=302 noisy_drift_L5  Sustained(k=3,d=0.2)     cum=   6161.6 ms churn=  5 delay=7
+[pg] seed=303 stable          APSC-v2 (k0=3)           cum=   5268.0 ms churn=  1 delay=nan
+[pg] seed=303 stable          APSC                     cum=   4957.1 ms churn=  1 delay=nan
+[pg] seed=303 stable          Immediate                cum=   5121.9 ms churn=  1 delay=nan
+[pg] seed=303 stable          CostAmortized(b=8.0)     cum=   5024.2 ms churn=  1 delay=nan
+[pg] seed=303 stable          CostAmortized(b=1.0)     cum=   5242.1 ms churn=  1 delay=nan
+[pg] seed=303 stable          Oracle                   cum=   5424.3 ms churn=  1 delay=nan
+[pg] seed=303 stable          WFA (WFIT core)          cum=   4726.4 ms churn=  1 delay=nan
+[pg] seed=303 stable          Sustained(k=3,d=0.2)     cum=   5016.4 ms churn=  1 delay=nan
+[pg] seed=303 abrupt          APSC-v2 (k0=3)           cum=   5377.4 ms churn=  3 delay=3
+[pg] seed=303 abrupt          APSC                     cum=   5418.2 ms churn=  3 delay=2
+[pg] seed=303 abrupt          Immediate                cum=   4766.9 ms churn=  3 delay=1
+[pg] seed=303 abrupt          CostAmortized(b=8.0)     cum=   5091.2 ms churn=  3 delay=3
+[pg] seed=303 abrupt          CostAmortized(b=1.0)     cum=   4826.9 ms churn=  3 delay=1
+[pg] seed=303 abrupt          Oracle                   cum=   4459.6 ms churn=  3 delay=0
+[pg] seed=303 abrupt          WFA (WFIT core)          cum=   4641.1 ms churn=  3 delay=1
+[pg] seed=303 abrupt          Sustained(k=3,d=0.2)     cum=   5382.6 ms churn=  3 delay=3
+[pg] seed=303 gradual         APSC-v2 (k0=3)           cum=   5573.2 ms churn=  3 delay=3
+[pg] seed=303 gradual         APSC                     cum=   5246.3 ms churn=  3 delay=2
+[pg] seed=303 gradual         Immediate                cum=   5628.5 ms churn=  3 delay=1
+[pg] seed=303 gradual         CostAmortized(b=8.0)     cum=   5877.4 ms churn=  3 delay=6
+[pg] seed=303 gradual         CostAmortized(b=1.0)     cum=   6156.9 ms churn=  3 delay=2
+[pg] seed=303 gradual         Oracle                   cum=   5810.0 ms churn=  3 delay=0
+[pg] seed=303 gradual         WFA (WFIT core)          cum=   6419.1 ms churn=  3 delay=5
+[pg] seed=303 gradual         Sustained(k=3,d=0.2)     cum=   6162.3 ms churn=  3 delay=5
+[pg] seed=303 noisy           APSC-v2 (k0=3)           cum=   8518.7 ms churn=  5 delay=nan
+[pg] seed=303 noisy           APSC                     cum=   7788.4 ms churn=  5 delay=nan
+[pg] seed=303 noisy           Immediate                cum=   8823.0 ms churn= 33 delay=nan
+[pg] seed=303 noisy           CostAmortized(b=8.0)     cum=   7328.1 ms churn=  1 delay=nan
+[pg] seed=303 noisy           CostAmortized(b=1.0)     cum=   9746.0 ms churn= 33 delay=nan
+[pg] seed=303 noisy           Oracle                   cum=   6808.4 ms churn=  1 delay=nan
+[pg] seed=303 noisy           WFA (WFIT core)          cum=   9467.6 ms churn= 33 delay=nan
+[pg] seed=303 noisy           Sustained(k=3,d=0.2)     cum=   7172.2 ms churn=  1 delay=nan
+[pg] seed=303 noisy_drift     APSC-v2 (k0=3)           cum=   8411.8 ms churn=  5 delay=3
+[pg] seed=303 noisy_drift     APSC                     cum=   8438.6 ms churn=  5 delay=3
+[pg] seed=303 noisy_drift     Immediate                cum=   8409.4 ms churn= 27 delay=1
+[pg] seed=303 noisy_drift     CostAmortized(b=8.0)     cum=   7455.2 ms churn=  3 delay=3
+[pg] seed=303 noisy_drift     CostAmortized(b=1.0)     cum=   7844.1 ms churn= 27 delay=1
+[pg] seed=303 noisy_drift     Oracle                   cum=   6554.5 ms churn=  3 delay=0
+[pg] seed=303 noisy_drift     WFA (WFIT core)          cum=   7945.6 ms churn= 27 delay=1
+[pg] seed=303 noisy_drift     Sustained(k=3,d=0.2)     cum=   7412.9 ms churn=  3 delay=3
+[pg] seed=303 noisy_drift_L1  APSC-v2 (k0=3)           cum=   7500.2 ms churn=  3 delay=5
+[pg] seed=303 noisy_drift_L1  APSC                     cum=   7539.7 ms churn=  3 delay=5
+[pg] seed=303 noisy_drift_L1  Immediate                cum=  11091.8 ms churn= 53 delay=2
+[pg] seed=303 noisy_drift_L1  CostAmortized(b=8.0)     cum=   7264.2 ms churn=  3 delay=7
+[pg] seed=303 noisy_drift_L1  CostAmortized(b=1.0)     cum=  10909.8 ms churn= 53 delay=2
+[pg] seed=303 noisy_drift_L1  Oracle                   cum=   7393.1 ms churn=  3 delay=0
+[pg] seed=303 noisy_drift_L1  WFA (WFIT core)          cum=  11671.7 ms churn= 53 delay=2
+[pg] seed=303 noisy_drift_L1  Sustained(k=3,d=0.2)     cum=   8904.7 ms churn=  1 delay=20
+[pg] seed=303 noisy_drift_L2  APSC-v2 (k0=3)           cum=   8456.9 ms churn=  7 delay=9
+[pg] seed=303 noisy_drift_L2  APSC                     cum=   7728.5 ms churn=  7 delay=0
+[pg] seed=303 noisy_drift_L2  Immediate                cum=   7560.8 ms churn= 21 delay=1
+[pg] seed=303 noisy_drift_L2  CostAmortized(b=8.0)     cum=   7498.7 ms churn=  3 delay=9
+[pg] seed=303 noisy_drift_L2  CostAmortized(b=1.0)     cum=   7640.9 ms churn= 21 delay=1
+[pg] seed=303 noisy_drift_L2  Oracle                   cum=   6442.2 ms churn=  3 delay=0
+[pg] seed=303 noisy_drift_L2  WFA (WFIT core)          cum=   7818.9 ms churn= 21 delay=1
+[pg] seed=303 noisy_drift_L2  Sustained(k=3,d=0.2)     cum=   7218.6 ms churn=  3 delay=9
+[pg] seed=303 noisy_drift_L3  APSC-v2 (k0=3)           cum=   8238.9 ms churn= 11 delay=4
+[pg] seed=303 noisy_drift_L3  APSC                     cum=   7645.9 ms churn= 11 delay=4
+[pg] seed=303 noisy_drift_L3  Immediate                cum=   6708.3 ms churn= 19 delay=1
+[pg] seed=303 noisy_drift_L3  CostAmortized(b=8.0)     cum=   8303.6 ms churn=  9 delay=3
+[pg] seed=303 noisy_drift_L3  CostAmortized(b=1.0)     cum=   7078.8 ms churn= 19 delay=1
+[pg] seed=303 noisy_drift_L3  Oracle                   cum=   7240.2 ms churn=  3 delay=0
+[pg] seed=303 noisy_drift_L3  WFA (WFIT core)          cum=   6685.9 ms churn= 19 delay=1
+[pg] seed=303 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=   8969.2 ms churn= 13 delay=3
+[pg] seed=303 noisy_drift_L5  APSC-v2 (k0=3)           cum=   6112.4 ms churn=  9 delay=3
+[pg] seed=303 noisy_drift_L5  APSC                     cum=   5541.2 ms churn=  9 delay=3
+[pg] seed=303 noisy_drift_L5  Immediate                cum=   5741.3 ms churn=  9 delay=3
+[pg] seed=303 noisy_drift_L5  CostAmortized(b=8.0)     cum=   7532.1 ms churn=  9 delay=5
+[pg] seed=303 noisy_drift_L5  CostAmortized(b=1.0)     cum=   5780.2 ms churn=  9 delay=3
+[pg] seed=303 noisy_drift_L5  Oracle                   cum=   6406.0 ms churn=  3 delay=0
+[pg] seed=303 noisy_drift_L5  WFA (WFIT core)          cum=   5331.2 ms churn=  9 delay=3
+[pg] seed=303 noisy_drift_L5  Sustained(k=3,d=0.2)     cum=   7266.6 ms churn=  9 delay=5
+[pg] seed=304 stable          CostAmortized(b=8.0)     cum=   4717.5 ms churn=  1 delay=nan
+[pg] seed=304 stable          APSC-v2 (k0=3)           cum=   4613.8 ms churn=  1 delay=nan
+[pg] seed=304 stable          WFA (WFIT core)          cum=   4443.0 ms churn=  1 delay=nan
+[pg] seed=304 stable          APSC                     cum=   4436.8 ms churn=  1 delay=nan
+[pg] seed=304 stable          Sustained(k=3,d=0.2)     cum=   5050.1 ms churn=  1 delay=nan
+[pg] seed=304 stable          CostAmortized(b=1.0)     cum=   4764.7 ms churn=  1 delay=nan
+[pg] seed=304 stable          Immediate                cum=   4459.7 ms churn=  1 delay=nan
+[pg] seed=304 stable          Oracle                   cum=   4597.0 ms churn=  1 delay=nan
+[pg] seed=304 abrupt          CostAmortized(b=8.0)     cum=   5371.1 ms churn=  3 delay=3
+[pg] seed=304 abrupt          APSC-v2 (k0=3)           cum=   5073.7 ms churn=  3 delay=3
+[pg] seed=304 abrupt          WFA (WFIT core)          cum=   4644.0 ms churn=  3 delay=1
+[pg] seed=304 abrupt          APSC                     cum=   5222.6 ms churn=  3 delay=2
+[pg] seed=304 abrupt          Sustained(k=3,d=0.2)     cum=   5726.1 ms churn=  3 delay=3
+[pg] seed=304 abrupt          CostAmortized(b=1.0)     cum=   4545.1 ms churn=  3 delay=1
+[pg] seed=304 abrupt          Immediate                cum=   4666.5 ms churn=  3 delay=1
+[pg] seed=304 abrupt          Oracle                   cum=   4375.8 ms churn=  3 delay=0
+[pg] seed=304 gradual         CostAmortized(b=8.0)     cum=   5872.5 ms churn=  3 delay=7
+[pg] seed=304 gradual         APSC-v2 (k0=3)           cum=   5355.8 ms churn=  3 delay=4
+[pg] seed=304 gradual         WFA (WFIT core)          cum=   5528.9 ms churn=  3 delay=3
+[pg] seed=304 gradual         APSC                     cum=   5491.7 ms churn=  3 delay=4
+[pg] seed=304 gradual         Sustained(k=3,d=0.2)     cum=   5606.2 ms churn=  3 delay=5
+[pg] seed=304 gradual         CostAmortized(b=1.0)     cum=   5441.9 ms churn=  3 delay=1
+[pg] seed=304 gradual         Immediate                cum=   5421.0 ms churn=  7 delay=1
+[pg] seed=304 gradual         Oracle                   cum=   5122.8 ms churn=  3 delay=0
+[pg] seed=304 noisy           CostAmortized(b=8.0)     cum=   7372.5 ms churn=  1 delay=nan
+[pg] seed=304 noisy           APSC-v2 (k0=3)           cum=   7081.8 ms churn=  1 delay=nan
+[pg] seed=304 noisy           WFA (WFIT core)          cum=   9951.7 ms churn= 41 delay=nan
+[pg] seed=304 noisy           APSC                     cum=   8498.5 ms churn=  5 delay=nan
+[pg] seed=304 noisy           Sustained(k=3,d=0.2)     cum=   7516.4 ms churn=  1 delay=nan
+[pg] seed=304 noisy           CostAmortized(b=1.0)     cum=   9745.1 ms churn= 41 delay=nan
+[pg] seed=304 noisy           Immediate                cum=   9713.7 ms churn= 41 delay=nan
+[pg] seed=304 noisy           Oracle                   cum=   7558.3 ms churn=  1 delay=nan
+[pg] seed=304 noisy_drift     CostAmortized(b=8.0)     cum=   8096.0 ms churn=  5 delay=7
+[pg] seed=304 noisy_drift     APSC-v2 (k0=3)           cum=   8803.2 ms churn=  7 delay=7
+[pg] seed=304 noisy_drift     WFA (WFIT core)          cum=   8510.9 ms churn= 25 delay=2
+[pg] seed=304 noisy_drift     APSC                     cum=   8407.4 ms churn=  7 delay=7
+[pg] seed=304 noisy_drift     Sustained(k=3,d=0.2)     cum=   8168.8 ms churn=  3 delay=7
+[pg] seed=304 noisy_drift     CostAmortized(b=1.0)     cum=   9109.7 ms churn= 33 delay=2
+[pg] seed=304 noisy_drift     Immediate                cum=   8940.6 ms churn= 33 delay=2
+[pg] seed=304 noisy_drift     Oracle                   cum=   7660.2 ms churn=  3 delay=0
+[pg] seed=304 noisy_drift_L1  CostAmortized(b=8.0)     cum=   7820.0 ms churn=  3 delay=6
+[pg] seed=304 noisy_drift_L1  APSC-v2 (k0=3)           cum=   7446.1 ms churn=  3 delay=2
+[pg] seed=304 noisy_drift_L1  WFA (WFIT core)          cum=  11419.1 ms churn= 47 delay=1
+[pg] seed=304 noisy_drift_L1  APSC                     cum=   7569.1 ms churn=  3 delay=2
+[pg] seed=304 noisy_drift_L1  Sustained(k=3,d=0.2)     cum=   8983.1 ms churn=  3 delay=10
+[pg] seed=304 noisy_drift_L1  CostAmortized(b=1.0)     cum=  11830.5 ms churn= 47 delay=1
+[pg] seed=304 noisy_drift_L1  Immediate                cum=  11680.4 ms churn= 47 delay=1
+[pg] seed=304 noisy_drift_L1  Oracle                   cum=   8446.1 ms churn=  3 delay=0
+[pg] seed=304 noisy_drift_L2  CostAmortized(b=8.0)     cum=   7249.9 ms churn=  3 delay=1
+[pg] seed=304 noisy_drift_L2  APSC-v2 (k0=3)           cum=   7529.1 ms churn=  3 delay=2
+[pg] seed=304 noisy_drift_L2  WFA (WFIT core)          cum=   8370.0 ms churn= 23 delay=0
+[pg] seed=304 noisy_drift_L2  APSC                     cum=   8584.4 ms churn=  7 delay=2
+[pg] seed=304 noisy_drift_L2  Sustained(k=3,d=0.2)     cum=   8468.9 ms churn=  3 delay=2
+[pg] seed=304 noisy_drift_L2  CostAmortized(b=1.0)     cum=   7834.0 ms churn= 23 delay=0
+[pg] seed=304 noisy_drift_L2  Immediate                cum=   7569.2 ms churn= 23 delay=0
+[pg] seed=304 noisy_drift_L2  Oracle                   cum=   7172.4 ms churn=  3 delay=0
+[pg] seed=304 noisy_drift_L3  CostAmortized(b=8.0)     cum=  10027.3 ms churn= 13 delay=6
+[pg] seed=304 noisy_drift_L3  APSC-v2 (k0=3)           cum=   8285.2 ms churn= 19 delay=4
+[pg] seed=304 noisy_drift_L3  WFA (WFIT core)          cum=   8354.7 ms churn= 19 delay=4
+[pg] seed=304 noisy_drift_L3  APSC                     cum=   7955.0 ms churn= 19 delay=4
+[pg] seed=304 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=  10876.3 ms churn= 15 delay=6
+[pg] seed=304 noisy_drift_L3  CostAmortized(b=1.0)     cum=   7591.6 ms churn= 19 delay=4
+[pg] seed=304 noisy_drift_L3  Immediate                cum=   7039.8 ms churn= 19 delay=4
+[pg] seed=304 noisy_drift_L3  Oracle                   cum=   7585.2 ms churn=  3 delay=0
+[pg] seed=304 noisy_drift_L5  CostAmortized(b=8.0)     cum=   6913.9 ms churn=  7 delay=8
+[pg] seed=304 noisy_drift_L5  APSC-v2 (k0=3)           cum=   5494.5 ms churn=  7 delay=6
+[pg] seed=304 noisy_drift_L5  WFA (WFIT core)          cum=   5143.3 ms churn=  7 delay=6
+[pg] seed=304 noisy_drift_L5  APSC                     cum=   5771.1 ms churn=  7 delay=6
+[pg] seed=304 noisy_drift_L5  Sustained(k=3,d=0.2)     cum=   6826.3 ms churn=  7 delay=8
+[pg] seed=304 noisy_drift_L5  CostAmortized(b=1.0)     cum=   5166.0 ms churn=  7 delay=6
+[pg] seed=304 noisy_drift_L5  Immediate                cum=   4927.4 ms churn=  7 delay=6
+[pg] seed=304 noisy_drift_L5  Oracle                   cum=   6976.7 ms churn=  3 delay=0
+[pg] seed=305 stable          WFA (WFIT core)          cum=   5291.8 ms churn=  1 delay=nan
+[pg] seed=305 stable          CostAmortized(b=8.0)     cum=   4502.0 ms churn=  1 delay=nan
+[pg] seed=305 stable          Sustained(k=3,d=0.2)     cum=   4491.3 ms churn=  1 delay=nan
+[pg] seed=305 stable          APSC-v2 (k0=3)           cum=   4857.2 ms churn=  1 delay=nan
+[pg] seed=305 stable          Oracle                   cum=   5004.9 ms churn=  1 delay=nan
+[pg] seed=305 stable          CostAmortized(b=1.0)     cum=   4732.8 ms churn=  1 delay=nan
+[pg] seed=305 stable          APSC                     cum=   4424.8 ms churn=  1 delay=nan
+[pg] seed=305 stable          Immediate                cum=   4569.0 ms churn=  1 delay=nan
+[pg] seed=305 abrupt          WFA (WFIT core)          cum=   5018.7 ms churn=  3 delay=1
+[pg] seed=305 abrupt          CostAmortized(b=8.0)     cum=   5203.6 ms churn=  3 delay=3
+[pg] seed=305 abrupt          Sustained(k=3,d=0.2)     cum=   5410.2 ms churn=  3 delay=3
+[pg] seed=305 abrupt          APSC-v2 (k0=3)           cum=   5071.1 ms churn=  3 delay=3
+[pg] seed=305 abrupt          Oracle                   cum=   4447.9 ms churn=  3 delay=0
+[pg] seed=305 abrupt          CostAmortized(b=1.0)     cum=   5399.6 ms churn=  3 delay=1
+[pg] seed=305 abrupt          APSC                     cum=   5053.2 ms churn=  3 delay=2
+[pg] seed=305 abrupt          Immediate                cum=   4975.8 ms churn=  3 delay=1
+[pg] seed=305 gradual         WFA (WFIT core)          cum=   5724.1 ms churn=  3 delay=5
+[pg] seed=305 gradual         CostAmortized(b=8.0)     cum=   6230.7 ms churn=  3 delay=7
+[pg] seed=305 gradual         Sustained(k=3,d=0.2)     cum=   6114.1 ms churn=  3 delay=6
+[pg] seed=305 gradual         APSC-v2 (k0=3)           cum=   5514.7 ms churn=  3 delay=5
+[pg] seed=305 gradual         Oracle                   cum=   5189.5 ms churn=  3 delay=0
+[pg] seed=305 gradual         CostAmortized(b=1.0)     cum=   5301.8 ms churn=  3 delay=4
+[pg] seed=305 gradual         APSC                     cum=   5304.7 ms churn=  3 delay=4
+[pg] seed=305 gradual         Immediate                cum=   5295.2 ms churn=  3 delay=3
+[pg] seed=305 noisy           WFA (WFIT core)          cum=   8221.1 ms churn= 25 delay=nan
+[pg] seed=305 noisy           CostAmortized(b=8.0)     cum=   6058.4 ms churn=  1 delay=nan
+[pg] seed=305 noisy           Sustained(k=3,d=0.2)     cum=   6209.1 ms churn=  1 delay=nan
+[pg] seed=305 noisy           APSC-v2 (k0=3)           cum=   6115.4 ms churn=  1 delay=nan
+[pg] seed=305 noisy           Oracle                   cum=   6122.8 ms churn=  1 delay=nan
+[pg] seed=305 noisy           CostAmortized(b=1.0)     cum=   9098.3 ms churn= 33 delay=nan
+[pg] seed=305 noisy           APSC                     cum=   6608.4 ms churn=  1 delay=nan
+[pg] seed=305 noisy           Immediate                cum=   9115.1 ms churn= 33 delay=nan
+[pg] seed=305 noisy_drift     WFA (WFIT core)          cum=   6732.7 ms churn= 15 delay=1
+[pg] seed=305 noisy_drift     CostAmortized(b=8.0)     cum=   6321.2 ms churn=  3 delay=3
+[pg] seed=305 noisy_drift     Sustained(k=3,d=0.2)     cum=   6031.0 ms churn=  3 delay=3
+[pg] seed=305 noisy_drift     APSC-v2 (k0=3)           cum=   7020.0 ms churn= 15 delay=2
+[pg] seed=305 noisy_drift     Oracle                   cum=   5768.5 ms churn=  3 delay=0
+[pg] seed=305 noisy_drift     CostAmortized(b=1.0)     cum=   6768.0 ms churn= 19 delay=1
+[pg] seed=305 noisy_drift     APSC                     cum=   6641.5 ms churn= 15 delay=2
+[pg] seed=305 noisy_drift     Immediate                cum=   6681.5 ms churn= 19 delay=1
+[pg] seed=305 noisy_drift_L1  WFA (WFIT core)          cum=  11205.9 ms churn= 51 delay=1
+[pg] seed=305 noisy_drift_L1  CostAmortized(b=8.0)     cum=   7660.0 ms churn=  3 delay=5
+[pg] seed=305 noisy_drift_L1  Sustained(k=3,d=0.2)     cum=   8350.5 ms churn=  3 delay=11
+[pg] seed=305 noisy_drift_L1  APSC-v2 (k0=3)           cum=   7736.4 ms churn=  3 delay=10
+[pg] seed=305 noisy_drift_L1  Oracle                   cum=   7061.3 ms churn=  3 delay=0
+[pg] seed=305 noisy_drift_L1  CostAmortized(b=1.0)     cum=  11114.7 ms churn= 51 delay=1
+[pg] seed=305 noisy_drift_L1  APSC                     cum=   7609.7 ms churn=  3 delay=10
+[pg] seed=305 noisy_drift_L1  Immediate                cum=  10633.3 ms churn= 51 delay=1
+[pg] seed=305 noisy_drift_L2  WFA (WFIT core)          cum=   8584.7 ms churn= 29 delay=1
+[pg] seed=305 noisy_drift_L2  CostAmortized(b=8.0)     cum=   7441.1 ms churn=  3 delay=6
+[pg] seed=305 noisy_drift_L2  Sustained(k=3,d=0.2)     cum=   7556.7 ms churn=  3 delay=6
+[pg] seed=305 noisy_drift_L2  APSC-v2 (k0=3)           cum=   7842.3 ms churn=  3 delay=6
+[pg] seed=305 noisy_drift_L2  Oracle                   cum=   7422.9 ms churn=  3 delay=0
+[pg] seed=305 noisy_drift_L2  CostAmortized(b=1.0)     cum=   8022.2 ms churn= 29 delay=1
+[pg] seed=305 noisy_drift_L2  APSC                     cum=   8493.6 ms churn=  7 delay=6
+[pg] seed=305 noisy_drift_L2  Immediate                cum=   7928.5 ms churn= 29 delay=1
+[pg] seed=305 noisy_drift_L3  WFA (WFIT core)          cum=   6442.3 ms churn= 13 delay=5
+[pg] seed=305 noisy_drift_L3  CostAmortized(b=8.0)     cum=   7923.5 ms churn=  9 delay=6
+[pg] seed=305 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=   8527.5 ms churn= 13 delay=6
+[pg] seed=305 noisy_drift_L3  APSC-v2 (k0=3)           cum=   6631.3 ms churn= 13 delay=4
+[pg] seed=305 noisy_drift_L3  Oracle                   cum=   6184.9 ms churn=  3 delay=0
+[pg] seed=305 noisy_drift_L3  CostAmortized(b=1.0)     cum=   5875.6 ms churn= 13 delay=4
+[pg] seed=305 noisy_drift_L3  APSC                     cum=   6000.5 ms churn= 13 delay=4
+[pg] seed=305 noisy_drift_L3  Immediate                cum=   5680.9 ms churn= 13 delay=4
+[pg] seed=305 noisy_drift_L5  WFA (WFIT core)          cum=   6023.4 ms churn=  9 delay=4
+[pg] seed=305 noisy_drift_L5  CostAmortized(b=8.0)     cum=   6753.7 ms churn=  7 delay=5
+[pg] seed=305 noisy_drift_L5  Sustained(k=3,d=0.2)     cum=   6793.1 ms churn=  9 delay=5
+[pg] seed=305 noisy_drift_L5  APSC-v2 (k0=3)           cum=   5576.7 ms churn=  9 delay=3
+[pg] seed=305 noisy_drift_L5  Oracle                   cum=   6255.9 ms churn=  3 delay=0
+[pg] seed=305 noisy_drift_L5  CostAmortized(b=1.0)     cum=   5457.3 ms churn=  9 delay=3
+[pg] seed=305 noisy_drift_L5  APSC                     cum=   5793.1 ms churn=  9 delay=3
+[pg] seed=305 noisy_drift_L5  Immediate                cum=   5465.7 ms churn=  9 delay=3
+[pg] seed=306 stable          APSC                     cum=   4580.7 ms churn=  1 delay=nan
+[pg] seed=306 stable          Oracle                   cum=   4290.0 ms churn=  1 delay=nan
+[pg] seed=306 stable          CostAmortized(b=1.0)     cum=   4704.9 ms churn=  1 delay=nan
+[pg] seed=306 stable          WFA (WFIT core)          cum=   4557.3 ms churn=  1 delay=nan
+[pg] seed=306 stable          Immediate                cum=   4444.0 ms churn=  1 delay=nan
+[pg] seed=306 stable          Sustained(k=3,d=0.2)     cum=   4628.8 ms churn=  1 delay=nan
+[pg] seed=306 stable          CostAmortized(b=8.0)     cum=   4603.9 ms churn=  1 delay=nan
+[pg] seed=306 stable          APSC-v2 (k0=3)           cum=   4296.4 ms churn=  1 delay=nan
+[pg] seed=306 abrupt          APSC                     cum=   4714.0 ms churn=  3 delay=2
+[pg] seed=306 abrupt          Oracle                   cum=   4225.3 ms churn=  3 delay=0
+[pg] seed=306 abrupt          CostAmortized(b=1.0)     cum=   4648.5 ms churn=  3 delay=1
+[pg] seed=306 abrupt          WFA (WFIT core)          cum=   4236.4 ms churn=  3 delay=1
+[pg] seed=306 abrupt          Immediate                cum=   4539.9 ms churn=  3 delay=1
+[pg] seed=306 abrupt          Sustained(k=3,d=0.2)     cum=   4820.2 ms churn=  3 delay=3
+[pg] seed=306 abrupt          CostAmortized(b=8.0)     cum=   5028.4 ms churn=  3 delay=4
+[pg] seed=306 abrupt          APSC-v2 (k0=3)           cum=   4866.3 ms churn=  3 delay=3
+[pg] seed=306 gradual         APSC                     cum=   5268.9 ms churn=  3 delay=5
+[pg] seed=306 gradual         Oracle                   cum=   5125.6 ms churn=  3 delay=0
+[pg] seed=306 gradual         CostAmortized(b=1.0)     cum=   5441.0 ms churn=  3 delay=4
+[pg] seed=306 gradual         WFA (WFIT core)          cum=   5616.8 ms churn=  3 delay=5
+[pg] seed=306 gradual         Immediate                cum=   5698.9 ms churn=  7 delay=1
+[pg] seed=306 gradual         Sustained(k=3,d=0.2)     cum=   5337.2 ms churn=  3 delay=6
+[pg] seed=306 gradual         CostAmortized(b=8.0)     cum=   5868.8 ms churn=  3 delay=8
+[pg] seed=306 gradual         APSC-v2 (k0=3)           cum=   5133.3 ms churn=  3 delay=5
+[pg] seed=306 noisy           APSC                     cum=   7865.3 ms churn=  9 delay=nan
+[pg] seed=306 noisy           Oracle                   cum=   7191.8 ms churn=  1 delay=nan
+[pg] seed=306 noisy           CostAmortized(b=1.0)     cum=   9062.9 ms churn= 35 delay=nan
+[pg] seed=306 noisy           WFA (WFIT core)          cum=   9383.3 ms churn= 35 delay=nan
+[pg] seed=306 noisy           Immediate                cum=   8979.1 ms churn= 35 delay=nan
+[pg] seed=306 noisy           Sustained(k=3,d=0.2)     cum=   6814.7 ms churn=  1 delay=nan
+[pg] seed=306 noisy           CostAmortized(b=8.0)     cum=   6679.5 ms churn=  1 delay=nan
+[pg] seed=306 noisy           APSC-v2 (k0=3)           cum=   7739.3 ms churn=  5 delay=nan
+[pg] seed=306 noisy_drift     APSC                     cum=   7336.5 ms churn=  7 delay=7
+[pg] seed=306 noisy_drift     Oracle                   cum=   6461.2 ms churn=  3 delay=0
+[pg] seed=306 noisy_drift     CostAmortized(b=1.0)     cum=   8465.3 ms churn= 27 delay=1
+[pg] seed=306 noisy_drift     WFA (WFIT core)          cum=   7869.8 ms churn= 23 delay=3
+[pg] seed=306 noisy_drift     Immediate                cum=   7861.7 ms churn= 27 delay=1
+[pg] seed=306 noisy_drift     Sustained(k=3,d=0.2)     cum=   6436.1 ms churn=  3 delay=7
+[pg] seed=306 noisy_drift     CostAmortized(b=8.0)     cum=   6343.4 ms churn=  3 delay=8
+[pg] seed=306 noisy_drift     APSC-v2 (k0=3)           cum=   6780.5 ms churn=  7 delay=7
+[pg] seed=306 noisy_drift_L1  APSC                     cum=   6944.4 ms churn=  3 delay=6
+[pg] seed=306 noisy_drift_L1  Oracle                   cum=   6621.8 ms churn=  3 delay=0
+[pg] seed=306 noisy_drift_L1  CostAmortized(b=1.0)     cum=  10499.1 ms churn= 51 delay=1
+[pg] seed=306 noisy_drift_L1  WFA (WFIT core)          cum=  10609.6 ms churn= 43 delay=3
+[pg] seed=306 noisy_drift_L1  Immediate                cum=  10560.9 ms churn= 51 delay=1
+[pg] seed=306 noisy_drift_L1  Sustained(k=3,d=0.2)     cum=   7062.7 ms churn=  3 delay=7
+[pg] seed=306 noisy_drift_L1  CostAmortized(b=8.0)     cum=   7034.5 ms churn=  3 delay=13
+[pg] seed=306 noisy_drift_L1  APSC-v2 (k0=3)           cum=   7032.6 ms churn=  3 delay=6
+[pg] seed=306 noisy_drift_L2  APSC                     cum=   8718.8 ms churn=  9 delay=2
+[pg] seed=306 noisy_drift_L2  Oracle                   cum=   6788.3 ms churn=  3 delay=0
+[pg] seed=306 noisy_drift_L2  CostAmortized(b=1.0)     cum=   8033.7 ms churn= 27 delay=0
+[pg] seed=306 noisy_drift_L2  WFA (WFIT core)          cum=   8374.7 ms churn= 27 delay=0
+[pg] seed=306 noisy_drift_L2  Immediate                cum=   7490.6 ms churn= 27 delay=0
+[pg] seed=306 noisy_drift_L2  Sustained(k=3,d=0.2)     cum=   7329.9 ms churn=  3 delay=2
+[pg] seed=306 noisy_drift_L2  CostAmortized(b=8.0)     cum=   7887.7 ms churn=  3 delay=11
+[pg] seed=306 noisy_drift_L2  APSC-v2 (k0=3)           cum=   7905.8 ms churn=  5 delay=2
+[pg] seed=306 noisy_drift_L3  APSC                     cum=   7811.1 ms churn= 23 delay=4
+[pg] seed=306 noisy_drift_L3  Oracle                   cum=   8763.8 ms churn=  3 delay=0
+[pg] seed=306 noisy_drift_L3  CostAmortized(b=1.0)     cum=   7753.5 ms churn= 23 delay=4
+[pg] seed=306 noisy_drift_L3  WFA (WFIT core)          cum=   7582.4 ms churn= 21 delay=4
+[pg] seed=306 noisy_drift_L3  Immediate                cum=   7397.5 ms churn= 23 delay=4
+[pg] seed=306 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=  10092.6 ms churn= 13 delay=0
+[pg] seed=306 noisy_drift_L3  CostAmortized(b=8.0)     cum=   8484.9 ms churn=  3 delay=20
+[pg] seed=306 noisy_drift_L3  APSC-v2 (k0=3)           cum=   7872.6 ms churn= 23 delay=4
+[pg] seed=306 noisy_drift_L5  APSC                     cum=   5084.2 ms churn=  7 delay=1
+[pg] seed=306 noisy_drift_L5  Oracle                   cum=   5569.7 ms churn=  3 delay=0
+[pg] seed=306 noisy_drift_L5  CostAmortized(b=1.0)     cum=   5244.2 ms churn=  7 delay=1
+[pg] seed=306 noisy_drift_L5  WFA (WFIT core)          cum=   5036.1 ms churn=  7 delay=1
+[pg] seed=306 noisy_drift_L5  Immediate                cum=   5121.9 ms churn=  7 delay=1
+[pg] seed=306 noisy_drift_L5  Sustained(k=3,d=0.2)     cum=   6598.8 ms churn=  7 delay=3
+[pg] seed=306 noisy_drift_L5  CostAmortized(b=8.0)     cum=   6937.4 ms churn=  7 delay=3
+[pg] seed=306 noisy_drift_L5  APSC-v2 (k0=3)           cum=   5691.0 ms churn=  7 delay=1
+[pg] seed=307 stable          APSC-v2 (k0=3)           cum=   4804.5 ms churn=  1 delay=nan
+[pg] seed=307 stable          CostAmortized(b=1.0)     cum=   5000.6 ms churn=  1 delay=nan
+[pg] seed=307 stable          WFA (WFIT core)          cum=   4572.9 ms churn=  1 delay=nan
+[pg] seed=307 stable          APSC                     cum=   4446.7 ms churn=  1 delay=nan
+[pg] seed=307 stable          Immediate                cum=   4923.9 ms churn=  1 delay=nan
+[pg] seed=307 stable          CostAmortized(b=8.0)     cum=   4527.8 ms churn=  1 delay=nan
+[pg] seed=307 stable          Sustained(k=3,d=0.2)     cum=   4614.9 ms churn=  1 delay=nan
+[pg] seed=307 stable          Oracle                   cum=   4594.6 ms churn=  1 delay=nan
+[pg] seed=307 abrupt          APSC-v2 (k0=3)           cum=   5250.2 ms churn=  3 delay=3
+[pg] seed=307 abrupt          CostAmortized(b=1.0)     cum=   5258.6 ms churn=  3 delay=1
+[pg] seed=307 abrupt          WFA (WFIT core)          cum=   4995.4 ms churn=  3 delay=1
+[pg] seed=307 abrupt          APSC                     cum=   5294.2 ms churn=  3 delay=2
+[pg] seed=307 abrupt          Immediate                cum=   4942.6 ms churn=  3 delay=1
+[pg] seed=307 abrupt          CostAmortized(b=8.0)     cum=   6193.5 ms churn=  3 delay=4
+[pg] seed=307 abrupt          Sustained(k=3,d=0.2)     cum=   5505.7 ms churn=  3 delay=3
+[pg] seed=307 abrupt          Oracle                   cum=   4681.3 ms churn=  3 delay=0
+[pg] seed=307 gradual         APSC-v2 (k0=3)           cum=   5356.8 ms churn=  3 delay=4
+[pg] seed=307 gradual         CostAmortized(b=1.0)     cum=   5380.3 ms churn=  3 delay=3
+[pg] seed=307 gradual         WFA (WFIT core)          cum=   5619.8 ms churn=  3 delay=5
+[pg] seed=307 gradual         APSC                     cum=   5660.2 ms churn=  3 delay=4
+[pg] seed=307 gradual         Immediate                cum=   5656.1 ms churn=  7 delay=0
+[pg] seed=307 gradual         CostAmortized(b=8.0)     cum=   6209.5 ms churn=  3 delay=9
+[pg] seed=307 gradual         Sustained(k=3,d=0.2)     cum=   5880.9 ms churn=  3 delay=8
+[pg] seed=307 gradual         Oracle                   cum=   5585.8 ms churn=  3 delay=0
+[pg] seed=307 noisy           APSC-v2 (k0=3)           cum=   7340.7 ms churn=  5 delay=nan
+[pg] seed=307 noisy           CostAmortized(b=1.0)     cum=   9273.2 ms churn= 33 delay=nan
+[pg] seed=307 noisy           WFA (WFIT core)          cum=   8193.9 ms churn= 17 delay=nan
+[pg] seed=307 noisy           APSC                     cum=   7191.3 ms churn=  5 delay=nan
+[pg] seed=307 noisy           Immediate                cum=   8807.2 ms churn= 33 delay=nan
+[pg] seed=307 noisy           CostAmortized(b=8.0)     cum=   6753.3 ms churn=  1 delay=nan
+[pg] seed=307 noisy           Sustained(k=3,d=0.2)     cum=   6693.0 ms churn=  1 delay=nan
+[pg] seed=307 noisy           Oracle                   cum=   6961.1 ms churn=  1 delay=nan
+[pg] seed=307 noisy_drift     APSC-v2 (k0=3)           cum=   8067.8 ms churn=  5 delay=4
+[pg] seed=307 noisy_drift     CostAmortized(b=1.0)     cum=   9709.2 ms churn= 37 delay=1
+[pg] seed=307 noisy_drift     WFA (WFIT core)          cum=   9440.7 ms churn= 29 delay=1
+[pg] seed=307 noisy_drift     APSC                     cum=   7722.7 ms churn=  5 delay=4
+[pg] seed=307 noisy_drift     Immediate                cum=   9574.0 ms churn= 37 delay=1
+[pg] seed=307 noisy_drift     CostAmortized(b=8.0)     cum=   7155.1 ms churn=  3 delay=4
+[pg] seed=307 noisy_drift     Sustained(k=3,d=0.2)     cum=   7520.1 ms churn=  3 delay=5
+[pg] seed=307 noisy_drift     Oracle                   cum=   6731.3 ms churn=  3 delay=0
+[pg] seed=307 noisy_drift_L1  APSC-v2 (k0=3)           cum=   7111.4 ms churn=  3 delay=2
+[pg] seed=307 noisy_drift_L1  CostAmortized(b=1.0)     cum=  10089.5 ms churn= 43 delay=1
+[pg] seed=307 noisy_drift_L1  WFA (WFIT core)          cum=  10310.5 ms churn= 43 delay=1
+[pg] seed=307 noisy_drift_L1  APSC                     cum=   6634.5 ms churn=  3 delay=2
+[pg] seed=307 noisy_drift_L1  Immediate                cum=  10043.8 ms churn= 43 delay=1
+[pg] seed=307 noisy_drift_L1  CostAmortized(b=8.0)     cum=   7949.2 ms churn=  3 delay=9
+[pg] seed=307 noisy_drift_L1  Sustained(k=3,d=0.2)     cum=   7215.1 ms churn=  3 delay=3
+[pg] seed=307 noisy_drift_L1  Oracle                   cum=   7074.3 ms churn=  3 delay=0
+[pg] seed=307 noisy_drift_L2  APSC-v2 (k0=3)           cum=   8517.0 ms churn=  3 delay=15
+[pg] seed=307 noisy_drift_L2  CostAmortized(b=1.0)     cum=  10195.1 ms churn= 35 delay=1
+[pg] seed=307 noisy_drift_L2  WFA (WFIT core)          cum=   9614.0 ms churn= 35 delay=1
+[pg] seed=307 noisy_drift_L2  APSC                     cum=   9159.8 ms churn=  7 delay=15
+[pg] seed=307 noisy_drift_L2  Immediate                cum=   9763.0 ms churn= 35 delay=1
+[pg] seed=307 noisy_drift_L2  CostAmortized(b=8.0)     cum=  10145.2 ms churn=  7 delay=4
+[pg] seed=307 noisy_drift_L2  Sustained(k=3,d=0.2)     cum=   8528.0 ms churn=  3 delay=15
+[pg] seed=307 noisy_drift_L2  Oracle                   cum=   8128.4 ms churn=  3 delay=0
+[pg] seed=307 noisy_drift_L3  APSC-v2 (k0=3)           cum=   9459.4 ms churn= 13 delay=11
+[pg] seed=307 noisy_drift_L3  CostAmortized(b=1.0)     cum=   7680.3 ms churn= 25 delay=3
+[pg] seed=307 noisy_drift_L3  WFA (WFIT core)          cum=   8452.4 ms churn= 25 delay=4
+[pg] seed=307 noisy_drift_L3  APSC                     cum=   9215.2 ms churn= 13 delay=11
+[pg] seed=307 noisy_drift_L3  Immediate                cum=   7712.6 ms churn= 25 delay=3
+[pg] seed=307 noisy_drift_L3  CostAmortized(b=8.0)     cum=   9984.5 ms churn= 11 delay=6
+[pg] seed=307 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=   9313.0 ms churn= 13 delay=5
+[pg] seed=307 noisy_drift_L3  Oracle                   cum=   8282.6 ms churn=  3 delay=0
+[pg] seed=307 noisy_drift_L5  APSC-v2 (k0=3)           cum=   7213.1 ms churn= 15 delay=1
+[pg] seed=307 noisy_drift_L5  CostAmortized(b=1.0)     cum=   6116.6 ms churn= 15 delay=1
+[pg] seed=307 noisy_drift_L5  WFA (WFIT core)          cum=   6293.4 ms churn= 15 delay=1
+[pg] seed=307 noisy_drift_L5  APSC                     cum=   6891.3 ms churn= 15 delay=1
+[pg] seed=307 noisy_drift_L5  Immediate                cum=   6406.0 ms churn= 15 delay=1
+[pg] seed=307 noisy_drift_L5  CostAmortized(b=8.0)     cum=   8829.8 ms churn= 11 delay=0
+[pg] seed=307 noisy_drift_L5  Sustained(k=3,d=0.2)     cum=   8027.9 ms churn= 11 delay=0
+[pg] seed=307 noisy_drift_L5  Oracle                   cum=   7620.3 ms churn=  3 delay=0
+[pg] seed=308 stable          Immediate                cum=   4510.5 ms churn=  1 delay=nan
+[pg] seed=308 stable          APSC-v2 (k0=3)           cum=   4548.3 ms churn=  1 delay=nan
+[pg] seed=308 stable          CostAmortized(b=8.0)     cum=   4664.7 ms churn=  1 delay=nan
+[pg] seed=308 stable          APSC                     cum=   5204.3 ms churn=  1 delay=nan
+[pg] seed=308 stable          Sustained(k=3,d=0.2)     cum=   5002.0 ms churn=  1 delay=nan
+[pg] seed=308 stable          Oracle                   cum=   4685.4 ms churn=  1 delay=nan
+[pg] seed=308 stable          WFA (WFIT core)          cum=   5050.4 ms churn=  1 delay=nan
+[pg] seed=308 stable          CostAmortized(b=1.0)     cum=   5122.3 ms churn=  1 delay=nan
+[pg] seed=308 abrupt          Immediate                cum=   5460.4 ms churn=  3 delay=1
+[pg] seed=308 abrupt          APSC-v2 (k0=3)           cum=   5990.3 ms churn=  3 delay=3
+[pg] seed=308 abrupt          CostAmortized(b=8.0)     cum=   5337.1 ms churn=  3 delay=3
+[pg] seed=308 abrupt          APSC                     cum=   5261.2 ms churn=  3 delay=2
+[pg] seed=308 abrupt          Sustained(k=3,d=0.2)     cum=   5611.9 ms churn=  3 delay=3
+[pg] seed=308 abrupt          Oracle                   cum=   4883.7 ms churn=  3 delay=0
+[pg] seed=308 abrupt          WFA (WFIT core)          cum=   5021.1 ms churn=  3 delay=1
+[pg] seed=308 abrupt          CostAmortized(b=1.0)     cum=   5018.2 ms churn=  3 delay=1
+[pg] seed=308 gradual         Immediate                cum=   5986.8 ms churn=  3 delay=2
+[pg] seed=308 gradual         APSC-v2 (k0=3)           cum=   5684.5 ms churn=  3 delay=4
+[pg] seed=308 gradual         CostAmortized(b=8.0)     cum=   6714.1 ms churn=  3 delay=8
+[pg] seed=308 gradual         APSC                     cum=   6345.7 ms churn=  3 delay=3
+[pg] seed=308 gradual         Sustained(k=3,d=0.2)     cum=   6886.5 ms churn=  3 delay=7
+[pg] seed=308 gradual         Oracle                   cum=   6214.4 ms churn=  3 delay=0
+[pg] seed=308 gradual         WFA (WFIT core)          cum=   6653.4 ms churn=  3 delay=3
+[pg] seed=308 gradual         CostAmortized(b=1.0)     cum=   6490.6 ms churn=  3 delay=3
+[pg] seed=308 noisy           Immediate                cum=   8168.4 ms churn= 23 delay=nan
+[pg] seed=308 noisy           APSC-v2 (k0=3)           cum=   7260.9 ms churn=  5 delay=nan
+[pg] seed=308 noisy           CostAmortized(b=8.0)     cum=   6104.8 ms churn=  1 delay=nan
+[pg] seed=308 noisy           APSC                     cum=   7432.9 ms churn=  5 delay=nan
+[pg] seed=308 noisy           Sustained(k=3,d=0.2)     cum=   6408.2 ms churn=  1 delay=nan
+[pg] seed=308 noisy           Oracle                   cum=   6825.8 ms churn=  1 delay=nan
+[pg] seed=308 noisy           WFA (WFIT core)          cum=   8130.6 ms churn= 23 delay=nan
+[pg] seed=308 noisy           CostAmortized(b=1.0)     cum=   8125.9 ms churn= 23 delay=nan
+[pg] seed=308 noisy_drift     Immediate                cum=  10227.8 ms churn= 43 delay=1
+[pg] seed=308 noisy_drift     APSC-v2 (k0=3)           cum=   8373.3 ms churn=  3 delay=0
+[pg] seed=308 noisy_drift     CostAmortized(b=8.0)     cum=   8067.6 ms churn=  3 delay=3
+[pg] seed=308 noisy_drift     APSC                     cum=   9053.4 ms churn=  3 delay=0
+[pg] seed=308 noisy_drift     Sustained(k=3,d=0.2)     cum=   7809.0 ms churn=  3 delay=3
+[pg] seed=308 noisy_drift     Oracle                   cum=   7524.3 ms churn=  3 delay=0
+[pg] seed=308 noisy_drift     WFA (WFIT core)          cum=  11138.5 ms churn= 43 delay=1
+[pg] seed=308 noisy_drift     CostAmortized(b=1.0)     cum=  10463.8 ms churn= 43 delay=1
+[pg] seed=308 noisy_drift_L1  Immediate                cum=  11241.9 ms churn= 51 delay=1
+[pg] seed=308 noisy_drift_L1  APSC-v2 (k0=3)           cum=   7488.0 ms churn=  3 delay=2
+[pg] seed=308 noisy_drift_L1  CostAmortized(b=8.0)     cum=   7315.5 ms churn=  3 delay=2
+[pg] seed=308 noisy_drift_L1  APSC                     cum=   7541.1 ms churn=  3 delay=2
+[pg] seed=308 noisy_drift_L1  Sustained(k=3,d=0.2)     cum=   9030.8 ms churn=  3 delay=15
+[pg] seed=308 noisy_drift_L1  Oracle                   cum=   7137.6 ms churn=  3 delay=0
+[pg] seed=308 noisy_drift_L1  WFA (WFIT core)          cum=  12067.6 ms churn= 47 delay=1
+[pg] seed=308 noisy_drift_L1  CostAmortized(b=1.0)     cum=  11398.4 ms churn= 51 delay=1
+[pg] seed=308 noisy_drift_L2  Immediate                cum=   6597.3 ms churn= 15 delay=1
+[pg] seed=308 noisy_drift_L2  APSC-v2 (k0=3)           cum=   6597.4 ms churn=  7 delay=3
+[pg] seed=308 noisy_drift_L2  CostAmortized(b=8.0)     cum=   7232.6 ms churn=  3 delay=4
+[pg] seed=308 noisy_drift_L2  APSC                     cum=   6897.3 ms churn= 11 delay=1
+[pg] seed=308 noisy_drift_L2  Sustained(k=3,d=0.2)     cum=   6601.2 ms churn=  3 delay=3
+[pg] seed=308 noisy_drift_L2  Oracle                   cum=   5737.6 ms churn=  3 delay=0
+[pg] seed=308 noisy_drift_L2  WFA (WFIT core)          cum=   6325.2 ms churn= 15 delay=1
+[pg] seed=308 noisy_drift_L2  CostAmortized(b=1.0)     cum=   6845.1 ms churn= 15 delay=1
+[pg] seed=308 noisy_drift_L3  Immediate                cum=   5857.3 ms churn= 11 delay=1
+[pg] seed=308 noisy_drift_L3  APSC-v2 (k0=3)           cum=   6209.8 ms churn= 11 delay=1
+[pg] seed=308 noisy_drift_L3  CostAmortized(b=8.0)     cum=   6895.6 ms churn=  7 delay=3
+[pg] seed=308 noisy_drift_L3  APSC                     cum=   5695.8 ms churn= 11 delay=1
+[pg] seed=308 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=   7383.7 ms churn= 11 delay=3
+[pg] seed=308 noisy_drift_L3  Oracle                   cum=   5520.8 ms churn=  3 delay=0
+[pg] seed=308 noisy_drift_L3  WFA (WFIT core)          cum=   6000.6 ms churn= 11 delay=1
+[pg] seed=308 noisy_drift_L3  CostAmortized(b=1.0)     cum=   5565.2 ms churn= 11 delay=1
+[pg] seed=308 noisy_drift_L5  Immediate                cum=   5757.4 ms churn= 11 delay=1
+[pg] seed=308 noisy_drift_L5  APSC-v2 (k0=3)           cum=   5908.9 ms churn= 11 delay=1
+[pg] seed=308 noisy_drift_L5  CostAmortized(b=8.0)     cum=   7760.7 ms churn=  9 delay=3
+[pg] seed=308 noisy_drift_L5  APSC                     cum=   5996.4 ms churn= 11 delay=1
+[pg] seed=308 noisy_drift_L5  Sustained(k=3,d=0.2)     cum=   7166.4 ms churn=  9 delay=3
+[pg] seed=308 noisy_drift_L5  Oracle                   cum=   6388.1 ms churn=  3 delay=0
+[pg] seed=308 noisy_drift_L5  WFA (WFIT core)          cum=   5837.5 ms churn= 11 delay=1
+[pg] seed=308 noisy_drift_L5  CostAmortized(b=1.0)     cum=   6000.3 ms churn= 11 delay=1
+[pg] seed=309 stable          Oracle                   cum=   5001.1 ms churn=  1 delay=nan
+[pg] seed=309 stable          APSC-v2 (k0=3)           cum=   4656.7 ms churn=  1 delay=nan
+[pg] seed=309 stable          CostAmortized(b=1.0)     cum=   4976.7 ms churn=  1 delay=nan
+[pg] seed=309 stable          CostAmortized(b=8.0)     cum=   4742.5 ms churn=  1 delay=nan
+[pg] seed=309 stable          Immediate                cum=   4758.9 ms churn=  1 delay=nan
+[pg] seed=309 stable          APSC                     cum=   4869.5 ms churn=  1 delay=nan
+[pg] seed=309 stable          Sustained(k=3,d=0.2)     cum=   4991.1 ms churn=  1 delay=nan
+[pg] seed=309 stable          WFA (WFIT core)          cum=   5350.7 ms churn=  1 delay=nan
+[pg] seed=309 abrupt          Oracle                   cum=   4886.5 ms churn=  3 delay=0
+[pg] seed=309 abrupt          APSC-v2 (k0=3)           cum=   5680.8 ms churn=  3 delay=3
+[pg] seed=309 abrupt          CostAmortized(b=1.0)     cum=   5073.0 ms churn=  3 delay=1
+[pg] seed=309 abrupt          CostAmortized(b=8.0)     cum=   5700.9 ms churn=  3 delay=3
+[pg] seed=309 abrupt          Immediate                cum=   5114.2 ms churn=  3 delay=1
+[pg] seed=309 abrupt          APSC                     cum=   5474.9 ms churn=  3 delay=2
+[pg] seed=309 abrupt          Sustained(k=3,d=0.2)     cum=   5776.3 ms churn=  3 delay=3
+[pg] seed=309 abrupt          WFA (WFIT core)          cum=   5153.2 ms churn=  3 delay=1
+[pg] seed=309 gradual         Oracle                   cum=   5665.7 ms churn=  3 delay=0
+[pg] seed=309 gradual         APSC-v2 (k0=3)           cum=   5774.1 ms churn=  3 delay=3
+[pg] seed=309 gradual         CostAmortized(b=1.0)     cum=   5494.0 ms churn=  3 delay=2
+[pg] seed=309 gradual         CostAmortized(b=8.0)     cum=   6093.7 ms churn=  3 delay=7
+[pg] seed=309 gradual         Immediate                cum=   5220.3 ms churn=  3 delay=1
+[pg] seed=309 gradual         APSC                     cum=   5787.8 ms churn=  3 delay=2
+[pg] seed=309 gradual         Sustained(k=3,d=0.2)     cum=   6217.2 ms churn=  3 delay=6
+[pg] seed=309 gradual         WFA (WFIT core)          cum=   6186.0 ms churn=  3 delay=2
+[pg] seed=309 noisy           Oracle                   cum=   7947.9 ms churn=  1 delay=nan
+[pg] seed=309 noisy           APSC-v2 (k0=3)           cum=   8899.8 ms churn=  5 delay=nan
+[pg] seed=309 noisy           CostAmortized(b=1.0)     cum=   9991.7 ms churn= 41 delay=nan
+[pg] seed=309 noisy           CostAmortized(b=8.0)     cum=   8441.8 ms churn=  5 delay=nan
+[pg] seed=309 noisy           Immediate                cum=   9778.7 ms churn= 41 delay=nan
+[pg] seed=309 noisy           APSC                     cum=   8639.9 ms churn=  5 delay=nan
+[pg] seed=309 noisy           Sustained(k=3,d=0.2)     cum=   7703.2 ms churn=  1 delay=nan
+[pg] seed=309 noisy           WFA (WFIT core)          cum=   9699.0 ms churn= 35 delay=nan
+[pg] seed=309 noisy_drift     Oracle                   cum=   6780.8 ms churn=  3 delay=0
+[pg] seed=309 noisy_drift     APSC-v2 (k0=3)           cum=   6995.7 ms churn=  3 delay=1
+[pg] seed=309 noisy_drift     CostAmortized(b=1.0)     cum=   7926.7 ms churn= 27 delay=0
+[pg] seed=309 noisy_drift     CostAmortized(b=8.0)     cum=   6712.1 ms churn=  3 delay=1
+[pg] seed=309 noisy_drift     Immediate                cum=   7774.3 ms churn= 27 delay=0
+[pg] seed=309 noisy_drift     APSC                     cum=   7751.2 ms churn=  7 delay=1
+[pg] seed=309 noisy_drift     Sustained(k=3,d=0.2)     cum=   6887.7 ms churn=  3 delay=1
+[pg] seed=309 noisy_drift     WFA (WFIT core)          cum=   8647.6 ms churn= 27 delay=0
+[pg] seed=309 noisy_drift_L1  Oracle                   cum=   6366.8 ms churn=  3 delay=0
+[pg] seed=309 noisy_drift_L1  APSC-v2 (k0=3)           cum=   6538.1 ms churn=  3 delay=2
+[pg] seed=309 noisy_drift_L1  CostAmortized(b=1.0)     cum=   9516.5 ms churn= 39 delay=1
+[pg] seed=309 noisy_drift_L1  CostAmortized(b=8.0)     cum=   6784.0 ms churn=  3 delay=3
+[pg] seed=309 noisy_drift_L1  Immediate                cum=   9354.6 ms churn= 39 delay=1
+[pg] seed=309 noisy_drift_L1  APSC                     cum=   7117.3 ms churn=  3 delay=2
+[pg] seed=309 noisy_drift_L1  Sustained(k=3,d=0.2)     cum=   6874.1 ms churn=  3 delay=3
+[pg] seed=309 noisy_drift_L1  WFA (WFIT core)          cum=   9012.0 ms churn= 35 delay=1
+[pg] seed=309 noisy_drift_L2  Oracle                   cum=   7151.5 ms churn=  3 delay=0
+[pg] seed=309 noisy_drift_L2  APSC-v2 (k0=3)           cum=   7963.4 ms churn=  3 delay=7
+[pg] seed=309 noisy_drift_L2  CostAmortized(b=1.0)     cum=   8478.2 ms churn= 31 delay=1
+[pg] seed=309 noisy_drift_L2  CostAmortized(b=8.0)     cum=   9000.1 ms churn=  9 delay=8
+[pg] seed=309 noisy_drift_L2  Immediate                cum=   8687.4 ms churn= 31 delay=1
+[pg] seed=309 noisy_drift_L2  APSC                     cum=   8715.7 ms churn=  7 delay=7
+[pg] seed=309 noisy_drift_L2  Sustained(k=3,d=0.2)     cum=   8385.7 ms churn=  3 delay=7
+[pg] seed=309 noisy_drift_L2  WFA (WFIT core)          cum=   8724.2 ms churn= 31 delay=1
+[pg] seed=309 noisy_drift_L3  Oracle                   cum=   6236.6 ms churn=  3 delay=0
+[pg] seed=309 noisy_drift_L3  APSC-v2 (k0=3)           cum=   6442.8 ms churn= 13 delay=1
+[pg] seed=309 noisy_drift_L3  CostAmortized(b=1.0)     cum=   6201.6 ms churn= 13 delay=1
+[pg] seed=309 noisy_drift_L3  CostAmortized(b=8.0)     cum=   8941.7 ms churn= 11 delay=3
+[pg] seed=309 noisy_drift_L3  Immediate                cum=   6195.8 ms churn= 13 delay=1
+[pg] seed=309 noisy_drift_L3  APSC                     cum=   6387.6 ms churn= 13 delay=1
+[pg] seed=309 noisy_drift_L3  Sustained(k=3,d=0.2)     cum=   8364.5 ms churn= 11 delay=3
+[pg] seed=309 noisy_drift_L3  WFA (WFIT core)          cum=   6612.8 ms churn= 13 delay=1
+[pg] seed=309 noisy_drift_L5  Oracle                   cum=   5528.3 ms churn=  3 delay=0
+[pg] seed=309 noisy_drift_L5  APSC-v2 (k0=3)           cum=   5772.3 ms churn=  5 delay=8
+[pg] seed=309 noisy_drift_L5  CostAmortized(b=1.0)     cum=   5091.2 ms churn=  5 delay=6
+[pg] seed=309 noisy_drift_L5  CostAmortized(b=8.0)     cum=   5671.3 ms churn=  5 delay=8
+[pg] seed=309 noisy_drift_L5  Immediate                cum=   5048.2 ms churn=  5 delay=6
+[pg] seed=309 noisy_drift_L5  APSC                     cum=   5752.0 ms churn=  5 delay=7
+[pg] seed=309 noisy_drift_L5  Sustained(k=3,d=0.2)     cum=   6487.0 ms churn=  5 delay=8
+[pg] seed=309 noisy_drift_L5  WFA (WFIT core)          cum=   4876.3 ms churn=  5 delay=6
+phase pg finished in 4961 s

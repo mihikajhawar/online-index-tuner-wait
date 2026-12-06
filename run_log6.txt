@@ -1,0 +1,771 @@
+[apsc] n=100000 seed=200 bp=0.3 stable       Sustained(k=3,d=0.2)                       cum=   3394.6 ms churn=  1 delay=nan
+[apsc] n=100000 seed=200 bp=0.3 stable       APSC                                       cum=   3712.0 ms churn=  1 delay=nan
+[apsc] n=100000 seed=200 bp=0.3 stable       CostAmortized(b=1.0)                       cum=   3365.7 ms churn=  1 delay=nan
+[apsc] n=100000 seed=200 bp=0.3 stable       CostAmortized(b=8.0)                       cum=   3248.4 ms churn=  1 delay=nan
+[apsc] n=100000 seed=200 bp=0.3 stable       APSC: no cost model                        cum=   3398.6 ms churn=  1 delay=nan
+[apsc] n=100000 seed=200 bp=0.3 stable       Immediate                                  cum=   3312.8 ms churn=  1 delay=nan
+[apsc] n=100000 seed=200 bp=0.3 stable       Oracle                                     cum=   3151.8 ms churn=  1 delay=nan
+[apsc] n=100000 seed=200 bp=0.3 abrupt       Sustained(k=3,d=0.2)                       cum=   3625.1 ms churn=  3 delay=3
+[apsc] n=100000 seed=200 bp=0.3 abrupt       APSC                                       cum=   3406.5 ms churn=  3 delay=2
+[apsc] n=100000 seed=200 bp=0.3 abrupt       CostAmortized(b=1.0)                       cum=   3324.5 ms churn=  3 delay=1
+[apsc] n=100000 seed=200 bp=0.3 abrupt       CostAmortized(b=8.0)                       cum=   3865.4 ms churn=  3 delay=4
+[apsc] n=100000 seed=200 bp=0.3 abrupt       APSC: no cost model                        cum=   3326.9 ms churn=  3 delay=2
+[apsc] n=100000 seed=200 bp=0.3 abrupt       Immediate                                  cum=   3066.9 ms churn=  3 delay=1
+[apsc] n=100000 seed=200 bp=0.3 abrupt       Oracle                                     cum=   3135.6 ms churn=  3 delay=0
+[apsc] n=100000 seed=200 bp=0.3 gradual      Sustained(k=3,d=0.2)                       cum=   3968.5 ms churn=  3 delay=6
+[apsc] n=100000 seed=200 bp=0.3 gradual      APSC                                       cum=   3931.9 ms churn=  3 delay=4
+[apsc] n=100000 seed=200 bp=0.3 gradual      CostAmortized(b=1.0)                       cum=   3717.6 ms churn=  3 delay=4
+[apsc] n=100000 seed=200 bp=0.3 gradual      CostAmortized(b=8.0)                       cum=   4203.5 ms churn=  3 delay=9
+[apsc] n=100000 seed=200 bp=0.3 gradual      APSC: no cost model                        cum=   3860.6 ms churn=  3 delay=4
+[apsc] n=100000 seed=200 bp=0.3 gradual      Immediate                                  cum=   3817.9 ms churn= 11 delay=1
+[apsc] n=100000 seed=200 bp=0.3 gradual      Oracle                                     cum=   3565.6 ms churn=  3 delay=0
+[apsc] n=100000 seed=200 bp=0.3 noisy        Sustained(k=3,d=0.2)                       cum=   4865.2 ms churn=  1 delay=nan
+[apsc] n=100000 seed=200 bp=0.3 noisy        APSC                                       cum=   5315.4 ms churn=  5 delay=nan
+[apsc] n=100000 seed=200 bp=0.3 noisy        CostAmortized(b=1.0)                       cum=   5154.1 ms churn= 21 delay=nan
+[apsc] n=100000 seed=200 bp=0.3 noisy        CostAmortized(b=8.0)                       cum=   4731.4 ms churn=  1 delay=nan
+[apsc] n=100000 seed=200 bp=0.3 noisy        APSC: no cost model                        cum=   5643.8 ms churn=  5 delay=nan
+[apsc] n=100000 seed=200 bp=0.3 noisy        Immediate                                  cum=   5427.5 ms churn= 21 delay=nan
+[apsc] n=100000 seed=200 bp=0.3 noisy        Oracle                                     cum=   4796.5 ms churn=  1 delay=nan
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift  Sustained(k=3,d=0.2)                       cum=   5169.5 ms churn=  3 delay=6
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift  APSC                                       cum=   5148.8 ms churn=  5 delay=6
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift  CostAmortized(b=1.0)                       cum=   7018.3 ms churn= 35 delay=1
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift  CostAmortized(b=8.0)                       cum=   5189.6 ms churn=  3 delay=6
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift  APSC: no cost model                        cum=   5576.7 ms churn=  5 delay=6
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift  Immediate                                  cum=   6203.0 ms churn= 35 delay=1
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift  Oracle                                     cum=   4247.4 ms churn=  3 delay=0
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_chained Sustained(k=3,d=0.2)                       cum=   6544.4 ms churn=  7 delay=3
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_chained APSC                                       cum=   5917.3 ms churn=  7 delay=3
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_chained CostAmortized(b=1.0)                       cum=   6926.2 ms churn= 39 delay=1
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_chained CostAmortized(b=8.0)                       cum=   5464.8 ms churn=  3 delay=10
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_chained APSC: no cost model                        cum=   5967.4 ms churn=  7 delay=3
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_chained Immediate                                  cum=   7154.9 ms churn= 39 delay=1
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_chained Oracle                                     cum=   5122.8 ms churn=  3 delay=0
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L1 Sustained(k=3,d=0.2)                       cum=   4716.7 ms churn=  3 delay=2
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L1 APSC                                       cum=   4566.8 ms churn=  3 delay=1
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L1 CostAmortized(b=1.0)                       cum=   6000.5 ms churn= 31 delay=0
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L1 CostAmortized(b=8.0)                       cum=   5006.2 ms churn=  3 delay=6
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L1 APSC: no cost model                        cum=   4813.0 ms churn=  3 delay=1
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L1 Immediate                                  cum=   5885.3 ms churn= 31 delay=0
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L1 Oracle                                     cum=   4481.7 ms churn=  3 delay=0
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L2 Sustained(k=3,d=0.2)                       cum=   4615.7 ms churn=  3 delay=3
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L2 APSC                                       cum=   5251.7 ms churn= 11 delay=3
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L2 CostAmortized(b=1.0)                       cum=   4815.9 ms churn= 19 delay=1
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L2 CostAmortized(b=8.0)                       cum=   4996.6 ms churn=  3 delay=4
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L2 APSC: no cost model                        cum=   5213.4 ms churn=  7 delay=3
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L2 Immediate                                  cum=   4623.6 ms churn= 19 delay=1
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L2 Oracle                                     cum=   4006.3 ms churn=  3 delay=0
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L3 Sustained(k=3,d=0.2)                       cum=   4474.6 ms churn=  7 delay=3
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L3 APSC                                       cum=   3810.6 ms churn=  7 delay=1
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L3 CostAmortized(b=1.0)                       cum=   3979.7 ms churn=  7 delay=1
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L3 CostAmortized(b=8.0)                       cum=   4321.3 ms churn=  3 delay=5
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L3 APSC: no cost model                        cum=   4697.1 ms churn=  7 delay=4
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L3 Immediate                                  cum=   3816.4 ms churn=  7 delay=1
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L3 Oracle                                     cum=   3554.5 ms churn=  3 delay=0
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L4 Sustained(k=3,d=0.2)                       cum=   6043.6 ms churn= 13 delay=1
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L4 APSC                                       cum=   4578.7 ms churn= 13 delay=0
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L4 CostAmortized(b=1.0)                       cum=   4542.6 ms churn= 13 delay=0
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L4 CostAmortized(b=8.0)                       cum=   7401.4 ms churn= 13 delay=3
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L4 APSC: no cost model                        cum=   5916.1 ms churn=  7 delay=3
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L4 Immediate                                  cum=   4575.5 ms churn= 13 delay=0
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L4 Oracle                                     cum=   4898.3 ms churn=  3 delay=0
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L5 Sustained(k=3,d=0.2)                       cum=   5100.4 ms churn=  9 delay=0
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L5 APSC                                       cum=   4233.4 ms churn=  9 delay=0
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L5 CostAmortized(b=1.0)                       cum=   3989.0 ms churn=  9 delay=0
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L5 CostAmortized(b=8.0)                       cum=   4952.5 ms churn=  5 delay=0
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L5 APSC: no cost model                        cum=   4345.5 ms churn=  3 delay=0
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L5 Immediate                                  cum=   4107.5 ms churn=  9 delay=0
+[apsc] n=100000 seed=200 bp=0.3 noisy_drift_L5 Oracle                                     cum=   4722.5 ms churn=  3 delay=0
+[apsc] n=100000 seed=201 bp=0.3 stable       Immediate                                  cum=   3431.1 ms churn=  1 delay=nan
+[apsc] n=100000 seed=201 bp=0.3 stable       CostAmortized(b=8.0)                       cum=   3190.2 ms churn=  1 delay=nan
+[apsc] n=100000 seed=201 bp=0.3 stable       Oracle                                     cum=   3327.5 ms churn=  1 delay=nan
+[apsc] n=100000 seed=201 bp=0.3 stable       Sustained(k=3,d=0.2)                       cum=   3538.1 ms churn=  1 delay=nan
+[apsc] n=100000 seed=201 bp=0.3 stable       APSC: no cost model                        cum=   3513.6 ms churn=  1 delay=nan
+[apsc] n=100000 seed=201 bp=0.3 stable       CostAmortized(b=1.0)                       cum=   3655.0 ms churn=  1 delay=nan
+[apsc] n=100000 seed=201 bp=0.3 stable       APSC                                       cum=   3696.9 ms churn=  1 delay=nan
+[apsc] n=100000 seed=201 bp=0.3 abrupt       Immediate                                  cum=   3262.0 ms churn=  3 delay=1
+[apsc] n=100000 seed=201 bp=0.3 abrupt       CostAmortized(b=8.0)                       cum=   3901.3 ms churn=  3 delay=4
+[apsc] n=100000 seed=201 bp=0.3 abrupt       Oracle                                     cum=   3006.7 ms churn=  3 delay=0
+[apsc] n=100000 seed=201 bp=0.3 abrupt       Sustained(k=3,d=0.2)                       cum=   3396.5 ms churn=  3 delay=3
+[apsc] n=100000 seed=201 bp=0.3 abrupt       APSC: no cost model                        cum=   3506.6 ms churn=  3 delay=2
+[apsc] n=100000 seed=201 bp=0.3 abrupt       CostAmortized(b=1.0)                       cum=   3230.7 ms churn=  3 delay=1
+[apsc] n=100000 seed=201 bp=0.3 abrupt       APSC                                       cum=   3202.9 ms churn=  3 delay=2
+[apsc] n=100000 seed=201 bp=0.3 gradual      Immediate                                  cum=   3435.6 ms churn=  3 delay=0
+[apsc] n=100000 seed=201 bp=0.3 gradual      CostAmortized(b=8.0)                       cum=   3752.6 ms churn=  3 delay=7
+[apsc] n=100000 seed=201 bp=0.3 gradual      Oracle                                     cum=   3466.1 ms churn=  3 delay=0
+[apsc] n=100000 seed=201 bp=0.3 gradual      Sustained(k=3,d=0.2)                       cum=   3648.6 ms churn=  3 delay=2
+[apsc] n=100000 seed=201 bp=0.3 gradual      APSC: no cost model                        cum=   3405.7 ms churn=  3 delay=1
+[apsc] n=100000 seed=201 bp=0.3 gradual      CostAmortized(b=1.0)                       cum=   3563.1 ms churn=  3 delay=1
+[apsc] n=100000 seed=201 bp=0.3 gradual      APSC                                       cum=   3422.0 ms churn=  3 delay=1
+[apsc] n=100000 seed=201 bp=0.3 noisy        Immediate                                  cum=   5425.3 ms churn= 21 delay=nan
+[apsc] n=100000 seed=201 bp=0.3 noisy        CostAmortized(b=8.0)                       cum=   4314.6 ms churn=  1 delay=nan
+[apsc] n=100000 seed=201 bp=0.3 noisy        Oracle                                     cum=   4414.2 ms churn=  1 delay=nan
+[apsc] n=100000 seed=201 bp=0.3 noisy        Sustained(k=3,d=0.2)                       cum=   4417.2 ms churn=  1 delay=nan
+[apsc] n=100000 seed=201 bp=0.3 noisy        APSC: no cost model                        cum=   4722.2 ms churn=  5 delay=nan
+[apsc] n=100000 seed=201 bp=0.3 noisy        CostAmortized(b=1.0)                       cum=   5340.9 ms churn= 21 delay=nan
+[apsc] n=100000 seed=201 bp=0.3 noisy        APSC                                       cum=   4905.8 ms churn=  5 delay=nan
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift  Immediate                                  cum=   7099.6 ms churn= 43 delay=1
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift  CostAmortized(b=8.0)                       cum=   5426.2 ms churn=  3 delay=6
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift  Oracle                                     cum=   4824.0 ms churn=  3 delay=0
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift  Sustained(k=3,d=0.2)                       cum=   5117.7 ms churn=  3 delay=6
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift  APSC: no cost model                        cum=   4769.4 ms churn=  3 delay=2
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift  CostAmortized(b=1.0)                       cum=   7187.3 ms churn= 43 delay=1
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift  APSC                                       cum=   5060.8 ms churn=  3 delay=2
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_chained Immediate                                  cum=   7387.8 ms churn= 39 delay=1
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_chained CostAmortized(b=8.0)                       cum=   6162.3 ms churn=  5 delay=12
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_chained Oracle                                     cum=   5432.1 ms churn=  3 delay=0
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_chained Sustained(k=3,d=0.2)                       cum=   6683.8 ms churn=  5 delay=11
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_chained APSC: no cost model                        cum=   5724.7 ms churn=  5 delay=13
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_chained CostAmortized(b=1.0)                       cum=   7285.0 ms churn= 39 delay=1
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_chained APSC                                       cum=   5730.2 ms churn=  9 delay=10
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L1 Immediate                                  cum=   7520.6 ms churn= 49 delay=1
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L1 CostAmortized(b=8.0)                       cum=   5204.8 ms churn=  3 delay=8
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L1 Oracle                                     cum=   4784.3 ms churn=  3 delay=0
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L1 Sustained(k=3,d=0.2)                       cum=   5729.0 ms churn=  3 delay=13
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L1 APSC: no cost model                        cum=   5062.2 ms churn=  3 delay=6
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L1 CostAmortized(b=1.0)                       cum=   8149.0 ms churn= 49 delay=1
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L1 APSC                                       cum=   5562.9 ms churn=  3 delay=6
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L2 Immediate                                  cum=   5802.1 ms churn= 23 delay=1
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L2 CostAmortized(b=8.0)                       cum=   5352.5 ms churn=  3 delay=11
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L2 Oracle                                     cum=   4847.3 ms churn=  3 delay=0
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L2 Sustained(k=3,d=0.2)                       cum=   4925.8 ms churn=  3 delay=10
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L2 APSC: no cost model                        cum=   5277.9 ms churn=  7 delay=10
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L2 CostAmortized(b=1.0)                       cum=   5250.5 ms churn= 23 delay=1
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L2 APSC                                       cum=   5358.9 ms churn=  7 delay=10
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L3 Immediate                                  cum=   4847.8 ms churn= 19 delay=1
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L3 CostAmortized(b=8.0)                       cum=   5278.2 ms churn=  3 delay=13
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L3 Oracle                                     cum=   5095.9 ms churn=  3 delay=0
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L3 Sustained(k=3,d=0.2)                       cum=   6917.6 ms churn= 15 delay=3
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L3 APSC: no cost model                        cum=   6078.1 ms churn=  5 delay=14
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L3 CostAmortized(b=1.0)                       cum=   5054.6 ms churn= 19 delay=1
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L3 APSC                                       cum=   5286.4 ms churn= 19 delay=1
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L4 Immediate                                  cum=   4178.3 ms churn= 11 delay=5
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L4 CostAmortized(b=8.0)                       cum=   5866.3 ms churn=  9 delay=13
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L4 Oracle                                     cum=   5181.2 ms churn=  3 delay=0
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L4 Sustained(k=3,d=0.2)                       cum=   5424.9 ms churn=  9 delay=12
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L4 APSC: no cost model                        cum=   5282.4 ms churn=  7 delay=14
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L4 CostAmortized(b=1.0)                       cum=   4087.2 ms churn= 11 delay=5
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L4 APSC                                       cum=   4416.7 ms churn= 11 delay=5
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L5 Immediate                                  cum=   3119.9 ms churn=  3 delay=1
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L5 CostAmortized(b=8.0)                       cum=   3844.6 ms churn=  3 delay=4
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L5 Oracle                                     cum=   3113.8 ms churn=  3 delay=0
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L5 Sustained(k=3,d=0.2)                       cum=   3601.8 ms churn=  3 delay=3
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L5 APSC: no cost model                        cum=   3266.5 ms churn=  3 delay=2
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L5 CostAmortized(b=1.0)                       cum=   3012.7 ms churn=  3 delay=1
+[apsc] n=100000 seed=201 bp=0.3 noisy_drift_L5 APSC                                       cum=   3189.8 ms churn=  3 delay=2
+[apsc] n=100000 seed=202 bp=0.3 stable       Oracle                                     cum=   3363.5 ms churn=  1 delay=nan
+[apsc] n=100000 seed=202 bp=0.3 stable       APSC: no cost model                        cum=   3179.9 ms churn=  1 delay=nan
+[apsc] n=100000 seed=202 bp=0.3 stable       Immediate                                  cum=   3324.8 ms churn=  1 delay=nan
+[apsc] n=100000 seed=202 bp=0.3 stable       CostAmortized(b=8.0)                       cum=   3189.3 ms churn=  1 delay=nan
+[apsc] n=100000 seed=202 bp=0.3 stable       CostAmortized(b=1.0)                       cum=   3503.3 ms churn=  1 delay=nan
+[apsc] n=100000 seed=202 bp=0.3 stable       APSC                                       cum=   3532.0 ms churn=  1 delay=nan
+[apsc] n=100000 seed=202 bp=0.3 stable       Sustained(k=3,d=0.2)                       cum=   3268.2 ms churn=  1 delay=nan
+[apsc] n=100000 seed=202 bp=0.3 abrupt       Oracle                                     cum=   3026.4 ms churn=  3 delay=0
+[apsc] n=100000 seed=202 bp=0.3 abrupt       APSC: no cost model                        cum=   3443.7 ms churn=  3 delay=2
+[apsc] n=100000 seed=202 bp=0.3 abrupt       Immediate                                  cum=   3211.6 ms churn=  3 delay=1
+[apsc] n=100000 seed=202 bp=0.3 abrupt       CostAmortized(b=8.0)                       cum=   3840.6 ms churn=  3 delay=4
+[apsc] n=100000 seed=202 bp=0.3 abrupt       CostAmortized(b=1.0)                       cum=   3371.3 ms churn=  3 delay=1
+[apsc] n=100000 seed=202 bp=0.3 abrupt       APSC                                       cum=   3546.9 ms churn=  3 delay=2
+[apsc] n=100000 seed=202 bp=0.3 abrupt       Sustained(k=3,d=0.2)                       cum=   3846.4 ms churn=  3 delay=3
+[apsc] n=100000 seed=202 bp=0.3 gradual      Oracle                                     cum=   4347.3 ms churn=  3 delay=0
+[apsc] n=100000 seed=202 bp=0.3 gradual      APSC: no cost model                        cum=   4014.4 ms churn=  3 delay=3
+[apsc] n=100000 seed=202 bp=0.3 gradual      Immediate                                  cum=   3805.8 ms churn=  3 delay=2
+[apsc] n=100000 seed=202 bp=0.3 gradual      CostAmortized(b=8.0)                       cum=   4353.2 ms churn=  3 delay=10
+[apsc] n=100000 seed=202 bp=0.3 gradual      CostAmortized(b=1.0)                       cum=   3739.8 ms churn=  3 delay=5
+[apsc] n=100000 seed=202 bp=0.3 gradual      APSC                                       cum=   3606.0 ms churn=  3 delay=3
+[apsc] n=100000 seed=202 bp=0.3 gradual      Sustained(k=3,d=0.2)                       cum=   3824.8 ms churn=  3 delay=8
+[apsc] n=100000 seed=202 bp=0.3 noisy        Oracle                                     cum=   5264.4 ms churn=  1 delay=nan
+[apsc] n=100000 seed=202 bp=0.3 noisy        APSC: no cost model                        cum=   5269.9 ms churn=  5 delay=nan
+[apsc] n=100000 seed=202 bp=0.3 noisy        Immediate                                  cum=   6556.4 ms churn= 33 delay=nan
+[apsc] n=100000 seed=202 bp=0.3 noisy        CostAmortized(b=8.0)                       cum=   4945.4 ms churn=  1 delay=nan
+[apsc] n=100000 seed=202 bp=0.3 noisy        CostAmortized(b=1.0)                       cum=   6081.7 ms churn= 33 delay=nan
+[apsc] n=100000 seed=202 bp=0.3 noisy        APSC                                       cum=   5344.0 ms churn=  5 delay=nan
+[apsc] n=100000 seed=202 bp=0.3 noisy        Sustained(k=3,d=0.2)                       cum=   4884.5 ms churn=  1 delay=nan
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift  Oracle                                     cum=   4334.7 ms churn=  3 delay=0
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift  APSC: no cost model                        cum=   5404.1 ms churn=  7 delay=1
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift  Immediate                                  cum=   5919.5 ms churn= 27 delay=0
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift  CostAmortized(b=8.0)                       cum=   4530.8 ms churn=  3 delay=4
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift  CostAmortized(b=1.0)                       cum=   5953.8 ms churn= 27 delay=0
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift  APSC                                       cum=   5066.2 ms churn=  7 delay=1
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift  Sustained(k=3,d=0.2)                       cum=   4497.9 ms churn=  3 delay=2
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_chained Oracle                                     cum=   4749.1 ms churn=  3 delay=0
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_chained APSC: no cost model                        cum=   5361.1 ms churn=  3 delay=0
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_chained Immediate                                  cum=   6970.0 ms churn= 37 delay=1
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_chained CostAmortized(b=8.0)                       cum=   5431.4 ms churn=  3 delay=9
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_chained CostAmortized(b=1.0)                       cum=   6439.9 ms churn= 37 delay=1
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_chained APSC                                       cum=   4990.9 ms churn=  3 delay=0
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_chained Sustained(k=3,d=0.2)                       cum=   4961.5 ms churn=  3 delay=3
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L1 Oracle                                     cum=   4695.6 ms churn=  3 delay=0
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L1 APSC: no cost model                        cum=   5532.0 ms churn=  3 delay=6
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L1 Immediate                                  cum=   7572.6 ms churn= 49 delay=1
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L1 CostAmortized(b=8.0)                       cum=   5151.9 ms churn=  3 delay=8
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L1 CostAmortized(b=1.0)                       cum=   7621.1 ms churn= 49 delay=1
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L1 APSC                                       cum=   5058.1 ms churn=  3 delay=6
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L1 Sustained(k=3,d=0.2)                       cum=   5869.5 ms churn=  3 delay=7
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L2 Oracle                                     cum=   4313.1 ms churn=  3 delay=0
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L2 APSC: no cost model                        cum=   5460.9 ms churn=  7 delay=7
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L2 Immediate                                  cum=   4693.3 ms churn= 19 delay=1
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L2 CostAmortized(b=8.0)                       cum=   4925.6 ms churn=  3 delay=15
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L2 CostAmortized(b=1.0)                       cum=   4893.2 ms churn= 19 delay=1
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L2 APSC                                       cum=   5189.7 ms churn= 15 delay=1
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L2 Sustained(k=3,d=0.2)                       cum=   4750.4 ms churn=  3 delay=7
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L3 Oracle                                     cum=   4495.8 ms churn=  3 delay=0
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L3 APSC: no cost model                        cum=   5606.7 ms churn=  7 delay=4
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L3 Immediate                                  cum=   4548.8 ms churn= 19 delay=1
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L3 CostAmortized(b=8.0)                       cum=   5153.5 ms churn=  3 delay=4
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L3 CostAmortized(b=1.0)                       cum=   4890.0 ms churn= 19 delay=1
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L3 APSC                                       cum=   4989.1 ms churn= 19 delay=1
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L3 Sustained(k=3,d=0.2)                       cum=   6472.0 ms churn= 15 delay=0
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L4 Oracle                                     cum=   4882.7 ms churn=  3 delay=0
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L4 APSC: no cost model                        cum=   5145.0 ms churn=  7 delay=3
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L4 Immediate                                  cum=   4189.2 ms churn= 13 delay=0
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L4 CostAmortized(b=8.0)                       cum=   5068.8 ms churn=  7 delay=1
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L4 CostAmortized(b=1.0)                       cum=   3933.2 ms churn= 13 delay=0
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L4 APSC                                       cum=   4409.0 ms churn=  9 delay=0
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L4 Sustained(k=3,d=0.2)                       cum=   4531.3 ms churn=  7 delay=0
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L5 Oracle                                     cum=   4299.1 ms churn=  3 delay=0
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L5 APSC: no cost model                        cum=   6213.7 ms churn=  7 delay=16
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L5 Immediate                                  cum=   4108.8 ms churn= 11 delay=1
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L5 CostAmortized(b=8.0)                       cum=   6198.2 ms churn= 11 delay=4
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L5 CostAmortized(b=1.0)                       cum=   4060.0 ms churn= 11 delay=1
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L5 APSC                                       cum=   3998.6 ms churn= 11 delay=1
+[apsc] n=100000 seed=202 bp=0.3 noisy_drift_L5 Sustained(k=3,d=0.2)                       cum=   5297.5 ms churn= 11 delay=3
+[apsc] n=100000 seed=203 bp=0.3 stable       CostAmortized(b=1.0)                       cum=   3263.8 ms churn=  1 delay=nan
+[apsc] n=100000 seed=203 bp=0.3 stable       CostAmortized(b=8.0)                       cum=   3425.3 ms churn=  1 delay=nan
+[apsc] n=100000 seed=203 bp=0.3 stable       APSC: no cost model                        cum=   3271.5 ms churn=  1 delay=nan
+[apsc] n=100000 seed=203 bp=0.3 stable       Sustained(k=3,d=0.2)                       cum=   3208.1 ms churn=  1 delay=nan
+[apsc] n=100000 seed=203 bp=0.3 stable       Immediate                                  cum=   3152.0 ms churn=  1 delay=nan
+[apsc] n=100000 seed=203 bp=0.3 stable       APSC                                       cum=   3205.2 ms churn=  1 delay=nan
+[apsc] n=100000 seed=203 bp=0.3 stable       Oracle                                     cum=   3285.2 ms churn=  1 delay=nan
+[apsc] n=100000 seed=203 bp=0.3 abrupt       CostAmortized(b=1.0)                       cum=   3598.7 ms churn=  3 delay=1
+[apsc] n=100000 seed=203 bp=0.3 abrupt       CostAmortized(b=8.0)                       cum=   3778.1 ms churn=  3 delay=4
+[apsc] n=100000 seed=203 bp=0.3 abrupt       APSC: no cost model                        cum=   3295.0 ms churn=  3 delay=2
+[apsc] n=100000 seed=203 bp=0.3 abrupt       Sustained(k=3,d=0.2)                       cum=   3713.4 ms churn=  3 delay=3
+[apsc] n=100000 seed=203 bp=0.3 abrupt       Immediate                                  cum=   3031.0 ms churn=  3 delay=1
+[apsc] n=100000 seed=203 bp=0.3 abrupt       APSC                                       cum=   3192.5 ms churn=  3 delay=2
+[apsc] n=100000 seed=203 bp=0.3 abrupt       Oracle                                     cum=   2962.3 ms churn=  3 delay=0
+[apsc] n=100000 seed=203 bp=0.3 gradual      CostAmortized(b=1.0)                       cum=   3784.1 ms churn=  3 delay=3
+[apsc] n=100000 seed=203 bp=0.3 gradual      CostAmortized(b=8.0)                       cum=   4243.1 ms churn=  3 delay=9
+[apsc] n=100000 seed=203 bp=0.3 gradual      APSC: no cost model                        cum=   3970.8 ms churn=  3 delay=3
+[apsc] n=100000 seed=203 bp=0.3 gradual      Sustained(k=3,d=0.2)                       cum=   4016.8 ms churn=  3 delay=7
+[apsc] n=100000 seed=203 bp=0.3 gradual      Immediate                                  cum=   4231.5 ms churn=  3 delay=2
+[apsc] n=100000 seed=203 bp=0.3 gradual      APSC                                       cum=   3948.8 ms churn=  3 delay=3
+[apsc] n=100000 seed=203 bp=0.3 gradual      Oracle                                     cum=   3748.6 ms churn=  3 delay=0
+[apsc] n=100000 seed=203 bp=0.3 noisy        CostAmortized(b=1.0)                       cum=   6679.7 ms churn= 39 delay=nan
+[apsc] n=100000 seed=203 bp=0.3 noisy        CostAmortized(b=8.0)                       cum=   4971.2 ms churn=  1 delay=nan
+[apsc] n=100000 seed=203 bp=0.3 noisy        APSC: no cost model                        cum=   5214.5 ms churn=  5 delay=nan
+[apsc] n=100000 seed=203 bp=0.3 noisy        Sustained(k=3,d=0.2)                       cum=   5070.6 ms churn=  1 delay=nan
+[apsc] n=100000 seed=203 bp=0.3 noisy        Immediate                                  cum=   6548.2 ms churn= 39 delay=nan
+[apsc] n=100000 seed=203 bp=0.3 noisy        APSC                                       cum=   5434.5 ms churn=  5 delay=nan
+[apsc] n=100000 seed=203 bp=0.3 noisy        Oracle                                     cum=   4860.9 ms churn=  1 delay=nan
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift  CostAmortized(b=1.0)                       cum=   6630.4 ms churn= 35 delay=3
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift  CostAmortized(b=8.0)                       cum=   4953.7 ms churn=  3 delay=9
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift  APSC: no cost model                        cum=   5602.3 ms churn=  7 delay=10
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift  Sustained(k=3,d=0.2)                       cum=   5111.3 ms churn=  3 delay=10
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift  Immediate                                  cum=   6142.5 ms churn= 35 delay=3
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift  APSC                                       cum=   5707.4 ms churn=  7 delay=10
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift  Oracle                                     cum=   4725.0 ms churn=  3 delay=0
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_chained CostAmortized(b=1.0)                       cum=   6738.3 ms churn= 37 delay=0
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_chained CostAmortized(b=8.0)                       cum=   5399.2 ms churn=  3 delay=2
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_chained APSC: no cost model                        cum=   5746.2 ms churn=  7 delay=2
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_chained Sustained(k=3,d=0.2)                       cum=   5592.8 ms churn=  3 delay=2
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_chained Immediate                                  cum=   6315.2 ms churn= 37 delay=0
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_chained APSC                                       cum=   6156.9 ms churn=  7 delay=2
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_chained Oracle                                     cum=   5262.4 ms churn=  3 delay=0
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L1 CostAmortized(b=1.0)                       cum=   7401.5 ms churn= 45 delay=2
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L1 CostAmortized(b=8.0)                       cum=   4981.1 ms churn=  3 delay=6
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L1 APSC: no cost model                        cum=   4926.7 ms churn=  3 delay=5
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L1 Sustained(k=3,d=0.2)                       cum=   5401.8 ms churn=  3 delay=6
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L1 Immediate                                  cum=   8071.5 ms churn= 45 delay=2
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L1 APSC                                       cum=   4976.6 ms churn=  3 delay=5
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L1 Oracle                                     cum=   4431.0 ms churn=  3 delay=0
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L2 CostAmortized(b=1.0)                       cum=   5825.4 ms churn= 29 delay=1
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L2 CostAmortized(b=8.0)                       cum=   5857.4 ms churn=  3 delay=8
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L2 APSC: no cost model                        cum=   5555.3 ms churn=  7 delay=7
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L2 Sustained(k=3,d=0.2)                       cum=   5159.1 ms churn=  3 delay=7
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L2 Immediate                                  cum=   6153.0 ms churn= 29 delay=1
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L2 APSC                                       cum=   5819.1 ms churn=  7 delay=7
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L2 Oracle                                     cum=   5043.1 ms churn=  3 delay=0
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L3 CostAmortized(b=1.0)                       cum=   4932.9 ms churn= 17 delay=1
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L3 CostAmortized(b=8.0)                       cum=   5898.2 ms churn=  7 delay=10
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L3 APSC: no cost model                        cum=   6145.6 ms churn=  7 delay=10
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L3 Sustained(k=3,d=0.2)                       cum=   6601.9 ms churn= 15 delay=3
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L3 Immediate                                  cum=   4876.9 ms churn= 17 delay=1
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L3 APSC                                       cum=   5400.3 ms churn= 17 delay=1
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L3 Oracle                                     cum=   4720.4 ms churn=  3 delay=0
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L4 CostAmortized(b=1.0)                       cum=   4135.8 ms churn= 11 delay=1
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L4 CostAmortized(b=8.0)                       cum=   5471.6 ms churn=  9 delay=4
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L4 APSC: no cost model                        cum=   5505.4 ms churn=  7 delay=5
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L4 Sustained(k=3,d=0.2)                       cum=   5714.6 ms churn= 11 delay=3
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L4 Immediate                                  cum=   4033.1 ms churn= 11 delay=1
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L4 APSC                                       cum=   4147.8 ms churn= 11 delay=1
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L4 Oracle                                     cum=   4180.4 ms churn=  3 delay=0
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L5 CostAmortized(b=1.0)                       cum=   3473.6 ms churn=  7 delay=0
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L5 CostAmortized(b=8.0)                       cum=   4693.7 ms churn=  7 delay=0
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L5 APSC: no cost model                        cum=   3816.5 ms churn=  7 delay=0
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L5 Sustained(k=3,d=0.2)                       cum=   4424.8 ms churn=  7 delay=0
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L5 Immediate                                  cum=   3810.5 ms churn=  7 delay=0
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L5 APSC                                       cum=   3921.0 ms churn=  7 delay=0
+[apsc] n=100000 seed=203 bp=0.3 noisy_drift_L5 Oracle                                     cum=   4602.7 ms churn=  3 delay=0
+[apsc] n=100000 seed=204 bp=0.3 stable       Immediate                                  cum=   3098.4 ms churn=  1 delay=nan
+[apsc] n=100000 seed=204 bp=0.3 stable       APSC: no cost model                        cum=   3235.6 ms churn=  1 delay=nan
+[apsc] n=100000 seed=204 bp=0.3 stable       CostAmortized(b=1.0)                       cum=   3172.1 ms churn=  1 delay=nan
+[apsc] n=100000 seed=204 bp=0.3 stable       APSC                                       cum=   3086.4 ms churn=  1 delay=nan
+[apsc] n=100000 seed=204 bp=0.3 stable       CostAmortized(b=8.0)                       cum=   3062.2 ms churn=  1 delay=nan
+[apsc] n=100000 seed=204 bp=0.3 stable       Sustained(k=3,d=0.2)                       cum=   3005.2 ms churn=  1 delay=nan
+[apsc] n=100000 seed=204 bp=0.3 stable       Oracle                                     cum=   3205.2 ms churn=  1 delay=nan
+[apsc] n=100000 seed=204 bp=0.3 abrupt       Immediate                                  cum=   3035.1 ms churn=  3 delay=1
+[apsc] n=100000 seed=204 bp=0.3 abrupt       APSC: no cost model                        cum=   3266.0 ms churn=  3 delay=2
+[apsc] n=100000 seed=204 bp=0.3 abrupt       CostAmortized(b=1.0)                       cum=   3100.6 ms churn=  3 delay=1
+[apsc] n=100000 seed=204 bp=0.3 abrupt       APSC                                       cum=   3155.4 ms churn=  3 delay=2
+[apsc] n=100000 seed=204 bp=0.3 abrupt       CostAmortized(b=8.0)                       cum=   3676.4 ms churn=  3 delay=4
+[apsc] n=100000 seed=204 bp=0.3 abrupt       Sustained(k=3,d=0.2)                       cum=   3430.9 ms churn=  3 delay=3
+[apsc] n=100000 seed=204 bp=0.3 abrupt       Oracle                                     cum=   2935.9 ms churn=  3 delay=0
+[apsc] n=100000 seed=204 bp=0.3 gradual      Immediate                                  cum=   3874.9 ms churn=  3 delay=2
+[apsc] n=100000 seed=204 bp=0.3 gradual      APSC: no cost model                        cum=   3658.5 ms churn=  3 delay=3
+[apsc] n=100000 seed=204 bp=0.3 gradual      CostAmortized(b=1.0)                       cum=   4157.1 ms churn=  3 delay=3
+[apsc] n=100000 seed=204 bp=0.3 gradual      APSC                                       cum=   3756.9 ms churn=  3 delay=3
+[apsc] n=100000 seed=204 bp=0.3 gradual      CostAmortized(b=8.0)                       cum=   4355.2 ms churn=  3 delay=9
+[apsc] n=100000 seed=204 bp=0.3 gradual      Sustained(k=3,d=0.2)                       cum=   4045.6 ms churn=  3 delay=6
+[apsc] n=100000 seed=204 bp=0.3 gradual      Oracle                                     cum=   3642.2 ms churn=  3 delay=0
+[apsc] n=100000 seed=204 bp=0.3 noisy        Immediate                                  cum=   5513.1 ms churn= 19 delay=nan
+[apsc] n=100000 seed=204 bp=0.3 noisy        APSC: no cost model                        cum=   4868.1 ms churn=  5 delay=nan
+[apsc] n=100000 seed=204 bp=0.3 noisy        CostAmortized(b=1.0)                       cum=   5127.2 ms churn= 19 delay=nan
+[apsc] n=100000 seed=204 bp=0.3 noisy        APSC                                       cum=   5072.5 ms churn=  5 delay=nan
+[apsc] n=100000 seed=204 bp=0.3 noisy        CostAmortized(b=8.0)                       cum=   4336.7 ms churn=  1 delay=nan
+[apsc] n=100000 seed=204 bp=0.3 noisy        Sustained(k=3,d=0.2)                       cum=   4112.8 ms churn=  1 delay=nan
+[apsc] n=100000 seed=204 bp=0.3 noisy        Oracle                                     cum=   4533.8 ms churn=  1 delay=nan
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift  Immediate                                  cum=   5282.8 ms churn= 27 delay=1
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift  APSC: no cost model                        cum=   5137.5 ms churn=  7 delay=3
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift  CostAmortized(b=1.0)                       cum=   5574.2 ms churn= 27 delay=1
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift  APSC                                       cum=   5068.9 ms churn=  7 delay=3
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift  CostAmortized(b=8.0)                       cum=   4754.8 ms churn=  3 delay=8
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift  Sustained(k=3,d=0.2)                       cum=   4819.2 ms churn=  3 delay=3
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift  Oracle                                     cum=   3791.2 ms churn=  3 delay=0
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_chained Immediate                                  cum=   5081.2 ms churn= 21 delay=3
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_chained APSC: no cost model                        cum=   4894.8 ms churn=  7 delay=5
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_chained CostAmortized(b=1.0)                       cum=   5130.7 ms churn= 21 delay=3
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_chained APSC                                       cum=   4944.7 ms churn=  7 delay=5
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_chained CostAmortized(b=8.0)                       cum=   4389.8 ms churn=  3 delay=7
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_chained Sustained(k=3,d=0.2)                       cum=   4460.6 ms churn=  3 delay=5
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_chained Oracle                                     cum=   3998.8 ms churn=  3 delay=0
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L1 Immediate                                  cum=   6473.0 ms churn= 39 delay=0
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L1 APSC: no cost model                        cum=   4726.1 ms churn=  3 delay=1
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L1 CostAmortized(b=1.0)                       cum=   6560.8 ms churn= 39 delay=0
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L1 APSC                                       cum=   4891.9 ms churn=  3 delay=1
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L1 CostAmortized(b=8.0)                       cum=   4830.0 ms churn=  3 delay=4
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L1 Sustained(k=3,d=0.2)                       cum=   4525.3 ms churn=  3 delay=2
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L1 Oracle                                     cum=   4442.3 ms churn=  3 delay=0
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L2 Immediate                                  cum=   5380.5 ms churn= 23 delay=1
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L2 APSC: no cost model                        cum=   5682.2 ms churn=  7 delay=3
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L2 CostAmortized(b=1.0)                       cum=   5790.3 ms churn= 23 delay=1
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L2 APSC                                       cum=   6096.5 ms churn=  9 delay=3
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L2 CostAmortized(b=8.0)                       cum=   5777.2 ms churn=  3 delay=9
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L2 Sustained(k=3,d=0.2)                       cum=   5136.7 ms churn=  3 delay=3
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L2 Oracle                                     cum=   4851.9 ms churn=  3 delay=0
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L3 Immediate                                  cum=   4321.7 ms churn= 11 delay=1
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L3 APSC: no cost model                        cum=   5151.6 ms churn=  9 delay=2
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L3 CostAmortized(b=1.0)                       cum=   4211.7 ms churn= 11 delay=1
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L3 APSC                                       cum=   4664.7 ms churn= 11 delay=2
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L3 CostAmortized(b=8.0)                       cum=   4582.5 ms churn=  3 delay=8
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L3 Sustained(k=3,d=0.2)                       cum=   5418.0 ms churn=  9 delay=3
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L3 Oracle                                     cum=   3720.4 ms churn=  3 delay=0
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L4 Immediate                                  cum=   3875.5 ms churn=  9 delay=4
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L4 APSC: no cost model                        cum=   4202.8 ms churn=  5 delay=8
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L4 CostAmortized(b=1.0)                       cum=   3739.7 ms churn=  9 delay=4
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L4 APSC                                       cum=   3837.4 ms churn=  9 delay=4
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L4 CostAmortized(b=8.0)                       cum=   4266.8 ms churn=  5 delay=8
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L4 Sustained(k=3,d=0.2)                       cum=   4133.7 ms churn=  5 delay=6
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L4 Oracle                                     cum=   3822.0 ms churn=  3 delay=0
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L5 Immediate                                  cum=   4086.3 ms churn= 11 delay=0
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L5 APSC: no cost model                        cum=   4921.6 ms churn=  9 delay=0
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L5 CostAmortized(b=1.0)                       cum=   4079.5 ms churn= 11 delay=0
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L5 APSC                                       cum=   4620.1 ms churn= 11 delay=0
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L5 CostAmortized(b=8.0)                       cum=   5684.9 ms churn=  7 delay=2
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L5 Sustained(k=3,d=0.2)                       cum=   5468.3 ms churn=  9 delay=0
+[apsc] n=100000 seed=204 bp=0.3 noisy_drift_L5 Oracle                                     cum=   4869.8 ms churn=  3 delay=0
+[apsc] n=100000 seed=205 bp=0.3 stable       Sustained(k=3,d=0.2)                       cum=   3280.2 ms churn=  1 delay=nan
+[apsc] n=100000 seed=205 bp=0.3 stable       Immediate                                  cum=   3120.4 ms churn=  1 delay=nan
+[apsc] n=100000 seed=205 bp=0.3 stable       APSC: no cost model                        cum=   3163.5 ms churn=  1 delay=nan
+[apsc] n=100000 seed=205 bp=0.3 stable       CostAmortized(b=1.0)                       cum=   3403.7 ms churn=  1 delay=nan
+[apsc] n=100000 seed=205 bp=0.3 stable       APSC                                       cum=   3370.2 ms churn=  1 delay=nan
+[apsc] n=100000 seed=205 bp=0.3 stable       Oracle                                     cum=   3390.6 ms churn=  1 delay=nan
+[apsc] n=100000 seed=205 bp=0.3 stable       CostAmortized(b=8.0)                       cum=   3190.9 ms churn=  1 delay=nan
+[apsc] n=100000 seed=205 bp=0.3 abrupt       Sustained(k=3,d=0.2)                       cum=   3446.1 ms churn=  3 delay=3
+[apsc] n=100000 seed=205 bp=0.3 abrupt       Immediate                                  cum=   3182.1 ms churn=  3 delay=1
+[apsc] n=100000 seed=205 bp=0.3 abrupt       APSC: no cost model                        cum=   3124.0 ms churn=  3 delay=2
+[apsc] n=100000 seed=205 bp=0.3 abrupt       CostAmortized(b=1.0)                       cum=   3142.3 ms churn=  3 delay=1
+[apsc] n=100000 seed=205 bp=0.3 abrupt       APSC                                       cum=   3210.1 ms churn=  3 delay=2
+[apsc] n=100000 seed=205 bp=0.3 abrupt       Oracle                                     cum=   2849.8 ms churn=  3 delay=0
+[apsc] n=100000 seed=205 bp=0.3 abrupt       CostAmortized(b=8.0)                       cum=   3671.4 ms churn=  3 delay=5
+[apsc] n=100000 seed=205 bp=0.3 gradual      Sustained(k=3,d=0.2)                       cum=   4075.4 ms churn=  3 delay=5
+[apsc] n=100000 seed=205 bp=0.3 gradual      Immediate                                  cum=   3561.9 ms churn=  3 delay=2
+[apsc] n=100000 seed=205 bp=0.3 gradual      APSC: no cost model                        cum=   3403.6 ms churn=  3 delay=3
+[apsc] n=100000 seed=205 bp=0.3 gradual      CostAmortized(b=1.0)                       cum=   3830.2 ms churn=  3 delay=4
+[apsc] n=100000 seed=205 bp=0.3 gradual      APSC                                       cum=   3663.1 ms churn=  3 delay=3
+[apsc] n=100000 seed=205 bp=0.3 gradual      Oracle                                     cum=   3593.6 ms churn=  3 delay=0
+[apsc] n=100000 seed=205 bp=0.3 gradual      CostAmortized(b=8.0)                       cum=   4170.5 ms churn=  3 delay=9
+[apsc] n=100000 seed=205 bp=0.3 noisy        Sustained(k=3,d=0.2)                       cum=   5650.4 ms churn=  1 delay=nan
+[apsc] n=100000 seed=205 bp=0.3 noisy        Immediate                                  cum=   7305.0 ms churn= 47 delay=nan
+[apsc] n=100000 seed=205 bp=0.3 noisy        APSC: no cost model                        cum=   6263.3 ms churn=  5 delay=nan
+[apsc] n=100000 seed=205 bp=0.3 noisy        CostAmortized(b=1.0)                       cum=   7727.4 ms churn= 47 delay=nan
+[apsc] n=100000 seed=205 bp=0.3 noisy        APSC                                       cum=   6204.7 ms churn=  5 delay=nan
+[apsc] n=100000 seed=205 bp=0.3 noisy        Oracle                                     cum=   5605.7 ms churn=  1 delay=nan
+[apsc] n=100000 seed=205 bp=0.3 noisy        CostAmortized(b=8.0)                       cum=   5792.3 ms churn=  1 delay=nan
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift  Sustained(k=3,d=0.2)                       cum=   5116.1 ms churn=  3 delay=7
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift  Immediate                                  cum=   5456.5 ms churn= 27 delay=3
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift  APSC: no cost model                        cum=   5137.1 ms churn=  7 delay=7
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift  CostAmortized(b=1.0)                       cum=   5905.2 ms churn= 27 delay=3
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift  APSC                                       cum=   5343.3 ms churn=  7 delay=7
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift  Oracle                                     cum=   4780.1 ms churn=  3 delay=0
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift  CostAmortized(b=8.0)                       cum=   4778.6 ms churn=  3 delay=9
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_chained Sustained(k=3,d=0.2)                       cum=   5022.6 ms churn=  3 delay=0
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_chained Immediate                                  cum=   6237.0 ms churn= 31 delay=1
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_chained APSC: no cost model                        cum=   5281.7 ms churn=  5 delay=0
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_chained CostAmortized(b=1.0)                       cum=   6034.5 ms churn= 31 delay=1
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_chained APSC                                       cum=   5907.8 ms churn=  7 delay=0
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_chained Oracle                                     cum=   4878.8 ms churn=  3 delay=0
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_chained CostAmortized(b=8.0)                       cum=   5106.1 ms churn=  3 delay=2
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L1 Sustained(k=3,d=0.2)                       cum=   5733.3 ms churn=  3 delay=9
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L1 Immediate                                  cum=   7705.1 ms churn= 47 delay=2
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L1 APSC: no cost model                        cum=   5060.5 ms churn=  3 delay=3
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L1 CostAmortized(b=1.0)                       cum=   7878.5 ms churn= 47 delay=2
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L1 APSC                                       cum=   5270.9 ms churn=  3 delay=3
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L1 Oracle                                     cum=   4805.7 ms churn=  3 delay=0
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L1 CostAmortized(b=8.0)                       cum=   5031.0 ms churn=  3 delay=9
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L2 Sustained(k=3,d=0.2)                       cum=   4720.0 ms churn=  3 delay=2
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L2 Immediate                                  cum=   4551.7 ms churn= 19 delay=0
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L2 APSC: no cost model                        cum=   4927.7 ms churn=  7 delay=2
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L2 CostAmortized(b=1.0)                       cum=   4634.0 ms churn= 19 delay=0
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L2 APSC                                       cum=   5033.3 ms churn=  7 delay=2
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L2 Oracle                                     cum=   4189.0 ms churn=  3 delay=0
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L2 CostAmortized(b=8.0)                       cum=   4736.6 ms churn=  3 delay=5
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L3 Sustained(k=3,d=0.2)                       cum=   5671.2 ms churn= 13 delay=3
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L3 Immediate                                  cum=   4428.3 ms churn= 15 delay=1
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L3 APSC: no cost model                        cum=   5181.6 ms churn=  5 delay=10
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L3 CostAmortized(b=1.0)                       cum=   4433.9 ms churn= 15 delay=1
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L3 APSC                                       cum=   4327.1 ms churn= 15 delay=1
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L3 Oracle                                     cum=   4439.0 ms churn=  3 delay=0
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L3 CostAmortized(b=8.0)                       cum=   5452.6 ms churn=  5 delay=8
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L4 Sustained(k=3,d=0.2)                       cum=   4143.6 ms churn=  5 delay=8
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L4 Immediate                                  cum=   3788.5 ms churn=  9 delay=1
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L4 APSC: no cost model                        cum=   3754.0 ms churn=  5 delay=7
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L4 CostAmortized(b=1.0)                       cum=   3842.8 ms churn=  9 delay=1
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L4 APSC                                       cum=   3857.9 ms churn=  5 delay=7
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L4 Oracle                                     cum=   4335.9 ms churn=  3 delay=0
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L4 CostAmortized(b=8.0)                       cum=   4775.8 ms churn=  5 delay=10
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L5 Sustained(k=3,d=0.2)                       cum=   4369.7 ms churn=  7 delay=1
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L5 Immediate                                  cum=   3411.7 ms churn=  7 delay=0
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L5 APSC: no cost model                        cum=   4760.9 ms churn=  5 delay=4
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L5 CostAmortized(b=1.0)                       cum=   3332.3 ms churn=  7 delay=0
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L5 APSC                                       cum=   3494.0 ms churn=  7 delay=0
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L5 Oracle                                     cum=   3882.6 ms churn=  3 delay=0
+[apsc] n=100000 seed=205 bp=0.3 noisy_drift_L5 CostAmortized(b=8.0)                       cum=   4967.6 ms churn=  7 delay=2
+[apsc] n=100000 seed=206 bp=0.3 stable       Immediate                                  cum=   3403.1 ms churn=  1 delay=nan
+[apsc] n=100000 seed=206 bp=0.3 stable       Sustained(k=3,d=0.2)                       cum=   3240.1 ms churn=  1 delay=nan
+[apsc] n=100000 seed=206 bp=0.3 stable       CostAmortized(b=8.0)                       cum=   3175.0 ms churn=  1 delay=nan
+[apsc] n=100000 seed=206 bp=0.3 stable       APSC: no cost model                        cum=   3168.7 ms churn=  1 delay=nan
+[apsc] n=100000 seed=206 bp=0.3 stable       Oracle                                     cum=   3474.7 ms churn=  1 delay=nan
+[apsc] n=100000 seed=206 bp=0.3 stable       CostAmortized(b=1.0)                       cum=   3467.7 ms churn=  1 delay=nan
+[apsc] n=100000 seed=206 bp=0.3 stable       APSC                                       cum=   3437.8 ms churn=  1 delay=nan
+[apsc] n=100000 seed=206 bp=0.3 abrupt       Immediate                                  cum=   3837.0 ms churn=  3 delay=1
+[apsc] n=100000 seed=206 bp=0.3 abrupt       Sustained(k=3,d=0.2)                       cum=   3623.1 ms churn=  3 delay=3
+[apsc] n=100000 seed=206 bp=0.3 abrupt       CostAmortized(b=8.0)                       cum=   3926.8 ms churn=  3 delay=5
+[apsc] n=100000 seed=206 bp=0.3 abrupt       APSC: no cost model                        cum=   3457.1 ms churn=  3 delay=2
+[apsc] n=100000 seed=206 bp=0.3 abrupt       Oracle                                     cum=   3018.9 ms churn=  3 delay=0
+[apsc] n=100000 seed=206 bp=0.3 abrupt       CostAmortized(b=1.0)                       cum=   3508.2 ms churn=  3 delay=1
+[apsc] n=100000 seed=206 bp=0.3 abrupt       APSC                                       cum=   3367.8 ms churn=  3 delay=2
+[apsc] n=100000 seed=206 bp=0.3 gradual      Immediate                                  cum=   3674.0 ms churn=  3 delay=1
+[apsc] n=100000 seed=206 bp=0.3 gradual      Sustained(k=3,d=0.2)                       cum=   4094.9 ms churn=  3 delay=5
+[apsc] n=100000 seed=206 bp=0.3 gradual      CostAmortized(b=8.0)                       cum=   4451.9 ms churn=  3 delay=9
+[apsc] n=100000 seed=206 bp=0.3 gradual      APSC: no cost model                        cum=   3811.2 ms churn=  3 delay=2
+[apsc] n=100000 seed=206 bp=0.3 gradual      Oracle                                     cum=   3752.3 ms churn=  3 delay=0
+[apsc] n=100000 seed=206 bp=0.3 gradual      CostAmortized(b=1.0)                       cum=   3862.8 ms churn=  3 delay=4
+[apsc] n=100000 seed=206 bp=0.3 gradual      APSC                                       cum=   3829.6 ms churn=  3 delay=2
+[apsc] n=100000 seed=206 bp=0.3 noisy        Immediate                                  cum=   6221.7 ms churn= 33 delay=nan
+[apsc] n=100000 seed=206 bp=0.3 noisy        Sustained(k=3,d=0.2)                       cum=   5104.6 ms churn=  1 delay=nan
+[apsc] n=100000 seed=206 bp=0.3 noisy        CostAmortized(b=8.0)                       cum=   4898.5 ms churn=  1 delay=nan
+[apsc] n=100000 seed=206 bp=0.3 noisy        APSC: no cost model                        cum=   5559.1 ms churn=  5 delay=nan
+[apsc] n=100000 seed=206 bp=0.3 noisy        Oracle                                     cum=   4952.2 ms churn=  1 delay=nan
+[apsc] n=100000 seed=206 bp=0.3 noisy        CostAmortized(b=1.0)                       cum=   6481.3 ms churn= 33 delay=nan
+[apsc] n=100000 seed=206 bp=0.3 noisy        APSC                                       cum=   5452.7 ms churn=  5 delay=nan
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift  Immediate                                  cum=   6258.5 ms churn= 31 delay=1
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift  Sustained(k=3,d=0.2)                       cum=   4642.7 ms churn=  3 delay=5
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift  CostAmortized(b=8.0)                       cum=   4943.6 ms churn=  3 delay=5
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift  APSC: no cost model                        cum=   4684.8 ms churn=  3 delay=0
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift  Oracle                                     cum=   4464.3 ms churn=  3 delay=0
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift  CostAmortized(b=1.0)                       cum=   6363.2 ms churn= 31 delay=1
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift  APSC                                       cum=   4172.5 ms churn=  3 delay=0
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_chained Immediate                                  cum=   6626.6 ms churn= 35 delay=1
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_chained Sustained(k=3,d=0.2)                       cum=   5363.6 ms churn=  3 delay=3
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_chained CostAmortized(b=8.0)                       cum=   5468.0 ms churn=  3 delay=6
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_chained APSC: no cost model                        cum=   5059.3 ms churn=  3 delay=0
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_chained Oracle                                     cum=   5450.0 ms churn=  3 delay=0
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_chained CostAmortized(b=1.0)                       cum=   6827.5 ms churn= 35 delay=1
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_chained APSC                                       cum=   5056.9 ms churn=  3 delay=0
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L1 Immediate                                  cum=   8907.2 ms churn= 53 delay=1
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L1 Sustained(k=3,d=0.2)                       cum=   5501.0 ms churn=  3 delay=3
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L1 CostAmortized(b=8.0)                       cum=   5623.8 ms churn=  3 delay=9
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L1 APSC: no cost model                        cum=   5378.8 ms churn=  3 delay=2
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L1 Oracle                                     cum=   4840.6 ms churn=  3 delay=0
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L1 CostAmortized(b=1.0)                       cum=   8639.6 ms churn= 53 delay=1
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L1 APSC                                       cum=   5560.0 ms churn=  3 delay=2
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L2 Immediate                                  cum=   5580.6 ms churn= 27 delay=1
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L2 Sustained(k=3,d=0.2)                       cum=   5199.9 ms churn=  3 delay=3
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L2 CostAmortized(b=8.0)                       cum=   5686.4 ms churn=  3 delay=5
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L2 APSC: no cost model                        cum=   5612.4 ms churn=  7 delay=3
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L2 Oracle                                     cum=   4747.6 ms churn=  3 delay=0
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L2 CostAmortized(b=1.0)                       cum=   6273.2 ms churn= 27 delay=1
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L2 APSC                                       cum=   5761.3 ms churn=  7 delay=3
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L3 Immediate                                  cum=   4028.1 ms churn= 11 delay=1
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L3 Sustained(k=3,d=0.2)                       cum=   4306.0 ms churn=  5 delay=0
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L3 CostAmortized(b=8.0)                       cum=   4402.0 ms churn=  3 delay=3
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L3 APSC: no cost model                        cum=   3819.6 ms churn=  3 delay=0
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L3 Oracle                                     cum=   4288.3 ms churn=  3 delay=0
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L3 CostAmortized(b=1.0)                       cum=   4069.6 ms churn= 11 delay=1
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L3 APSC                                       cum=   3920.6 ms churn=  7 delay=0
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L4 Immediate                                  cum=   4496.3 ms churn= 15 delay=1
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L4 Sustained(k=3,d=0.2)                       cum=   6555.6 ms churn= 15 delay=3
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L4 CostAmortized(b=8.0)                       cum=   7112.0 ms churn= 15 delay=5
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L4 APSC: no cost model                        cum=   5002.2 ms churn=  3 delay=0
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L4 Oracle                                     cum=   4954.4 ms churn=  3 delay=0
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L4 CostAmortized(b=1.0)                       cum=   4668.2 ms churn= 15 delay=1
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L4 APSC                                       cum=   4527.8 ms churn= 15 delay=1
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L5 Immediate                                  cum=   3624.7 ms churn=  9 delay=1
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L5 Sustained(k=3,d=0.2)                       cum=   4668.3 ms churn=  9 delay=3
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L5 CostAmortized(b=8.0)                       cum=   6036.0 ms churn=  7 delay=4
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L5 APSC: no cost model                        cum=   5534.3 ms churn=  7 delay=6
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L5 Oracle                                     cum=   4386.5 ms churn=  3 delay=0
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L5 CostAmortized(b=1.0)                       cum=   3737.4 ms churn=  9 delay=1
+[apsc] n=100000 seed=206 bp=0.3 noisy_drift_L5 APSC                                       cum=   3816.2 ms churn=  9 delay=1
+[apsc] n=100000 seed=207 bp=0.3 stable       APSC: no cost model                        cum=   3338.6 ms churn=  1 delay=nan
+[apsc] n=100000 seed=207 bp=0.3 stable       APSC                                       cum=   3395.0 ms churn=  1 delay=nan
+[apsc] n=100000 seed=207 bp=0.3 stable       CostAmortized(b=1.0)                       cum=   3593.5 ms churn=  1 delay=nan
+[apsc] n=100000 seed=207 bp=0.3 stable       Sustained(k=3,d=0.2)                       cum=   3579.1 ms churn=  1 delay=nan
+[apsc] n=100000 seed=207 bp=0.3 stable       Oracle                                     cum=   3491.4 ms churn=  1 delay=nan
+[apsc] n=100000 seed=207 bp=0.3 stable       Immediate                                  cum=   3474.9 ms churn=  1 delay=nan
+[apsc] n=100000 seed=207 bp=0.3 stable       CostAmortized(b=8.0)                       cum=   3255.9 ms churn=  1 delay=nan
+[apsc] n=100000 seed=207 bp=0.3 abrupt       APSC: no cost model                        cum=   3895.9 ms churn=  3 delay=2
+[apsc] n=100000 seed=207 bp=0.3 abrupt       APSC                                       cum=   3458.0 ms churn=  3 delay=2
+[apsc] n=100000 seed=207 bp=0.3 abrupt       CostAmortized(b=1.0)                       cum=   3544.8 ms churn=  3 delay=1
+[apsc] n=100000 seed=207 bp=0.3 abrupt       Sustained(k=3,d=0.2)                       cum=   3631.8 ms churn=  3 delay=3
+[apsc] n=100000 seed=207 bp=0.3 abrupt       Oracle                                     cum=   3341.9 ms churn=  3 delay=0
+[apsc] n=100000 seed=207 bp=0.3 abrupt       Immediate                                  cum=   3436.4 ms churn=  3 delay=1
+[apsc] n=100000 seed=207 bp=0.3 abrupt       CostAmortized(b=8.0)                       cum=   3752.4 ms churn=  3 delay=4
+[apsc] n=100000 seed=207 bp=0.3 gradual      APSC: no cost model                        cum=   3550.8 ms churn=  3 delay=2
+[apsc] n=100000 seed=207 bp=0.3 gradual      APSC                                       cum=   3696.4 ms churn=  3 delay=2
+[apsc] n=100000 seed=207 bp=0.3 gradual      CostAmortized(b=1.0)                       cum=   3907.9 ms churn=  3 delay=2
+[apsc] n=100000 seed=207 bp=0.3 gradual      Sustained(k=3,d=0.2)                       cum=   4012.4 ms churn=  3 delay=4
+[apsc] n=100000 seed=207 bp=0.3 gradual      Oracle                                     cum=   3974.2 ms churn=  3 delay=0
+[apsc] n=100000 seed=207 bp=0.3 gradual      Immediate                                  cum=   3490.4 ms churn=  3 delay=1
+[apsc] n=100000 seed=207 bp=0.3 gradual      CostAmortized(b=8.0)                       cum=   4273.0 ms churn=  3 delay=8
+[apsc] n=100000 seed=207 bp=0.3 noisy        APSC: no cost model                        cum=   5679.5 ms churn=  5 delay=nan
+[apsc] n=100000 seed=207 bp=0.3 noisy        APSC                                       cum=   5594.0 ms churn=  5 delay=nan
+[apsc] n=100000 seed=207 bp=0.3 noisy        CostAmortized(b=1.0)                       cum=   7418.3 ms churn= 37 delay=nan
+[apsc] n=100000 seed=207 bp=0.3 noisy        Sustained(k=3,d=0.2)                       cum=   5876.9 ms churn=  1 delay=nan
+[apsc] n=100000 seed=207 bp=0.3 noisy        Oracle                                     cum=   5426.7 ms churn=  1 delay=nan
+[apsc] n=100000 seed=207 bp=0.3 noisy        Immediate                                  cum=   7013.4 ms churn= 37 delay=nan
+[apsc] n=100000 seed=207 bp=0.3 noisy        CostAmortized(b=8.0)                       cum=   5189.7 ms churn=  1 delay=nan
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift  APSC: no cost model                        cum=   5686.8 ms churn=  7 delay=6
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift  APSC                                       cum=   6086.8 ms churn=  7 delay=6
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift  CostAmortized(b=1.0)                       cum=   6530.2 ms churn= 33 delay=1
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift  Sustained(k=3,d=0.2)                       cum=   5227.7 ms churn=  3 delay=6
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift  Oracle                                     cum=   4530.3 ms churn=  3 delay=0
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift  Immediate                                  cum=   6401.7 ms churn= 33 delay=1
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift  CostAmortized(b=8.0)                       cum=   5374.6 ms churn=  3 delay=5
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_chained APSC: no cost model                        cum=   5587.9 ms churn=  3 delay=0
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_chained APSC                                       cum=   5983.6 ms churn=  5 delay=0
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_chained CostAmortized(b=1.0)                       cum=   6628.0 ms churn= 35 delay=2
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_chained Sustained(k=3,d=0.2)                       cum=   6150.3 ms churn=  7 delay=4
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_chained Oracle                                     cum=   5120.5 ms churn=  3 delay=0
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_chained Immediate                                  cum=   6798.8 ms churn= 35 delay=2
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_chained CostAmortized(b=8.0)                       cum=   5589.3 ms churn=  3 delay=6
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L1 APSC: no cost model                        cum=   4943.9 ms churn=  3 delay=4
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L1 APSC                                       cum=   5029.1 ms churn=  3 delay=4
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L1 CostAmortized(b=1.0)                       cum=   8126.3 ms churn= 49 delay=1
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L1 Sustained(k=3,d=0.2)                       cum=   5799.0 ms churn=  3 delay=10
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L1 Oracle                                     cum=   4977.4 ms churn=  3 delay=0
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L1 Immediate                                  cum=   8370.6 ms churn= 49 delay=1
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L1 CostAmortized(b=8.0)                       cum=   5400.9 ms churn=  3 delay=8
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L2 APSC: no cost model                        cum=   5424.5 ms churn=  7 delay=3
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L2 APSC                                       cum=   5347.2 ms churn= 15 delay=1
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L2 CostAmortized(b=1.0)                       cum=   4914.3 ms churn= 19 delay=1
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L2 Sustained(k=3,d=0.2)                       cum=   4718.5 ms churn=  3 delay=3
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L2 Oracle                                     cum=   4505.5 ms churn=  3 delay=0
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L2 Immediate                                  cum=   5068.1 ms churn= 19 delay=1
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L2 CostAmortized(b=8.0)                       cum=   5111.9 ms churn=  3 delay=4
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L3 APSC: no cost model                        cum=   4416.9 ms churn=  9 delay=6
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L3 APSC                                       cum=   4672.9 ms churn=  9 delay=6
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L3 CostAmortized(b=1.0)                       cum=   4567.5 ms churn= 11 delay=1
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L3 Sustained(k=3,d=0.2)                       cum=   5569.0 ms churn=  9 delay=7
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L3 Oracle                                     cum=   4267.1 ms churn=  3 delay=0
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L3 Immediate                                  cum=   4407.2 ms churn= 11 delay=1
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L3 CostAmortized(b=8.0)                       cum=   5448.3 ms churn=  7 delay=8
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L4 APSC: no cost model                        cum=   5559.0 ms churn=  7 delay=5
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L4 APSC                                       cum=   4262.4 ms churn= 11 delay=1
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L4 CostAmortized(b=1.0)                       cum=   4081.6 ms churn= 11 delay=1
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L4 Sustained(k=3,d=0.2)                       cum=   5607.7 ms churn= 11 delay=3
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L4 Oracle                                     cum=   4740.5 ms churn=  3 delay=0
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L4 Immediate                                  cum=   4424.1 ms churn= 11 delay=1
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L4 CostAmortized(b=8.0)                       cum=   6449.6 ms churn= 11 delay=4
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L5 APSC: no cost model                        cum=   4505.6 ms churn=  5 delay=2
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L5 APSC                                       cum=   4681.2 ms churn=  7 delay=2
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L5 CostAmortized(b=1.0)                       cum=   3899.2 ms churn=  7 delay=1
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L5 Sustained(k=3,d=0.2)                       cum=   4868.8 ms churn=  5 delay=3
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L5 Oracle                                     cum=   4190.2 ms churn=  3 delay=0
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L5 Immediate                                  cum=   3788.7 ms churn=  7 delay=1
+[apsc] n=100000 seed=207 bp=0.3 noisy_drift_L5 CostAmortized(b=8.0)                       cum=   5097.8 ms churn=  5 delay=4
+[apsc] n=100000 seed=208 bp=0.3 stable       Oracle                                     cum=   3628.0 ms churn=  1 delay=nan
+[apsc] n=100000 seed=208 bp=0.3 stable       Immediate                                  cum=   3499.6 ms churn=  1 delay=nan
+[apsc] n=100000 seed=208 bp=0.3 stable       CostAmortized(b=1.0)                       cum=   3452.1 ms churn=  1 delay=nan
+[apsc] n=100000 seed=208 bp=0.3 stable       CostAmortized(b=8.0)                       cum=   4035.8 ms churn=  1 delay=nan
+[apsc] n=100000 seed=208 bp=0.3 stable       APSC: no cost model                        cum=   4013.3 ms churn=  1 delay=nan
+[apsc] n=100000 seed=208 bp=0.3 stable       APSC                                       cum=   3458.4 ms churn=  1 delay=nan
+[apsc] n=100000 seed=208 bp=0.3 stable       Sustained(k=3,d=0.2)                       cum=   3519.5 ms churn=  1 delay=nan
+[apsc] n=100000 seed=208 bp=0.3 abrupt       Oracle                                     cum=   3523.1 ms churn=  3 delay=0
+[apsc] n=100000 seed=208 bp=0.3 abrupt       Immediate                                  cum=   3658.0 ms churn=  3 delay=1
+[apsc] n=100000 seed=208 bp=0.3 abrupt       CostAmortized(b=1.0)                       cum=   3409.3 ms churn=  3 delay=1
+[apsc] n=100000 seed=208 bp=0.3 abrupt       CostAmortized(b=8.0)                       cum=   3894.9 ms churn=  3 delay=5
+[apsc] n=100000 seed=208 bp=0.3 abrupt       APSC: no cost model                        cum=   3342.3 ms churn=  3 delay=2
+[apsc] n=100000 seed=208 bp=0.3 abrupt       APSC                                       cum=   3741.7 ms churn=  3 delay=2
+[apsc] n=100000 seed=208 bp=0.3 abrupt       Sustained(k=3,d=0.2)                       cum=   3672.1 ms churn=  3 delay=3
+[apsc] n=100000 seed=208 bp=0.3 gradual      Oracle                                     cum=   4133.0 ms churn=  3 delay=0
+[apsc] n=100000 seed=208 bp=0.3 gradual      Immediate                                  cum=   4057.6 ms churn=  3 delay=3
+[apsc] n=100000 seed=208 bp=0.3 gradual      CostAmortized(b=1.0)                       cum=   4045.1 ms churn=  3 delay=4
+[apsc] n=100000 seed=208 bp=0.3 gradual      CostAmortized(b=8.0)                       cum=   4355.1 ms churn=  3 delay=9
+[apsc] n=100000 seed=208 bp=0.3 gradual      APSC: no cost model                        cum=   4024.2 ms churn=  3 delay=4
+[apsc] n=100000 seed=208 bp=0.3 gradual      APSC                                       cum=   4813.0 ms churn=  3 delay=4
+[apsc] n=100000 seed=208 bp=0.3 gradual      Sustained(k=3,d=0.2)                       cum=   4267.6 ms churn=  3 delay=6
+[apsc] n=100000 seed=208 bp=0.3 noisy        Oracle                                     cum=   5210.2 ms churn=  1 delay=nan
+[apsc] n=100000 seed=208 bp=0.3 noisy        Immediate                                  cum=   5933.8 ms churn= 25 delay=nan
+[apsc] n=100000 seed=208 bp=0.3 noisy        CostAmortized(b=1.0)                       cum=   5872.2 ms churn= 25 delay=nan
+[apsc] n=100000 seed=208 bp=0.3 noisy        CostAmortized(b=8.0)                       cum=   4662.2 ms churn=  1 delay=nan
+[apsc] n=100000 seed=208 bp=0.3 noisy        APSC: no cost model                        cum=   5286.7 ms churn=  5 delay=nan
+[apsc] n=100000 seed=208 bp=0.3 noisy        APSC                                       cum=   5305.1 ms churn=  5 delay=nan
+[apsc] n=100000 seed=208 bp=0.3 noisy        Sustained(k=3,d=0.2)                       cum=   4675.3 ms churn=  1 delay=nan
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift  Oracle                                     cum=   4750.0 ms churn=  3 delay=0
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift  Immediate                                  cum=   7430.3 ms churn= 35 delay=1
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift  CostAmortized(b=1.0)                       cum=   7434.7 ms churn= 35 delay=1
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift  CostAmortized(b=8.0)                       cum=   5881.6 ms churn=  3 delay=7
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift  APSC: no cost model                        cum=   5477.9 ms churn=  5 delay=6
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift  APSC                                       cum=   5462.5 ms churn=  5 delay=6
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift  Sustained(k=3,d=0.2)                       cum=   5113.3 ms churn=  3 delay=7
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_chained Oracle                                     cum=   5143.0 ms churn=  3 delay=0
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_chained Immediate                                  cum=   5874.1 ms churn= 29 delay=2
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_chained CostAmortized(b=1.0)                       cum=   6057.3 ms churn= 29 delay=2
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_chained CostAmortized(b=8.0)                       cum=   5407.9 ms churn=  3 delay=5
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_chained APSC: no cost model                        cum=   6031.0 ms churn= 13 delay=3
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_chained APSC                                       cum=   6153.9 ms churn= 13 delay=3
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_chained Sustained(k=3,d=0.2)                       cum=   5313.3 ms churn=  3 delay=4
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L1 Oracle                                     cum=   4827.3 ms churn=  3 delay=0
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L1 Immediate                                  cum=   7409.3 ms churn= 41 delay=2
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L1 CostAmortized(b=1.0)                       cum=   7391.7 ms churn= 41 delay=2
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L1 CostAmortized(b=8.0)                       cum=   5848.5 ms churn=  3 delay=12
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L1 APSC: no cost model                        cum=   5043.2 ms churn=  3 delay=5
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L1 APSC                                       cum=   5457.8 ms churn=  3 delay=5
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L1 Sustained(k=3,d=0.2)                       cum=   6388.6 ms churn=  3 delay=16
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L2 Oracle                                     cum=   4818.7 ms churn=  3 delay=0
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L2 Immediate                                  cum=   5900.8 ms churn= 27 delay=1
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L2 CostAmortized(b=1.0)                       cum=   5795.4 ms churn= 27 delay=1
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L2 CostAmortized(b=8.0)                       cum=   5348.0 ms churn=  3 delay=7
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L2 APSC: no cost model                        cum=   6041.7 ms churn=  7 delay=6
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L2 APSC                                       cum=   6205.6 ms churn=  7 delay=6
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L2 Sustained(k=3,d=0.2)                       cum=   6069.3 ms churn=  3 delay=6
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L3 Oracle                                     cum=   4794.7 ms churn=  3 delay=0
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L3 Immediate                                  cum=   4554.2 ms churn= 13 delay=1
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L3 CostAmortized(b=1.0)                       cum=   4513.7 ms churn= 13 delay=1
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L3 CostAmortized(b=8.0)                       cum=   5302.9 ms churn=  3 delay=5
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L3 APSC: no cost model                        cum=   5827.6 ms churn=  7 delay=4
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L3 APSC                                       cum=   4681.4 ms churn= 13 delay=1
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L3 Sustained(k=3,d=0.2)                       cum=   6157.4 ms churn= 11 delay=3
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L4 Oracle                                     cum=   4758.4 ms churn=  3 delay=0
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L4 Immediate                                  cum=   4577.3 ms churn= 11 delay=1
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L4 CostAmortized(b=1.0)                       cum=   4729.6 ms churn= 11 delay=1
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L4 CostAmortized(b=8.0)                       cum=   5493.0 ms churn=  3 delay=9
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L4 APSC: no cost model                        cum=   5384.5 ms churn=  9 delay=2
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L4 APSC                                       cum=   4951.3 ms churn= 11 delay=2
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L4 Sustained(k=3,d=0.2)                       cum=   5648.9 ms churn=  9 delay=3
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L5 Oracle                                     cum=   4435.3 ms churn=  3 delay=0
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L5 Immediate                                  cum=   3838.6 ms churn=  9 delay=1
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L5 CostAmortized(b=1.0)                       cum=   3943.9 ms churn=  9 delay=1
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L5 CostAmortized(b=8.0)                       cum=   6386.2 ms churn=  5 delay=14
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L5 APSC: no cost model                        cum=   4724.4 ms churn=  9 delay=2
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L5 APSC                                       cum=   4409.3 ms churn=  9 delay=2
+[apsc] n=100000 seed=208 bp=0.3 noisy_drift_L5 Sustained(k=3,d=0.2)                       cum=   5083.0 ms churn=  9 delay=3
+[apsc] n=100000 seed=209 bp=0.3 stable       APSC: no cost model                        cum=   3484.8 ms churn=  1 delay=nan
+[apsc] n=100000 seed=209 bp=0.3 stable       Immediate                                  cum=   3237.2 ms churn=  1 delay=nan
+[apsc] n=100000 seed=209 bp=0.3 stable       Oracle                                     cum=   3415.3 ms churn=  1 delay=nan
+[apsc] n=100000 seed=209 bp=0.3 stable       Sustained(k=3,d=0.2)                       cum=   3612.2 ms churn=  1 delay=nan
+[apsc] n=100000 seed=209 bp=0.3 stable       CostAmortized(b=8.0)                       cum=   3384.4 ms churn=  1 delay=nan
+[apsc] n=100000 seed=209 bp=0.3 stable       APSC                                       cum=   3950.4 ms churn=  1 delay=nan
+[apsc] n=100000 seed=209 bp=0.3 stable       CostAmortized(b=1.0)                       cum=   3605.4 ms churn=  1 delay=nan
+[apsc] n=100000 seed=209 bp=0.3 abrupt       APSC: no cost model                        cum=   3687.3 ms churn=  3 delay=2
+[apsc] n=100000 seed=209 bp=0.3 abrupt       Immediate                                  cum=   3524.7 ms churn=  3 delay=1
+[apsc] n=100000 seed=209 bp=0.3 abrupt       Oracle                                     cum=   3129.9 ms churn=  3 delay=0
+[apsc] n=100000 seed=209 bp=0.3 abrupt       Sustained(k=3,d=0.2)                       cum=   3442.8 ms churn=  3 delay=3
+[apsc] n=100000 seed=209 bp=0.3 abrupt       CostAmortized(b=8.0)                       cum=   4007.1 ms churn=  3 delay=5
+[apsc] n=100000 seed=209 bp=0.3 abrupt       APSC                                       cum=   3423.8 ms churn=  3 delay=2
+[apsc] n=100000 seed=209 bp=0.3 abrupt       CostAmortized(b=1.0)                       cum=   3220.7 ms churn=  3 delay=1
+[apsc] n=100000 seed=209 bp=0.3 gradual      APSC: no cost model                        cum=   3762.2 ms churn=  3 delay=2
+[apsc] n=100000 seed=209 bp=0.3 gradual      Immediate                                  cum=   3880.8 ms churn=  7 delay=1
+[apsc] n=100000 seed=209 bp=0.3 gradual      Oracle                                     cum=   3600.4 ms churn=  3 delay=0
+[apsc] n=100000 seed=209 bp=0.3 gradual      Sustained(k=3,d=0.2)                       cum=   4142.7 ms churn=  3 delay=8
+[apsc] n=100000 seed=209 bp=0.3 gradual      CostAmortized(b=8.0)                       cum=   4401.8 ms churn=  3 delay=11
+[apsc] n=100000 seed=209 bp=0.3 gradual      APSC                                       cum=   4078.8 ms churn=  3 delay=2
+[apsc] n=100000 seed=209 bp=0.3 gradual      CostAmortized(b=1.0)                       cum=   3719.2 ms churn=  3 delay=6
+[apsc] n=100000 seed=209 bp=0.3 noisy        APSC: no cost model                        cum=   5169.3 ms churn=  5 delay=nan
+[apsc] n=100000 seed=209 bp=0.3 noisy        Immediate                                  cum=   5410.1 ms churn= 17 delay=nan
+[apsc] n=100000 seed=209 bp=0.3 noisy        Oracle                                     cum=   4532.2 ms churn=  1 delay=nan
+[apsc] n=100000 seed=209 bp=0.3 noisy        Sustained(k=3,d=0.2)                       cum=   4517.8 ms churn=  1 delay=nan
+[apsc] n=100000 seed=209 bp=0.3 noisy        CostAmortized(b=8.0)                       cum=   5724.1 ms churn=  1 delay=nan
+[apsc] n=100000 seed=209 bp=0.3 noisy        APSC                                       cum=   6150.0 ms churn= 11 delay=nan
+[apsc] n=100000 seed=209 bp=0.3 noisy        CostAmortized(b=1.0)                       cum=   6719.6 ms churn= 17 delay=nan
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift  APSC: no cost model                        cum=   6548.5 ms churn=  7 delay=4
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift  Immediate                                  cum=   7527.2 ms churn= 39 delay=2
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift  Oracle                                     cum=   5405.0 ms churn=  3 delay=0
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift  Sustained(k=3,d=0.2)                       cum=   5789.6 ms churn=  3 delay=4
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift  CostAmortized(b=8.0)                       cum=   6029.5 ms churn=  3 delay=13
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift  APSC                                       cum=   6404.3 ms churn=  7 delay=4
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift  CostAmortized(b=1.0)                       cum=   7706.9 ms churn= 39 delay=2
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_chained APSC: no cost model                        cum=   6659.8 ms churn=  7 delay=0
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_chained Immediate                                  cum=   6755.7 ms churn= 37 delay=0
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_chained Oracle                                     cum=   5644.6 ms churn=  3 delay=0
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_chained Sustained(k=3,d=0.2)                       cum=   6057.2 ms churn=  7 delay=2
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_chained CostAmortized(b=8.0)                       cum=   6769.4 ms churn=  5 delay=19
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_chained APSC                                       cum=   6280.9 ms churn=  7 delay=0
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_chained CostAmortized(b=1.0)                       cum=   7059.2 ms churn= 37 delay=0
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L1 APSC: no cost model                        cum=   5409.1 ms churn=  3 delay=9
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L1 Immediate                                  cum=   8163.5 ms churn= 47 delay=2
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L1 Oracle                                     cum=   5243.0 ms churn=  3 delay=0
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L1 Sustained(k=3,d=0.2)                       cum=   5654.0 ms churn=  3 delay=10
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L1 CostAmortized(b=8.0)                       cum=   5902.3 ms churn=  3 delay=13
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L1 APSC                                       cum=   5169.0 ms churn=  3 delay=9
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L1 CostAmortized(b=1.0)                       cum=   7832.9 ms churn= 47 delay=2
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L2 APSC: no cost model                        cum=   5875.2 ms churn=  7 delay=3
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L2 Immediate                                  cum=   5582.3 ms churn= 23 delay=1
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L2 Oracle                                     cum=   4616.1 ms churn=  3 delay=0
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L2 Sustained(k=3,d=0.2)                       cum=   5039.4 ms churn=  3 delay=3
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L2 CostAmortized(b=8.0)                       cum=   5350.1 ms churn=  3 delay=10
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L2 APSC                                       cum=   6866.1 ms churn=  9 delay=3
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L2 CostAmortized(b=1.0)                       cum=   5488.4 ms churn= 23 delay=1
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L3 APSC: no cost model                        cum=   5773.8 ms churn=  7 delay=11
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L3 Immediate                                  cum=   4806.2 ms churn= 15 delay=4
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L3 Oracle                                     cum=   5186.6 ms churn=  3 delay=0
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L3 Sustained(k=3,d=0.2)                       cum=   5622.0 ms churn=  9 delay=10
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L3 CostAmortized(b=8.0)                       cum=   5979.0 ms churn=  7 delay=11
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L3 APSC                                       cum=   4842.1 ms churn= 15 delay=4
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L3 CostAmortized(b=1.0)                       cum=   4753.9 ms churn= 15 delay=4
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L4 APSC: no cost model                        cum=   5531.8 ms churn=  3 delay=0
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L4 Immediate                                  cum=   5094.8 ms churn= 17 delay=1
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L4 Oracle                                     cum=   5863.4 ms churn=  3 delay=0
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L4 Sustained(k=3,d=0.2)                       cum=   7571.5 ms churn= 17 delay=3
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L4 CostAmortized(b=8.0)                       cum=   6354.2 ms churn=  5 delay=3
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L4 APSC                                       cum=   5194.5 ms churn= 17 delay=1
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L4 CostAmortized(b=1.0)                       cum=   4906.2 ms churn= 17 delay=1
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L5 APSC: no cost model                        cum=   5919.3 ms churn=  7 delay=6
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L5 Immediate                                  cum=   3764.1 ms churn=  7 delay=1
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L5 Oracle                                     cum=   4097.6 ms churn=  3 delay=0
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L5 Sustained(k=3,d=0.2)                       cum=   5153.0 ms churn=  7 delay=3
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L5 CostAmortized(b=8.0)                       cum=   5611.0 ms churn=  7 delay=5
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L5 APSC                                       cum=   3864.3 ms churn=  7 delay=1
+[apsc] n=100000 seed=209 bp=0.3 noisy_drift_L5 CostAmortized(b=1.0)                       cum=   4171.9 ms churn=  7 delay=1
+phase apsc finished in 3759 s

@@ -1,0 +1,7 @@
+[replication] n=100000 seed=102 bp=0.3 noisy        Fixed                                      cum=   4872.6 ms churn=  1 delay=nan
+[replication] n=100000 seed=102 bp=0.3 noisy        Immediate                                  cum=   6312.6 ms churn= 31 delay=nan
+[replication] n=100000 seed=102 bp=0.3 noisy        Sustained(k=3,d=0.2)                       cum=   4768.6 ms churn=  1 delay=nan
+[replication] n=100000 seed=102 bp=0.3 noisy_drift  Fixed                                      cum=   6344.1 ms churn=  1 delay=20
+[replication] n=100000 seed=102 bp=0.3 noisy_drift  Immediate                                  cum=   6833.3 ms churn= 37 delay=2
+[replication] n=100000 seed=102 bp=0.3 noisy_drift  Sustained(k=3,d=0.2)                       cum=   5755.4 ms churn=  3 delay=6
+phase replication finished in 38 s
