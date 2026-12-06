@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article."
+title: "When Should an Online Index Tuner Wait? Adaptation Delay, Index Churn and Cost Under Noisy Workload Drift — code and data"
+authors:
+  - name: "Arunkumar S"
+  - name: "Mihika Jhawar"
+  - name: "Sruti Ragothuman"
+  - name: "Preethi S"
+  - name: "Nakul Singh"
+license: MIT

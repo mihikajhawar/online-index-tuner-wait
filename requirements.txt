@@ -1,0 +1,5 @@
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+matplotlib>=3.8
+psycopg2-binary>=2.9   # only for the PostgreSQL experiments (experiment_pg.py, experiment_concurrent.py)
