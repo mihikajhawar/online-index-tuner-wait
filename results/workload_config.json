@@ -1,0 +1,15 @@
+{
+ "n_windows": 40,
+ "window_size": 50,
+ "dominant_share": 0.8,
+ "drift_window": 20,
+ "gradual_start": 12,
+ "gradual_end": 28,
+ "burst_prob": 0.3,
+ "burst_len_probs": [
+  0.6,
+  0.4
+ ],
+ "quiet_prefix": 2,
+ "burst_gap": 1
+}

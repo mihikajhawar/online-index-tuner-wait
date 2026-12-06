@@ -1,0 +1,38 @@
+{
+ "apsc": {
+  "runs": 660,
+  "pearson_r": 0.9626013831708785,
+  "mean_abs_pct_err": 8.169926596825938,
+  "mean_pct_err": -7.454461988849377,
+  "churn_equal_frac": 0.996969696969697,
+  "pair_order_agreement": 0.9136163982430454,
+  "pairs": 1366
+ },
+ "main": {
+  "runs": 350,
+  "pearson_r": 0.8448501024860482,
+  "mean_abs_pct_err": 12.655789803019086,
+  "mean_pct_err": -3.6181419920143707,
+  "churn_equal_frac": 1.0,
+  "pair_order_agreement": 0.9158316633266533,
+  "pairs": 499
+ },
+ "pg": {
+  "runs": 720,
+  "pearson_r": 0.9704866279766005,
+  "mean_abs_pct_err": 8.020930289366769,
+  "mean_pct_err": -7.766000907865721,
+  "churn_equal_frac": 0.9805555555555555,
+  "pair_order_agreement": 0.8900873138161274,
+  "pairs": 1947
+ },
+ "v2": {
+  "runs": 720,
+  "pearson_r": 0.958385672522801,
+  "mean_abs_pct_err": 7.089401587586126,
+  "mean_pct_err": -5.448670348499702,
+  "churn_equal_frac": 0.9694444444444444,
+  "pair_order_agreement": 0.8802992518703242,
+  "pairs": 2005
+ }
+}

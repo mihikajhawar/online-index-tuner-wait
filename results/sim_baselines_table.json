@@ -1,0 +1,262 @@
+{
+ "postgresql": {
+  "Immediate (= Sustained k=1)": {
+   "mean_gap": 9.565418715112509,
+   "mean_lo": 9.168292571226253,
+   "mean_hi": 10.05494611111316,
+   "worst_gap": 45.34713303611877,
+   "worst_lo": 43.27223167538794,
+   "worst_hi": 47.31238590448852,
+   "fam_clean": 2.2254883495837925,
+   "fam_long": 25.748570266996083,
+   "fam_short": 55.50390720230043
+  },
+  "Sustained k=3": {
+   "mean_gap": 11.278522015585313,
+   "mean_lo": 10.62714077861902,
+   "mean_hi": 11.966916345341671,
+   "worst_gap": 30.943428228449086,
+   "worst_lo": 28.851875767145696,
+   "worst_hi": 35.232374444132816,
+   "fam_clean": 7.183758389958033,
+   "fam_long": 62.70222973974779,
+   "fam_short": 29.780163944183265
+  },
+  "Sustained, best k per family": {
+   "mean_gap": 1.0249186629019724,
+   "mean_lo": 0.8103946131015133,
+   "mean_hi": 1.329675722939789,
+   "worst_gap": 8.598104746744383,
+   "worst_lo": 6.683217976114594,
+   "worst_hi": 10.513734061326216,
+   "fam_clean": 2.2254883495837925,
+   "fam_long": 25.748570266996083,
+   "fam_short": 29.780163944183265
+  },
+  "CostAmortized \u03b2=1": {
+   "mean_gap": 9.527744836555026,
+   "mean_lo": 9.133871094819954,
+   "mean_hi": 10.002759305478346,
+   "worst_gap": 45.34713303611877,
+   "worst_lo": 43.27223167538794,
+   "worst_hi": 47.31238590448852,
+   "fam_clean": 2.101607939243057,
+   "fam_long": 25.748570266996083,
+   "fam_short": 55.50390720230043
+  },
+  "CostAmortized, best \u03b2 per family": {
+   "mean_gap": 0.8094473012843139,
+   "mean_lo": 0.5441735069296582,
+   "mean_hi": 1.1781502099677876,
+   "worst_gap": 4.105025566429132,
+   "worst_lo": 2.6446041181130586,
+   "worst_hi": 6.592397691536043,
+   "fam_clean": 2.019969028706875,
+   "fam_long": 25.748570266996083,
+   "fam_short": 29.408716350974245
+  },
+  "WFA": {
+   "mean_gap": 9.924906499963932,
+   "mean_lo": 9.490293328962816,
+   "mean_hi": 10.461445867855987,
+   "worst_gap": 44.155808165510926,
+   "worst_lo": 42.0734157952583,
+   "worst_hi": 46.2365960657774,
+   "fam_clean": 2.9578878947018734,
+   "fam_long": 26.58711569429799,
+   "fam_short": 55.40432248934848
+  },
+  "LinUCB (\u03b1=10)": {
+   "mean_gap": 14.72976866920229,
+   "mean_lo": 14.294034348682475,
+   "mean_hi": 15.248551553765108,
+   "worst_gap": 47.72340548139873,
+   "worst_lo": 45.582494488440524,
+   "worst_hi": 49.81048096727521,
+   "fam_clean": 10.216370475631479,
+   "fam_long": 32.181880753013644,
+   "fam_short": 59.701217172434106
+  },
+  "Replay learner": {
+   "mean_gap": 5.419031005099089,
+   "mean_lo": 4.953752694995022,
+   "mean_hi": 6.007205706062949,
+   "worst_gap": 14.973604496080807,
+   "worst_lo": 11.740532617765183,
+   "worst_hi": 18.789304609989735,
+   "fam_clean": 4.16480366538302,
+   "fam_long": 31.819857584277493,
+   "fam_short": 38.063775418297844
+  },
+  "APSC": {
+   "mean_gap": 5.071951909830202,
+   "mean_lo": 4.671934240249367,
+   "mean_hi": 5.578407377754958,
+   "worst_gap": 12.840761439099113,
+   "worst_lo": 10.85799104060864,
+   "worst_hi": 14.98087670369599,
+   "fam_clean": 3.6365151565657254,
+   "fam_long": 32.91978314581263,
+   "fam_short": 36.228416484342496
+  },
+  "APSC-v2": {
+   "mean_gap": 5.262481483129298,
+   "mean_lo": 4.781168396833531,
+   "mean_hi": 5.8271356879963285,
+   "worst_gap": 12.5675395413402,
+   "worst_lo": 9.961447150877824,
+   "worst_hi": 15.546313263103047,
+   "fam_clean": 5.452849832839972,
+   "fam_long": 37.8809008431142,
+   "fam_short": 31.117543120540752
+  },
+  "_settings": {
+   "realistic": {
+    "Sustained": "Sustained(k=1,d=0.0)",
+    "CostAmortized": "CostAmortized(b=0.5)",
+    "LinUCB bandit": "LinUCB(a=10)"
+   },
+   "optimistic": {
+    "Sustained|clean": "Sustained(k=1,d=0.0)",
+    "Sustained|short": "Sustained(k=3,d=0.0)",
+    "Sustained|long": "Sustained(k=1,d=0.0)",
+    "CostAmortized|clean": "CostAmortized(b=0.5)",
+    "CostAmortized|short": "CostAmortized(b=8)",
+    "CostAmortized|long": "CostAmortized(b=0.5)",
+    "LinUCB bandit|clean": "LinUCB(a=10)",
+    "LinUCB bandit|short": "LinUCB(a=0)",
+    "LinUCB bandit|long": "LinUCB(a=10)"
+   }
+  }
+ },
+ "sqlite": {
+  "Immediate (= Sustained k=1)": {
+   "mean_gap": 10.412690957403916,
+   "mean_lo": 10.00120886930841,
+   "mean_hi": 10.966407457428275,
+   "worst_gap": 50.39210278383719,
+   "worst_lo": 48.060238448466386,
+   "worst_hi": 52.59230618525842,
+   "fam_clean": 2.5774633644448643,
+   "fam_long": 28.364110427117982,
+   "fam_short": 59.61694762735552
+  },
+  "Sustained k=3": {
+   "mean_gap": 12.226810357689384,
+   "mean_lo": 11.535872288938995,
+   "mean_hi": 13.009124803151145,
+   "worst_gap": 33.100171500296625,
+   "worst_lo": 31.04046560284996,
+   "worst_hi": 37.7968889687926,
+   "fam_clean": 8.328649690262592,
+   "fam_long": 69.08874549444687,
+   "fam_short": 31.25702644571651
+  },
+  "Sustained, best k per family": {
+   "mean_gap": 1.0479025753601114,
+   "mean_lo": 0.8475391612144955,
+   "mean_hi": 1.3871750603444684,
+   "worst_gap": 9.524471069919894,
+   "worst_lo": 7.382302182009305,
+   "worst_hi": 11.640681336317883,
+   "fam_clean": 2.5774633644448643,
+   "fam_long": 28.364110427117982,
+   "fam_short": 31.25702644571651
+  },
+  "CostAmortized \u03b2=1": {
+   "mean_gap": 10.385107349359748,
+   "mean_lo": 9.992853344352886,
+   "mean_hi": 10.93319403823909,
+   "worst_gap": 50.39210278383719,
+   "worst_lo": 48.060238448466386,
+   "worst_hi": 52.59230618525842,
+   "fam_clean": 2.4884322421193508,
+   "fam_long": 28.364110427117982,
+   "fam_short": 59.61694762735552
+  },
+  "CostAmortized, best \u03b2 per family": {
+   "mean_gap": 0.6579237817771455,
+   "mean_lo": 0.49766350272440507,
+   "mean_hi": 0.9890132722437794,
+   "worst_gap": 4.899578589114317,
+   "worst_lo": 4.129665443443588,
+   "worst_hi": 5.657605330242823,
+   "fam_clean": 2.362324744441381,
+   "fam_long": 28.364110427117982,
+   "fam_short": 30.50888060441184
+  },
+  "WFA": {
+   "mean_gap": 10.598896198198306,
+   "mean_lo": 10.145722148865902,
+   "mean_hi": 11.195890741552741,
+   "worst_gap": 47.61622977893833,
+   "worst_lo": 44.98376097269457,
+   "worst_hi": 50.244167893797645,
+   "fam_clean": 2.6614987601433877,
+   "fam_long": 29.492891067359338,
+   "fam_short": 59.43405630133222
+  },
+  "LinUCB (\u03b1=10)": {
+   "mean_gap": 17.64954761451064,
+   "mean_lo": 16.694282058296025,
+   "mean_hi": 18.824996046020416,
+   "worst_gap": 50.31530131826114,
+   "worst_lo": 47.35480400939627,
+   "worst_hi": 53.01377769820734,
+   "fam_clean": 11.725329929318246,
+   "fam_long": 43.81981997852625,
+   "fam_short": 63.2279486304795
+  },
+  "Replay learner": {
+   "mean_gap": 5.680087021705657,
+   "mean_lo": 5.203533618659834,
+   "mean_hi": 6.3223472709775175,
+   "worst_gap": 17.43071759541799,
+   "worst_lo": 13.810580496056984,
+   "worst_hi": 21.774696493989012,
+   "fam_clean": 4.686357633750668,
+   "fam_long": 34.821452848366846,
+   "fam_short": 40.26058394533682
+  },
+  "APSC": {
+   "mean_gap": 5.276480111207152,
+   "mean_lo": 4.875145215433269,
+   "mean_hi": 5.833594561792398,
+   "worst_gap": 13.130765928868682,
+   "worst_lo": 11.05246609026157,
+   "worst_hi": 15.402797429790128,
+   "fam_clean": 4.236284836577779,
+   "fam_long": 36.332479087038415,
+   "fam_short": 37.81125274649699
+  },
+  "APSC-v2": {
+   "mean_gap": 5.682051822170065,
+   "mean_lo": 5.206271593394129,
+   "mean_hi": 6.300967800345032,
+   "worst_gap": 13.806616162207419,
+   "worst_lo": 10.929529525296315,
+   "worst_hi": 17.0368369567739,
+   "fam_clean": 6.3329979746982605,
+   "fam_long": 41.90419150684327,
+   "fam_short": 32.63841959166997
+  },
+  "_settings": {
+   "realistic": {
+    "Sustained": "Sustained(k=1,d=0.0)",
+    "CostAmortized": "CostAmortized(b=0.5)",
+    "LinUCB bandit": "LinUCB(a=10)"
+   },
+   "optimistic": {
+    "Sustained|clean": "Sustained(k=1,d=0.0)",
+    "Sustained|short": "Sustained(k=3,d=0.0)",
+    "Sustained|long": "Sustained(k=1,d=0.0)",
+    "CostAmortized|clean": "CostAmortized(b=0.5)",
+    "CostAmortized|short": "CostAmortized(b=8)",
+    "CostAmortized|long": "CostAmortized(b=0.5)",
+    "LinUCB bandit|clean": "LinUCB(a=10)",
+    "LinUCB bandit|short": "LinUCB(a=0)",
+    "LinUCB bandit|long": "LinUCB(a=10)"
+   }
+  }
+ }
+}

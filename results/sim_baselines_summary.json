@@ -1,0 +1,332 @@
+{
+ "postgresql": {
+  "realistic": {
+   "Sustained": "Sustained(k=1,d=0.0)",
+   "CostAmortized": "CostAmortized(b=0.5)",
+   "LinUCB bandit": "LinUCB(a=10)"
+  },
+  "optimistic": {
+   "Sustained|clean": [
+    "Sustained(k=1,d=0.0)",
+    2.2254883495837925
+   ],
+   "Sustained|short": [
+    "Sustained(k=3,d=0.0)",
+    29.78016394418326
+   ],
+   "Sustained|long": [
+    "Sustained(k=1,d=0.0)",
+    25.748570266996087
+   ],
+   "CostAmortized|clean": [
+    "CostAmortized(b=0.5)",
+    2.019969028706875
+   ],
+   "CostAmortized|short": [
+    "CostAmortized(b=8)",
+    29.408716350974245
+   ],
+   "CostAmortized|long": [
+    "CostAmortized(b=0.5)",
+    25.748570266996087
+   ],
+   "LinUCB bandit|clean": [
+    "LinUCB(a=10)",
+    10.216370475631477
+   ],
+   "LinUCB bandit|short": [
+    "LinUCB(a=0)",
+    52.91501872714363
+   ],
+   "LinUCB bandit|long": [
+    "LinUCB(a=10)",
+    32.18188075301364
+   ]
+  },
+  "gaps": {
+   "Immediate": {
+    "mean_gap": 9.471571075720366,
+    "mean_lo": 9.055900462089383,
+    "mean_hi": 9.92515734370756,
+    "worst_gap": 45.34713303611877,
+    "worst_lo": 43.27223167538794,
+    "worst_hi": 47.31238590448852
+   },
+   "Sustained (k=3, paper)": {
+    "mean_gap": 11.198859443871946,
+    "mean_lo": 10.541129126694958,
+    "mean_hi": 11.865591744454123,
+    "worst_gap": 30.943428228449086,
+    "worst_lo": 28.851875767145696,
+    "worst_hi": 35.232374444132816
+   },
+   "Sustained tuned [Sustained(k=1,d=0.0)]": {
+    "mean_gap": 9.471571075720366,
+    "mean_lo": 9.055900462089383,
+    "mean_hi": 9.92515734370756,
+    "worst_gap": 45.34713303611877,
+    "worst_lo": 43.27223167538794,
+    "worst_hi": 47.31238590448852
+   },
+   "CostAmortized \u03b2=1": {
+    "mean_gap": 9.433897197162883,
+    "mean_lo": 9.022026626635453,
+    "mean_hi": 9.879759482057047,
+    "worst_gap": 45.34713303611877,
+    "worst_lo": 43.27223167538794,
+    "worst_hi": 47.31238590448852
+   },
+   "CostAmortized tuned [CostAmortized(b=0.5)]": {
+    "mean_gap": 9.409537600462077,
+    "mean_lo": 8.993346359171714,
+    "mean_hi": 9.854359640807102,
+    "worst_gap": 45.34713303611877,
+    "worst_lo": 43.27223167538794,
+    "worst_hi": 47.31238590448852
+   },
+   "WFA": {
+    "mean_gap": 9.831509425687777,
+    "mean_lo": 9.37640826667229,
+    "mean_hi": 10.334549123071033,
+    "worst_gap": 44.155808165510926,
+    "worst_lo": 42.0734157952583,
+    "worst_hi": 46.2365960657774
+   },
+   "LinUCB tuned [LinUCB(a=10)]": {
+    "mean_gap": 14.633278171476743,
+    "mean_lo": 14.172888389299807,
+    "mean_hi": 15.108096316275626,
+    "worst_gap": 47.72340548139873,
+    "worst_lo": 45.582494488440524,
+    "worst_hi": 49.81048096727521
+   },
+   "Replay learner": {
+    "mean_gap": 5.333005656779646,
+    "mean_lo": 4.855958036594755,
+    "mean_hi": 5.897839129391042,
+    "worst_gap": 14.973604496080807,
+    "worst_lo": 11.575608070353669,
+    "worst_hi": 18.779543034056868
+   },
+   "APSC": {
+    "mean_gap": 4.987190002160318,
+    "mean_lo": 4.591564281566362,
+    "mean_hi": 5.4620074417099564,
+    "worst_gap": 12.840761439099113,
+    "worst_lo": 10.85799104060864,
+    "worst_hi": 14.98087670369599
+   },
+   "APSC-v2": {
+    "mean_gap": 5.179316176574884,
+    "mean_lo": 4.6974674770530065,
+    "mean_hi": 5.718747470936154,
+    "worst_gap": 12.5675395413402,
+    "worst_lo": 9.961447150877824,
+    "worst_hi": 15.546313263103047
+   }
+  },
+  "family_gap_vs_hindsight": {
+   "clean": {
+    "APSC": 3.64,
+    "APSC-v2": 5.45,
+    "CostAmortized tuned [CostAmortized(b=0.5)]": 2.02,
+    "CostAmortized \u03b2=1": 2.1,
+    "Immediate": 2.23,
+    "LinUCB tuned [LinUCB(a=10)]": 10.22,
+    "Replay learner": 4.16,
+    "Sustained tuned [Sustained(k=1,d=0.0)]": 2.23,
+    "Sustained (k=3, paper)": 7.18,
+    "WFA": 2.96
+   },
+   "long": {
+    "APSC": 32.92,
+    "APSC-v2": 37.88,
+    "CostAmortized tuned [CostAmortized(b=0.5)]": 25.75,
+    "CostAmortized \u03b2=1": 25.75,
+    "Immediate": 25.75,
+    "LinUCB tuned [LinUCB(a=10)]": 32.18,
+    "Replay learner": 31.82,
+    "Sustained tuned [Sustained(k=1,d=0.0)]": 25.75,
+    "Sustained (k=3, paper)": 62.7,
+    "WFA": 26.59
+   },
+   "short": {
+    "APSC": 36.23,
+    "APSC-v2": 31.12,
+    "CostAmortized tuned [CostAmortized(b=0.5)]": 55.5,
+    "CostAmortized \u03b2=1": 55.5,
+    "Immediate": 55.5,
+    "LinUCB tuned [LinUCB(a=10)]": 59.7,
+    "Replay learner": 38.06,
+    "Sustained tuned [Sustained(k=1,d=0.0)]": 55.5,
+    "Sustained (k=3, paper)": 29.78,
+    "WFA": 55.4
+   }
+  }
+ },
+ "sqlite": {
+  "realistic": {
+   "Sustained": "Sustained(k=1,d=0.0)",
+   "CostAmortized": "CostAmortized(b=0.5)",
+   "LinUCB bandit": "LinUCB(a=10)"
+  },
+  "optimistic": {
+   "Sustained|clean": [
+    "Sustained(k=1,d=0.0)",
+    2.5774633644448643
+   ],
+   "Sustained|short": [
+    "Sustained(k=3,d=0.0)",
+    31.25702644571651
+   ],
+   "Sustained|long": [
+    "Sustained(k=1,d=0.0)",
+    28.364110427117982
+   ],
+   "CostAmortized|clean": [
+    "CostAmortized(b=0.5)",
+    2.362324744441381
+   ],
+   "CostAmortized|short": [
+    "CostAmortized(b=8)",
+    30.50888060441184
+   ],
+   "CostAmortized|long": [
+    "CostAmortized(b=0.5)",
+    28.364110427117982
+   ],
+   "LinUCB bandit|clean": [
+    "LinUCB(a=10)",
+    11.725329929318246
+   ],
+   "LinUCB bandit|short": [
+    "LinUCB(a=0)",
+    56.35516677185457
+   ],
+   "LinUCB bandit|long": [
+    "LinUCB(a=10)",
+    43.81981997852625
+   ]
+  },
+  "gaps": {
+   "Immediate": {
+    "mean_gap": 10.408061132231058,
+    "mean_lo": 9.955246857622686,
+    "mean_hi": 10.904816422288905,
+    "worst_gap": 50.39210278383719,
+    "worst_lo": 48.060238448466386,
+    "worst_hi": 52.59230618525842
+   },
+   "Sustained (k=3, paper)": {
+    "mean_gap": 12.222950204475115,
+    "mean_lo": 11.512162939965124,
+    "mean_hi": 12.947401526479677,
+    "worst_gap": 33.100171500296625,
+    "worst_lo": 31.04046560284996,
+    "worst_hi": 37.7968889687926
+   },
+   "Sustained tuned [Sustained(k=1,d=0.0)]": {
+    "mean_gap": 10.408061132231058,
+    "mean_lo": 9.955246857622686,
+    "mean_hi": 10.904816422288905,
+    "worst_gap": 50.39210278383719,
+    "worst_lo": 48.060238448466386,
+    "worst_hi": 52.59230618525842
+   },
+   "CostAmortized \u03b2=1": {
+    "mean_gap": 10.38047752418689,
+    "mean_lo": 9.930607170027978,
+    "mean_hi": 10.87190371820367,
+    "worst_gap": 50.39210278383719,
+    "worst_lo": 48.060238448466386,
+    "worst_hi": 52.59230618525842
+   },
+   "CostAmortized tuned [CostAmortized(b=0.5)]": {
+    "mean_gap": 10.34317950348388,
+    "mean_lo": 9.897331977964201,
+    "mean_hi": 10.835367627672364,
+    "worst_gap": 50.39210278383719,
+    "worst_lo": 48.060238448466386,
+    "worst_hi": 52.59230618525842
+   },
+   "WFA": {
+    "mean_gap": 10.594303042205214,
+    "mean_lo": 10.090816897640696,
+    "mean_hi": 11.158854202813268,
+    "worst_gap": 47.61622977893833,
+    "worst_lo": 44.98376097269457,
+    "worst_hi": 50.244167893797645
+   },
+   "LinUCB tuned [LinUCB(a=10)]": {
+    "mean_gap": 17.644838732439844,
+    "mean_lo": 16.644563699804074,
+    "mean_hi": 18.78416333242427,
+    "worst_gap": 50.31530131826114,
+    "worst_lo": 47.35480400939627,
+    "worst_hi": 53.01377769820734
+   },
+   "Replay learner": {
+    "mean_gap": 5.675946126390625,
+    "mean_lo": 5.165370350169616,
+    "mean_hi": 6.272233573908055,
+    "worst_gap": 17.43071759541799,
+    "worst_lo": 13.66855175270031,
+    "worst_hi": 21.774696493989012
+   },
+   "APSC": {
+    "mean_gap": 5.272366567287885,
+    "mean_lo": 4.839775881710491,
+    "mean_hi": 5.792858687180834,
+    "worst_gap": 13.130765928868682,
+    "worst_lo": 11.05246609026157,
+    "worst_hi": 15.402797429790128
+   },
+   "APSC-v2": {
+    "mean_gap": 5.678015229986322,
+    "mean_lo": 5.143866042095429,
+    "mean_hi": 6.255484247679571,
+    "worst_gap": 13.806616162207419,
+    "worst_lo": 10.929529525296315,
+    "worst_hi": 17.0368369567739
+   }
+  },
+  "family_gap_vs_hindsight": {
+   "clean": {
+    "APSC": 4.24,
+    "APSC-v2": 6.33,
+    "CostAmortized tuned [CostAmortized(b=0.5)]": 2.36,
+    "CostAmortized \u03b2=1": 2.49,
+    "Immediate": 2.58,
+    "LinUCB tuned [LinUCB(a=10)]": 11.73,
+    "Replay learner": 4.69,
+    "Sustained tuned [Sustained(k=1,d=0.0)]": 2.58,
+    "Sustained (k=3, paper)": 8.33,
+    "WFA": 2.66
+   },
+   "long": {
+    "APSC": 36.33,
+    "APSC-v2": 41.9,
+    "CostAmortized tuned [CostAmortized(b=0.5)]": 28.36,
+    "CostAmortized \u03b2=1": 28.36,
+    "Immediate": 28.36,
+    "LinUCB tuned [LinUCB(a=10)]": 43.82,
+    "Replay learner": 34.82,
+    "Sustained tuned [Sustained(k=1,d=0.0)]": 28.36,
+    "Sustained (k=3, paper)": 69.09,
+    "WFA": 29.49
+   },
+   "short": {
+    "APSC": 37.81,
+    "APSC-v2": 32.64,
+    "CostAmortized tuned [CostAmortized(b=0.5)]": 59.62,
+    "CostAmortized \u03b2=1": 59.62,
+    "Immediate": 59.62,
+    "LinUCB tuned [LinUCB(a=10)]": 63.23,
+    "Replay learner": 40.26,
+    "Sustained tuned [Sustained(k=1,d=0.0)]": 59.62,
+    "Sustained (k=3, paper)": 31.26,
+    "WFA": 59.43
+   }
+  }
+ }
+}

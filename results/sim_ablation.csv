@@ -1,0 +1,561 @@
+seed,workload,variant,pct,churn,delay
+0,abrupt,"Sustained (k=3, δ=0.2)",13.27821453449529,3,3.0
+0,abrupt,"no persistence (k=1, δ=0.2)",4.240727482621254,3,1.0
+0,abrupt,"no margin (k=3, δ=0)",13.27821453449529,3,3.0
+0,abrupt,CostAmortized β=1,4.240727482621254,3,1.0
+0,abrupt,CostAmortized β=0,4.240727482621254,3,1.0
+0,abrupt,CostAmortized β=8,23.76974280833155,3,5.0
+0,abrupt,APSC,8.358761512339964,3,2.0
+0,abrupt,"APSC, no cost model",8.358761512339964,3,2.0
+0,gradual,"Sustained (k=3, δ=0.2)",11.180650250020818,3,7.0
+0,gradual,"no persistence (k=1, δ=0.2)",2.5851114863091107,3,3.0
+0,gradual,"no margin (k=3, δ=0)",0.4578612208077093,3,2.0
+0,gradual,CostAmortized β=1,2.5851114863091107,3,3.0
+0,gradual,CostAmortized β=0,0.0,3,0.0
+0,gradual,CostAmortized β=8,17.550359042209518,3,9.0
+0,gradual,APSC,0.22893061040385465,3,1.0
+0,gradual,"APSC, no cost model",0.22893061040385465,3,1.0
+0,noisy,"Sustained (k=3, δ=0.2)",0.0,1,
+0,noisy,"no persistence (k=1, δ=0.2)",25.37875261075355,31,
+0,noisy,"no margin (k=3, δ=0)",0.0,1,
+0,noisy,CostAmortized β=1,25.37875261075355,31,
+0,noisy,CostAmortized β=0,25.37875261075355,31,
+0,noisy,CostAmortized β=8,0.0,1,
+0,noisy,APSC,13.51390189616044,5,
+0,noisy,"APSC, no cost model",13.51390189616044,5,
+0,noisy_drift,"Sustained (k=3, δ=0.2)",12.177251678378775,3,8.0
+0,noisy_drift,"no persistence (k=1, δ=0.2)",36.570050237068386,29,1.0
+0,noisy_drift,"no margin (k=3, δ=0)",12.177251678378775,3,8.0
+0,noisy_drift,CostAmortized β=1,36.570050237068386,29,1.0
+0,noisy_drift,CostAmortized β=0,36.570050237068386,29,1.0
+0,noisy_drift,CostAmortized β=8,12.177251678378775,3,8.0
+0,noisy_drift,APSC,24.694459629098997,7,8.0
+0,noisy_drift,"APSC, no cost model",24.694459629098997,7,8.0
+0,noisy_drift_L3,"Sustained (k=3, δ=0.2)",35.275109526388924,15,4.0
+0,noisy_drift_L3,"no persistence (k=1, δ=0.2)",-5.714406608383293,15,2.0
+0,noisy_drift_L3,"no margin (k=3, δ=0)",35.275109526388924,15,4.0
+0,noisy_drift_L3,CostAmortized β=1,-5.714406608383293,15,2.0
+0,noisy_drift_L3,CostAmortized β=0,-5.714406608383293,15,2.0
+0,noisy_drift_L3,CostAmortized β=8,14.325447523936251,3,6.0
+0,noisy_drift_L3,APSC,-2.070008016557079,15,2.0
+0,noisy_drift_L3,"APSC, no cost model",20.38287648206001,7,5.0
+0,noisy_drift_L4,"Sustained (k=3, δ=0.2)",12.579684100807299,3,3.0
+0,noisy_drift_L4,"no persistence (k=1, δ=0.2)",4.4404769976201575,3,1.0
+0,noisy_drift_L4,"no margin (k=3, δ=0)",12.579684100807299,3,3.0
+0,noisy_drift_L4,CostAmortized β=1,4.4404769976201575,3,1.0
+0,noisy_drift_L4,CostAmortized β=0,4.4404769976201575,3,1.0
+0,noisy_drift_L4,CostAmortized β=8,20.477885519169448,3,5.0
+0,noisy_drift_L4,APSC,7.236376053969296,3,2.0
+0,noisy_drift_L4,"APSC, no cost model",7.236376053969296,3,2.0
+0,noisy_drift_L5,"Sustained (k=3, δ=0.2)",12.222298508500984,11,11.0
+0,noisy_drift_L5,"no persistence (k=1, δ=0.2)",-18.56836614670472,13,2.0
+0,noisy_drift_L5,"no margin (k=3, δ=0)",12.222298508500984,11,11.0
+0,noisy_drift_L5,CostAmortized β=1,-18.56836614670472,13,2.0
+0,noisy_drift_L5,CostAmortized β=0,-18.56836614670472,13,2.0
+0,noisy_drift_L5,CostAmortized β=8,8.161547861279029,5,20.0
+0,noisy_drift_L5,APSC,-6.310312976640208,13,3.0
+0,noisy_drift_L5,"APSC, no cost model",9.190003412351789,11,3.0
+1,abrupt,"Sustained (k=3, δ=0.2)",13.340964153378065,3,3.0
+1,abrupt,"no persistence (k=1, δ=0.2)",4.531597938923904,3,1.0
+1,abrupt,"no margin (k=3, δ=0)",13.340964153378065,3,3.0
+1,abrupt,CostAmortized β=1,4.531597938923904,3,1.0
+1,abrupt,CostAmortized β=0,4.531597938923904,3,1.0
+1,abrupt,CostAmortized β=8,17.746612846868224,3,4.0
+1,abrupt,APSC,8.935315459887928,3,2.0
+1,abrupt,"APSC, no cost model",8.935315459887928,3,2.0
+1,gradual,"Sustained (k=3, δ=0.2)",8.323589594445146,3,7.0
+1,gradual,"no persistence (k=1, δ=0.2)",0.7266625866480858,3,3.0
+1,gradual,"no margin (k=3, δ=0)",1.1514469259608973,3,4.0
+1,gradual,CostAmortized β=1,1.1514469259608973,3,4.0
+1,gradual,CostAmortized β=0,-0.3531222692596536,3,2.0
+1,gradual,CostAmortized β=8,15.50910026864829,3,9.0
+1,gradual,APSC,0.7266625866480858,3,3.0
+1,gradual,"APSC, no cost model",0.7266625866480858,3,3.0
+1,noisy,"Sustained (k=3, δ=0.2)",0.0,1,
+1,noisy,"no persistence (k=1, δ=0.2)",28.467541536553618,27,
+1,noisy,"no margin (k=3, δ=0)",0.0,1,
+1,noisy,CostAmortized β=1,28.467541536553618,27,
+1,noisy,CostAmortized β=0,28.467541536553618,27,
+1,noisy,CostAmortized β=8,0.0,1,
+1,noisy,APSC,13.609783768286853,5,
+1,noisy,"APSC, no cost model",13.609783768286853,5,
+1,noisy_drift,"Sustained (k=3, δ=0.2)",4.976003544115315,3,13.0
+1,noisy_drift,"no persistence (k=1, δ=0.2)",18.53879579284392,33,1.0
+1,noisy_drift,"no margin (k=3, δ=0)",4.976003544115315,3,13.0
+1,noisy_drift,CostAmortized β=1,18.53879579284392,33,1.0
+1,noisy_drift,CostAmortized β=0,18.53879579284392,33,1.0
+1,noisy_drift,CostAmortized β=8,19.350818446306928,7,14.0
+1,noisy_drift,APSC,14.83198539033963,7,13.0
+1,noisy_drift,"APSC, no cost model",14.83198539033963,7,13.0
+1,noisy_drift_L3,"Sustained (k=3, δ=0.2)",32.45791056447771,9,3.0
+1,noisy_drift_L3,"no persistence (k=1, δ=0.2)",2.266036828439244,11,1.0
+1,noisy_drift_L3,"no margin (k=3, δ=0)",32.45791056447771,9,3.0
+1,noisy_drift_L3,CostAmortized β=1,2.266036828439244,11,1.0
+1,noisy_drift_L3,CostAmortized β=0,2.266036828439244,11,1.0
+1,noisy_drift_L3,CostAmortized β=8,13.84382205524346,3,4.0
+1,noisy_drift_L3,APSC,6.380421841297124,11,1.0
+1,noisy_drift_L3,"APSC, no cost model",18.851118995131767,5,4.0
+1,noisy_drift_L4,"Sustained (k=3, δ=0.2)",15.846829525516771,7,9.0
+1,noisy_drift_L4,"no persistence (k=1, δ=0.2)",-9.673119236868333,9,1.0
+1,noisy_drift_L4,"no margin (k=3, δ=0)",15.846829525516771,7,9.0
+1,noisy_drift_L4,CostAmortized β=1,-9.673119236868333,9,1.0
+1,noisy_drift_L4,CostAmortized β=0,-9.673119236868333,9,1.0
+1,noisy_drift_L4,CostAmortized β=8,27.18665334210877,7,10.0
+1,noisy_drift_L4,APSC,5.10376017021843,9,2.0
+1,noisy_drift_L4,"APSC, no cost model",5.10376017021843,9,2.0
+1,noisy_drift_L5,"Sustained (k=3, δ=0.2)",8.916979125542944,9,3.0
+1,noisy_drift_L5,"no persistence (k=1, δ=0.2)",-15.575489409957843,9,1.0
+1,noisy_drift_L5,"no margin (k=3, δ=0)",8.916979125542944,9,3.0
+1,noisy_drift_L5,CostAmortized β=1,-15.575489409957843,9,1.0
+1,noisy_drift_L5,CostAmortized β=0,-15.575489409957843,9,1.0
+1,noisy_drift_L5,CostAmortized β=8,22.863164046351603,9,4.0
+1,noisy_drift_L5,APSC,-11.94538100416882,9,1.0
+1,noisy_drift_L5,"APSC, no cost model",25.36945423876793,7,6.0
+2,abrupt,"Sustained (k=3, δ=0.2)",12.066756574954463,3,3.0
+2,abrupt,"no persistence (k=1, δ=0.2)",3.3585524215680618,3,1.0
+2,abrupt,"no margin (k=3, δ=0)",12.066756574954463,3,3.0
+2,abrupt,CostAmortized β=1,3.3585524215680618,3,1.0
+2,abrupt,CostAmortized β=0,3.3585524215680618,3,1.0
+2,abrupt,CostAmortized β=8,20.16237520700368,3,5.0
+2,abrupt,APSC,7.584999786998559,3,2.0
+2,abrupt,"APSC, no cost model",7.584999786998559,3,2.0
+2,gradual,"Sustained (k=3, δ=0.2)",7.331141207407033,3,7.0
+2,gradual,"no persistence (k=1, δ=0.2)",0.0,3,0.0
+2,gradual,"no margin (k=3, δ=0)",0.15127342771898977,3,2.0
+2,gradual,CostAmortized β=1,3.535790003168926,3,5.0
+2,gradual,CostAmortized β=0,7.019954101986969,11,0.0
+2,gradual,CostAmortized β=8,17.08173270424482,3,10.0
+2,gradual,APSC,-0.08652040035647124,3,1.0
+2,gradual,"APSC, no cost model",-0.08652040035647124,3,1.0
+2,noisy,"Sustained (k=3, δ=0.2)",0.0,1,
+2,noisy,"no persistence (k=1, δ=0.2)",45.4117776448073,41,
+2,noisy,"no margin (k=3, δ=0)",0.0,1,
+2,noisy,CostAmortized β=1,45.4117776448073,41,
+2,noisy,CostAmortized β=0,45.4117776448073,41,
+2,noisy,CostAmortized β=8,0.0,1,
+2,noisy,APSC,15.10969901723831,5,
+2,noisy,"APSC, no cost model",15.10969901723831,5,
+2,noisy_drift,"Sustained (k=3, δ=0.2)",13.469885002646675,3,8.0
+2,noisy_drift,"no persistence (k=1, δ=0.2)",30.477120361578656,37,1.0
+2,noisy_drift,"no margin (k=3, δ=0)",13.469885002646675,3,8.0
+2,noisy_drift,CostAmortized β=1,30.477120361578656,37,1.0
+2,noisy_drift,CostAmortized β=0,30.477120361578656,37,1.0
+2,noisy_drift,CostAmortized β=8,13.469885002646675,3,8.0
+2,noisy_drift,APSC,23.420398561426413,7,8.0
+2,noisy_drift,"APSC, no cost model",23.420398561426413,7,8.0
+2,noisy_drift_L3,"Sustained (k=3, δ=0.2)",32.50918565608547,13,6.0
+2,noisy_drift_L3,"no persistence (k=1, δ=0.2)",-4.053222136695678,15,4.0
+2,noisy_drift_L3,"no margin (k=3, δ=0)",32.50918565608547,13,6.0
+2,noisy_drift_L3,CostAmortized β=1,-4.053222136695678,15,4.0
+2,noisy_drift_L3,CostAmortized β=0,-4.053222136695678,15,4.0
+2,noisy_drift_L3,CostAmortized β=8,13.418265156450126,3,8.0
+2,noisy_drift_L3,APSC,-0.8694806509596864,15,4.0
+2,noisy_drift_L3,"APSC, no cost model",24.234218109211803,7,7.0
+2,noisy_drift_L4,"Sustained (k=3, δ=0.2)",34.013770039741,15,3.0
+2,noisy_drift_L4,"no persistence (k=1, δ=0.2)",-7.464237366174276,15,1.0
+2,noisy_drift_L4,"no margin (k=3, δ=0)",34.013770039741,15,3.0
+2,noisy_drift_L4,CostAmortized β=1,-7.464237366174276,15,1.0
+2,noisy_drift_L4,CostAmortized β=0,-7.464237366174276,15,1.0
+2,noisy_drift_L4,CostAmortized β=8,10.725478546032697,3,13.0
+2,noisy_drift_L4,APSC,-5.151268472207771,15,1.0
+2,noisy_drift_L4,"APSC, no cost model",33.34625366830337,5,20.0
+2,noisy_drift_L5,"Sustained (k=3, δ=0.2)",9.73240214512565,5,3.0
+2,noisy_drift_L5,"no persistence (k=1, δ=0.2)",-5.887177203049543,5,1.0
+2,noisy_drift_L5,"no margin (k=3, δ=0)",9.73240214512565,5,3.0
+2,noisy_drift_L5,CostAmortized β=1,-5.887177203049543,5,1.0
+2,noisy_drift_L5,CostAmortized β=0,-5.887177203049543,5,1.0
+2,noisy_drift_L5,CostAmortized β=8,21.473578705567633,5,4.0
+2,noisy_drift_L5,APSC,1.0780663856318373,5,2.0
+2,noisy_drift_L5,"APSC, no cost model",1.0780663856318373,5,2.0
+3,abrupt,"Sustained (k=3, δ=0.2)",14.085010468387548,3,3.0
+3,abrupt,"no persistence (k=1, δ=0.2)",4.638990095514406,3,1.0
+3,abrupt,"no margin (k=3, δ=0)",14.085010468387548,3,3.0
+3,abrupt,CostAmortized β=1,4.638990095514406,3,1.0
+3,abrupt,CostAmortized β=0,4.638990095514406,3,1.0
+3,abrupt,CostAmortized β=8,20.17618830545871,3,4.0
+3,abrupt,APSC,9.439499970676257,3,2.0
+3,abrupt,"APSC, no cost model",9.439499970676257,3,2.0
+3,gradual,"Sustained (k=3, δ=0.2)",4.078890233970811,3,5.0
+3,gradual,"no persistence (k=1, δ=0.2)",0.9225758863521394,3,3.0
+3,gradual,"no margin (k=3, δ=0)",2.560590823491604,3,4.0
+3,gradual,CostAmortized β=1,2.560590823491604,3,4.0
+3,gradual,CostAmortized β=0,4.598087813570495,7,0.0
+3,gradual,CostAmortized β=8,13.676410803289784,3,8.0
+3,gradual,APSC,0.9225758863521394,3,3.0
+3,gradual,"APSC, no cost model",0.9225758863521394,3,3.0
+3,noisy,"Sustained (k=3, δ=0.2)",0.0,1,
+3,noisy,"no persistence (k=1, δ=0.2)",42.995357982671756,47,
+3,noisy,"no margin (k=3, δ=0)",0.0,1,
+3,noisy,CostAmortized β=1,42.995357982671756,47,
+3,noisy,CostAmortized β=0,42.995357982671756,47,
+3,noisy,CostAmortized β=8,0.0,1,
+3,noisy,APSC,26.275336428235875,5,
+3,noisy,"APSC, no cost model",26.275336428235875,5,
+3,noisy_drift,"Sustained (k=3, δ=0.2)",9.254852601375152,3,3.0
+3,noisy_drift,"no persistence (k=1, δ=0.2)",23.6077260546939,25,1.0
+3,noisy_drift,"no margin (k=3, δ=0)",9.254852601375152,3,3.0
+3,noisy_drift,CostAmortized β=1,23.6077260546939,25,1.0
+3,noisy_drift,CostAmortized β=0,23.6077260546939,25,1.0
+3,noisy_drift,CostAmortized β=8,12.767672837999932,3,4.0
+3,noisy_drift,APSC,26.835445856841677,9,3.0
+3,noisy_drift,"APSC, no cost model",21.424727132948608,7,3.0
+3,noisy_drift_L3,"Sustained (k=3, δ=0.2)",32.715052812310155,13,4.0
+3,noisy_drift_L3,"no persistence (k=1, δ=0.2)",0.08059704554157499,17,2.0
+3,noisy_drift_L3,"no margin (k=3, δ=0)",32.715052812310155,13,4.0
+3,noisy_drift_L3,CostAmortized β=1,0.08059704554157499,17,2.0
+3,noisy_drift_L3,CostAmortized β=0,0.08059704554157499,17,2.0
+3,noisy_drift_L3,CostAmortized β=8,18.72639486419847,5,16.0
+3,noisy_drift_L3,APSC,13.275268735582134,17,2.0
+3,noisy_drift_L3,"APSC, no cost model",39.25484433800088,7,16.0
+3,noisy_drift_L4,"Sustained (k=3, δ=0.2)",33.27415564327818,11,3.0
+3,noisy_drift_L4,"no persistence (k=1, δ=0.2)",-4.907647749347488,11,1.0
+3,noisy_drift_L4,"no margin (k=3, δ=0)",33.27415564327818,11,3.0
+3,noisy_drift_L4,CostAmortized β=1,-4.907647749347488,11,1.0
+3,noisy_drift_L4,CostAmortized β=0,-4.907647749347488,11,1.0
+3,noisy_drift_L4,CostAmortized β=8,28.007533985464384,7,4.0
+3,noisy_drift_L4,APSC,7.371221772542058,11,2.0
+3,noisy_drift_L4,"APSC, no cost model",12.33177510862804,7,2.0
+3,noisy_drift_L5,"Sustained (k=3, δ=0.2)",2.285189249861652,9,8.0
+3,noisy_drift_L5,"no persistence (k=1, δ=0.2)",-23.65788392231838,11,6.0
+3,noisy_drift_L5,"no margin (k=3, δ=0)",2.285189249861652,9,8.0
+3,noisy_drift_L5,CostAmortized β=1,-23.65788392231838,11,6.0
+3,noisy_drift_L5,CostAmortized β=0,-23.65788392231838,11,6.0
+3,noisy_drift_L5,CostAmortized β=8,13.368199439225247,9,9.0
+3,noisy_drift_L5,APSC,-20.46146879709314,11,6.0
+3,noisy_drift_L5,"APSC, no cost model",13.509816266281716,7,0.0
+4,abrupt,"Sustained (k=3, δ=0.2)",11.466993589519102,3,3.0
+4,abrupt,"no persistence (k=1, δ=0.2)",4.00727463695858,3,1.0
+4,abrupt,"no margin (k=3, δ=0)",11.466993589519102,3,3.0
+4,abrupt,CostAmortized β=1,4.00727463695858,3,1.0
+4,abrupt,CostAmortized β=0,4.00727463695858,3,1.0
+4,abrupt,CostAmortized β=8,19.835388447436152,3,5.0
+4,abrupt,APSC,7.746715214318445,3,2.0
+4,abrupt,"APSC, no cost model",7.746715214318445,3,2.0
+4,gradual,"Sustained (k=3, δ=0.2)",8.663797742051681,3,6.0
+4,gradual,"no persistence (k=1, δ=0.2)",0.9078141991954336,3,1.0
+4,gradual,"no margin (k=3, δ=0)",2.02337134424726,3,3.0
+4,gradual,CostAmortized β=1,2.02337134424726,3,3.0
+4,gradual,CostAmortized β=0,0.9078141991954336,3,1.0
+4,gradual,CostAmortized β=8,17.68788161968682,3,9.0
+4,gradual,APSC,1.5822713139445277,3,2.0
+4,gradual,"APSC, no cost model",1.5822713139445277,3,2.0
+4,noisy,"Sustained (k=3, δ=0.2)",0.0,1,
+4,noisy,"no persistence (k=1, δ=0.2)",17.506655291206318,13,
+4,noisy,"no margin (k=3, δ=0)",0.0,1,
+4,noisy,CostAmortized β=1,17.506655291206318,13,
+4,noisy,CostAmortized β=0,17.506655291206318,13,
+4,noisy,CostAmortized β=8,0.0,1,
+4,noisy,APSC,15.846311344265196,5,
+4,noisy,"APSC, no cost model",15.846311344265196,5,
+4,noisy_drift,"Sustained (k=3, δ=0.2)",7.078949290041026,3,7.0
+4,noisy_drift,"no persistence (k=1, δ=0.2)",42.47178442917294,39,3.0
+4,noisy_drift,"no margin (k=3, δ=0)",7.078949290041026,3,7.0
+4,noisy_drift,CostAmortized β=1,42.47178442917294,39,3.0
+4,noisy_drift,CostAmortized β=0,42.47178442917294,39,3.0
+4,noisy_drift,CostAmortized β=8,11.982658950559234,3,9.0
+4,noisy_drift,APSC,21.241418596049087,7,7.0
+4,noisy_drift,"APSC, no cost model",21.241418596049087,7,7.0
+4,noisy_drift_L3,"Sustained (k=3, δ=0.2)",12.474928537876595,9,1.0
+4,noisy_drift_L3,"no persistence (k=1, δ=0.2)",-7.997848251125806,13,0.0
+4,noisy_drift_L3,"no margin (k=3, δ=0)",12.474928537876595,9,1.0
+4,noisy_drift_L3,CostAmortized β=1,-7.997848251125806,13,0.0
+4,noisy_drift_L3,CostAmortized β=0,-7.997848251125806,13,0.0
+4,noisy_drift_L3,CostAmortized β=8,4.772741556990967,5,3.0
+4,noisy_drift_L3,APSC,4.501313791289174,13,0.0
+4,noisy_drift_L3,"APSC, no cost model",18.716021937294936,7,2.0
+4,noisy_drift_L4,"Sustained (k=3, δ=0.2)",29.63519240328052,11,3.0
+4,noisy_drift_L4,"no persistence (k=1, δ=0.2)",-5.432420758118739,11,1.0
+4,noisy_drift_L4,"no margin (k=3, δ=0)",29.63519240328052,11,3.0
+4,noisy_drift_L4,CostAmortized β=1,-5.432420758118739,11,1.0
+4,noisy_drift_L4,CostAmortized β=0,-5.432420758118739,11,1.0
+4,noisy_drift_L4,CostAmortized β=8,27.897129962453548,7,4.0
+4,noisy_drift_L4,APSC,4.775371308317045,11,1.0
+4,noisy_drift_L4,"APSC, no cost model",27.32279924024146,9,5.0
+4,noisy_drift_L5,"Sustained (k=3, δ=0.2)",15.434365622883629,7,3.0
+4,noisy_drift_L5,"no persistence (k=1, δ=0.2)",-5.526454390100344,7,1.0
+4,noisy_drift_L5,"no margin (k=3, δ=0)",15.434365622883629,7,3.0
+4,noisy_drift_L5,CostAmortized β=1,-5.526454390100344,7,1.0
+4,noisy_drift_L5,CostAmortized β=0,-5.526454390100344,7,1.0
+4,noisy_drift_L5,CostAmortized β=8,25.060185094087828,7,5.0
+4,noisy_drift_L5,APSC,-2.062492404707217,7,1.0
+4,noisy_drift_L5,"APSC, no cost model",32.040952987626966,7,6.0
+5,abrupt,"Sustained (k=3, δ=0.2)",19.798468782203148,3,3.0
+5,abrupt,"no persistence (k=1, δ=0.2)",6.666264633129937,3,1.0
+5,abrupt,"no margin (k=3, δ=0)",19.798468782203148,3,3.0
+5,abrupt,CostAmortized β=1,6.666264633129937,3,1.0
+5,abrupt,CostAmortized β=0,6.666264633129937,3,1.0
+5,abrupt,CostAmortized β=8,13.585712451041697,3,2.0
+5,abrupt,APSC,13.585712451041697,3,2.0
+5,abrupt,"APSC, no cost model",13.585712451041697,3,2.0
+5,gradual,"Sustained (k=3, δ=0.2)",16.752848659594342,3,6.0
+5,gradual,"no persistence (k=1, δ=0.2)",0.0,3,0.0
+5,gradual,"no margin (k=3, δ=0)",4.63469856215688,3,2.0
+5,gradual,CostAmortized β=1,0.0,3,0.0
+5,gradual,CostAmortized β=0,-2.6537369565655444,3,0.0
+5,gradual,CostAmortized β=8,12.203560812123659,3,5.0
+5,gradual,APSC,1.8485771901028958,3,1.0
+5,gradual,"APSC, no cost model",1.8485771901028958,3,1.0
+5,noisy,"Sustained (k=3, δ=0.2)",0.0,1,
+5,noisy,"no persistence (k=1, δ=0.2)",19.790384497114122,33,
+5,noisy,"no margin (k=3, δ=0)",0.0,1,
+5,noisy,CostAmortized β=1,19.790384497114122,33,
+5,noisy,CostAmortized β=0,19.790384497114122,33,
+5,noisy,CostAmortized β=8,0.0,1,
+5,noisy,APSC,6.871858510211437,5,
+5,noisy,"APSC, no cost model",6.871858510211437,5,
+5,noisy_drift,"Sustained (k=3, δ=0.2)",10.660880124085503,3,8.0
+5,noisy_drift,"no persistence (k=1, δ=0.2)",17.64185938676601,27,3.0
+5,noisy_drift,"no margin (k=3, δ=0)",10.660880124085503,3,8.0
+5,noisy_drift,CostAmortized β=1,17.64185938676601,27,3.0
+5,noisy_drift,CostAmortized β=0,17.64185938676601,27,3.0
+5,noisy_drift,CostAmortized β=8,10.660880124085503,3,8.0
+5,noisy_drift,APSC,26.265237225748805,13,8.0
+5,noisy_drift,"APSC, no cost model",18.76266031689442,7,8.0
+5,noisy_drift_L3,"Sustained (k=3, δ=0.2)",50.93140232641613,19,3.0
+5,noisy_drift_L3,"no persistence (k=1, δ=0.2)",-10.587849698940099,23,1.0
+5,noisy_drift_L3,"no margin (k=3, δ=0)",50.93140232641613,19,3.0
+5,noisy_drift_L3,CostAmortized β=1,-10.587849698940099,23,1.0
+5,noisy_drift_L3,CostAmortized β=0,-10.587849698940099,23,1.0
+5,noisy_drift_L3,CostAmortized β=8,41.946201972074945,19,3.0
+5,noisy_drift_L3,APSC,-6.585390820093862,23,1.0
+5,noisy_drift_L3,"APSC, no cost model",14.437605672266486,7,4.0
+5,noisy_drift_L4,"Sustained (k=3, δ=0.2)",23.94853195723712,15,1.0
+5,noisy_drift_L4,"no persistence (k=1, δ=0.2)",-17.79346061866972,19,0.0
+5,noisy_drift_L4,"no margin (k=3, δ=0)",23.94853195723712,15,1.0
+5,noisy_drift_L4,CostAmortized β=1,-17.79346061866972,19,0.0
+5,noisy_drift_L4,CostAmortized β=0,-17.79346061866972,19,0.0
+5,noisy_drift_L4,CostAmortized β=8,25.385823549275766,17,1.0
+5,noisy_drift_L4,APSC,-11.657902428404165,17,0.0
+5,noisy_drift_L4,"APSC, no cost model",9.30694202142941,9,3.0
+5,noisy_drift_L5,"Sustained (k=3, δ=0.2)",8.354134244904476,11,3.0
+5,noisy_drift_L5,"no persistence (k=1, δ=0.2)",-19.39017292376861,15,1.0
+5,noisy_drift_L5,"no margin (k=3, δ=0)",8.354134244904476,11,3.0
+5,noisy_drift_L5,CostAmortized β=1,-19.39017292376861,15,1.0
+5,noisy_drift_L5,CostAmortized β=0,-19.39017292376861,15,1.0
+5,noisy_drift_L5,CostAmortized β=8,12.173212369186492,11,3.0
+5,noisy_drift_L5,APSC,-16.27861864994188,15,1.0
+5,noisy_drift_L5,"APSC, no cost model",20.009364921002604,7,6.0
+6,abrupt,"Sustained (k=3, δ=0.2)",13.849435736381999,3,3.0
+6,abrupt,"no persistence (k=1, δ=0.2)",4.4930669087088315,3,1.0
+6,abrupt,"no margin (k=3, δ=0)",13.849435736381999,3,3.0
+6,abrupt,CostAmortized β=1,4.4930669087088315,3,1.0
+6,abrupt,CostAmortized β=0,4.4930669087088315,3,1.0
+6,abrupt,CostAmortized β=8,21.987413987568583,3,5.0
+6,abrupt,APSC,9.117408549683436,3,2.0
+6,abrupt,"APSC, no cost model",9.117408549683436,3,2.0
+6,gradual,"Sustained (k=3, δ=0.2)",10.996412794646426,3,7.0
+6,gradual,"no persistence (k=1, δ=0.2)",1.169481672468553,3,3.0
+6,gradual,"no margin (k=3, δ=0)",1.169481672468553,3,3.0
+6,gradual,CostAmortized β=1,3.644723973584396,3,5.0
+6,gradual,CostAmortized β=0,1.169481672468553,3,3.0
+6,gradual,CostAmortized β=8,17.68791156840934,3,9.0
+6,gradual,APSC,-0.16415001674175977,3,2.0
+6,gradual,"APSC, no cost model",-0.16415001674175977,3,2.0
+6,noisy,"Sustained (k=3, δ=0.2)",0.0,1,
+6,noisy,"no persistence (k=1, δ=0.2)",33.69045498300902,39,
+6,noisy,"no margin (k=3, δ=0)",0.0,1,
+6,noisy,CostAmortized β=1,33.69045498300902,39,
+6,noisy,CostAmortized β=0,33.69045498300902,39,
+6,noisy,CostAmortized β=8,0.0,1,
+6,noisy,APSC,10.33891439570198,5,
+6,noisy,"APSC, no cost model",10.33891439570198,5,
+6,noisy_drift,"Sustained (k=3, δ=0.2)",10.305119095120041,3,3.0
+6,noisy_drift,"no persistence (k=1, δ=0.2)",32.69792947328587,23,1.0
+6,noisy_drift,"no margin (k=3, δ=0)",10.305119095120041,3,3.0
+6,noisy_drift,CostAmortized β=1,32.69792947328587,23,1.0
+6,noisy_drift,CostAmortized β=0,32.69792947328587,23,1.0
+6,noisy_drift,CostAmortized β=8,16.420454852313338,3,5.0
+6,noisy_drift,APSC,30.013918798802575,7,3.0
+6,noisy_drift,"APSC, no cost model",30.013918798802575,7,3.0
+6,noisy_drift_L3,"Sustained (k=3, δ=0.2)",16.80434511394695,11,10.0
+6,noisy_drift_L3,"no persistence (k=1, δ=0.2)",-7.147709247442857,15,4.0
+6,noisy_drift_L3,"no margin (k=3, δ=0)",16.80434511394695,11,10.0
+6,noisy_drift_L3,CostAmortized β=1,-7.147709247442857,15,4.0
+6,noisy_drift_L3,CostAmortized β=0,-7.147709247442857,15,4.0
+6,noisy_drift_L3,CostAmortized β=8,-0.8579782960576376,3,12.0
+6,noisy_drift_L3,APSC,-4.443324266644488,15,4.0
+6,noisy_drift_L3,"APSC, no cost model",9.043488764147845,7,11.0
+6,noisy_drift_L4,"Sustained (k=3, δ=0.2)",-4.058568881184366,9,0.0
+6,noisy_drift_L4,"no persistence (k=1, δ=0.2)",-10.254868148188944,23,1.0
+6,noisy_drift_L4,"no margin (k=3, δ=0)",-4.058568881184366,9,0.0
+6,noisy_drift_L4,CostAmortized β=1,-10.254868148188944,23,1.0
+6,noisy_drift_L4,CostAmortized β=0,-10.254868148188944,23,1.0
+6,noisy_drift_L4,CostAmortized β=8,2.5317669106726726,5,0.0
+6,noisy_drift_L4,APSC,-7.902106779185225,23,1.0
+6,noisy_drift_L4,"APSC, no cost model",-7.9702599012878235,3,0.0
+6,noisy_drift_L5,"Sustained (k=3, δ=0.2)",14.957808047055131,11,2.0
+6,noisy_drift_L5,"no persistence (k=1, δ=0.2)",-14.086688412236825,13,0.0
+6,noisy_drift_L5,"no margin (k=3, δ=0)",14.957808047055131,11,2.0
+6,noisy_drift_L5,CostAmortized β=1,-14.086688412236825,13,0.0
+6,noisy_drift_L5,CostAmortized β=0,-14.086688412236825,13,0.0
+6,noisy_drift_L5,CostAmortized β=8,34.90503735531429,11,4.0
+6,noisy_drift_L5,APSC,1.2754557414748957,11,1.0
+6,noisy_drift_L5,"APSC, no cost model",1.2754557414748957,11,1.0
+7,abrupt,"Sustained (k=3, δ=0.2)",12.962330854365156,3,3.0
+7,abrupt,"no persistence (k=1, δ=0.2)",4.511152432366705,3,1.0
+7,abrupt,"no margin (k=3, δ=0)",12.962330854365156,3,3.0
+7,abrupt,CostAmortized β=1,4.511152432366705,3,1.0
+7,abrupt,CostAmortized β=0,4.511152432366705,3,1.0
+7,abrupt,CostAmortized β=8,17.18792006536447,3,4.0
+7,abrupt,APSC,8.623470983378368,3,2.0
+7,abrupt,"APSC, no cost model",8.623470983378368,3,2.0
+7,gradual,"Sustained (k=3, δ=0.2)",2.3969034901257347,3,6.0
+7,gradual,"no persistence (k=1, δ=0.2)",0.03795653573697155,3,4.0
+7,gradual,"no margin (k=3, δ=0)",0.03795653573697155,3,4.0
+7,gradual,CostAmortized β=1,1.0162211600099225,3,5.0
+7,gradual,CostAmortized β=0,-0.7556520598381522,3,2.0
+7,gradual,CostAmortized β=8,14.914184673459951,3,11.0
+7,gradual,APSC,-0.7230215322137079,3,3.0
+7,gradual,"APSC, no cost model",-0.7230215322137079,3,3.0
+7,noisy,"Sustained (k=3, δ=0.2)",0.0,1,
+7,noisy,"no persistence (k=1, δ=0.2)",27.86180890756984,29,
+7,noisy,"no margin (k=3, δ=0)",0.0,1,
+7,noisy,CostAmortized β=1,27.86180890756984,29,
+7,noisy,CostAmortized β=0,27.86180890756984,29,
+7,noisy,CostAmortized β=8,0.0,1,
+7,noisy,APSC,12.676523863122702,5,
+7,noisy,"APSC, no cost model",12.676523863122702,5,
+7,noisy_drift,"Sustained (k=3, δ=0.2)",14.483002905226506,3,18.0
+7,noisy_drift,"no persistence (k=1, δ=0.2)",30.89553201826789,37,3.0
+7,noisy_drift,"no margin (k=3, δ=0)",14.483002905226506,3,18.0
+7,noisy_drift,CostAmortized β=1,30.89553201826789,37,3.0
+7,noisy_drift,CostAmortized β=0,30.89553201826789,37,3.0
+7,noisy_drift,CostAmortized β=8,6.577203292379341,3,20.0
+7,noisy_drift,APSC,13.262199610278302,11,6.0
+7,noisy_drift,"APSC, no cost model",13.262199610278302,11,6.0
+7,noisy_drift_L3,"Sustained (k=3, δ=0.2)",23.223262965987512,7,3.0
+7,noisy_drift_L3,"no persistence (k=1, δ=0.2)",3.4804241110521605,7,1.0
+7,noisy_drift_L3,"no margin (k=3, δ=0)",23.223262965987512,7,3.0
+7,noisy_drift_L3,CostAmortized β=1,3.4804241110521605,7,1.0
+7,noisy_drift_L3,CostAmortized β=0,3.4804241110521605,7,1.0
+7,noisy_drift_L3,CostAmortized β=8,15.867085800779712,3,5.0
+7,noisy_drift_L3,APSC,18.20537497018664,7,1.0
+7,noisy_drift_L3,"APSC, no cost model",28.165756252498486,7,4.0
+7,noisy_drift_L4,"Sustained (k=3, δ=0.2)",28.42834128516072,11,3.0
+7,noisy_drift_L4,"no persistence (k=1, δ=0.2)",-3.990523243908295,11,1.0
+7,noisy_drift_L4,"no margin (k=3, δ=0)",28.42834128516072,11,3.0
+7,noisy_drift_L4,CostAmortized β=1,-3.990523243908295,11,1.0
+7,noisy_drift_L4,CostAmortized β=0,-3.990523243908295,11,1.0
+7,noisy_drift_L4,CostAmortized β=8,31.878924392446393,7,5.0
+7,noisy_drift_L4,APSC,8.857435039552053,11,2.0
+7,noisy_drift_L4,"APSC, no cost model",20.775311191757172,11,2.0
+7,noisy_drift_L5,"Sustained (k=3, δ=0.2)",11.921419479454777,11,10.0
+7,noisy_drift_L5,"no persistence (k=1, δ=0.2)",-20.262504584426043,15,1.0
+7,noisy_drift_L5,"no margin (k=3, δ=0)",11.921419479454777,11,10.0
+7,noisy_drift_L5,CostAmortized β=1,-20.262504584426043,15,1.0
+7,noisy_drift_L5,CostAmortized β=0,-20.262504584426043,15,1.0
+7,noisy_drift_L5,CostAmortized β=8,26.190387661624335,11,12.0
+7,noisy_drift_L5,APSC,-17.218574542868303,15,1.0
+7,noisy_drift_L5,"APSC, no cost model",29.575716047626255,5,20.0
+8,abrupt,"Sustained (k=3, δ=0.2)",13.757410256249369,3,3.0
+8,abrupt,"no persistence (k=1, δ=0.2)",4.337985925666277,3,1.0
+8,abrupt,"no margin (k=3, δ=0)",13.757410256249369,3,3.0
+8,abrupt,CostAmortized β=1,4.337985925666277,3,1.0
+8,abrupt,CostAmortized β=0,4.337985925666277,3,1.0
+8,abrupt,CostAmortized β=8,23.33551653582788,3,5.0
+8,abrupt,APSC,9.17569780249412,3,2.0
+8,abrupt,"APSC, no cost model",9.17569780249412,3,2.0
+8,gradual,"Sustained (k=3, δ=0.2)",3.9641784885168896,3,5.0
+8,gradual,"no persistence (k=1, δ=0.2)",-0.07832886360731317,3,3.0
+8,gradual,"no margin (k=3, δ=0)",1.6598849475533362,3,4.0
+8,gradual,CostAmortized β=1,1.6598849475533362,3,4.0
+8,gradual,CostAmortized β=0,-0.9255877304136351,3,2.0
+8,gradual,CostAmortized β=8,16.84920258554414,3,9.0
+8,gradual,APSC,-0.07832886360731317,3,3.0
+8,gradual,"APSC, no cost model",-0.07832886360731317,3,3.0
+8,noisy,"Sustained (k=3, δ=0.2)",0.0,1,
+8,noisy,"no persistence (k=1, δ=0.2)",36.33830180410924,37,
+8,noisy,"no margin (k=3, δ=0)",0.0,1,
+8,noisy,CostAmortized β=1,36.33830180410924,37,
+8,noisy,CostAmortized β=0,36.33830180410924,37,
+8,noisy,CostAmortized β=8,0.0,1,
+8,noisy,APSC,10.057542367930616,5,
+8,noisy,"APSC, no cost model",10.057542367930616,5,
+8,noisy_drift,"Sustained (k=3, δ=0.2)",9.052266956074618,3,5.0
+8,noisy_drift,"no persistence (k=1, δ=0.2)",32.520374754040084,27,1.0
+8,noisy_drift,"no margin (k=3, δ=0)",9.052266956074618,3,5.0
+8,noisy_drift,CostAmortized β=1,32.520374754040084,27,1.0
+8,noisy_drift,CostAmortized β=0,32.520374754040084,27,1.0
+8,noisy_drift,CostAmortized β=8,15.822484357996158,3,7.0
+8,noisy_drift,APSC,20.857150724158856,7,5.0
+8,noisy_drift,"APSC, no cost model",20.857150724158856,7,5.0
+8,noisy_drift_L3,"Sustained (k=3, δ=0.2)",26.427601807011627,11,3.0
+8,noisy_drift_L3,"no persistence (k=1, δ=0.2)",2.079617317288318,15,1.0
+8,noisy_drift_L3,"no margin (k=3, δ=0)",26.427601807011627,11,3.0
+8,noisy_drift_L3,CostAmortized β=1,2.079617317288318,15,1.0
+8,noisy_drift_L3,CostAmortized β=0,2.079617317288318,15,1.0
+8,noisy_drift_L3,CostAmortized β=8,6.53291636523714,3,15.0
+8,noisy_drift_L3,APSC,5.417162425070821,15,1.0
+8,noisy_drift_L3,"APSC, no cost model",17.825012293700084,7,14.0
+8,noisy_drift_L4,"Sustained (k=3, δ=0.2)",21.647107059927116,11,3.0
+8,noisy_drift_L4,"no persistence (k=1, δ=0.2)",-9.68056362867744,11,1.0
+8,noisy_drift_L4,"no margin (k=3, δ=0)",21.647107059927116,11,3.0
+8,noisy_drift_L4,CostAmortized β=1,-9.68056362867744,11,1.0
+8,noisy_drift_L4,CostAmortized β=0,-9.68056362867744,11,1.0
+8,noisy_drift_L4,CostAmortized β=8,38.226596099624864,9,5.0
+8,noisy_drift_L4,APSC,-4.951636750540267,11,1.0
+8,noisy_drift_L4,"APSC, no cost model",24.317627420601905,7,5.0
+8,noisy_drift_L5,"Sustained (k=3, δ=0.2)",11.917696550444724,11,1.0
+8,noisy_drift_L5,"no persistence (k=1, δ=0.2)",-16.742818908633627,11,0.0
+8,noisy_drift_L5,"no margin (k=3, δ=0)",11.917696550444724,11,1.0
+8,noisy_drift_L5,CostAmortized β=1,-16.742818908633627,11,0.0
+8,noisy_drift_L5,CostAmortized β=0,-16.742818908633627,11,0.0
+8,noisy_drift_L5,CostAmortized β=8,26.01929393859317,11,3.0
+8,noisy_drift_L5,APSC,-12.801844721800904,11,0.0
+8,noisy_drift_L5,"APSC, no cost model",15.047019552388075,5,4.0
+9,abrupt,"Sustained (k=3, δ=0.2)",20.883170567944575,3,3.0
+9,abrupt,"no persistence (k=1, δ=0.2)",7.0498935954659725,3,1.0
+9,abrupt,"no margin (k=3, δ=0)",20.883170567944575,3,3.0
+9,abrupt,CostAmortized β=1,7.0498935954659725,3,1.0
+9,abrupt,CostAmortized β=0,7.0498935954659725,3,1.0
+9,abrupt,CostAmortized β=8,20.883170567944575,3,3.0
+9,abrupt,APSC,13.907775262549738,3,2.0
+9,abrupt,"APSC, no cost model",13.907775262549738,3,2.0
+9,gradual,"Sustained (k=3, δ=0.2)",16.07457211984993,3,5.0
+9,gradual,"no persistence (k=1, δ=0.2)",6.847666404119734,3,3.0
+9,gradual,"no margin (k=3, δ=0)",11.942565765335056,3,4.0
+9,gradual,CostAmortized β=1,0.0,3,0.0
+9,gradual,CostAmortized β=0,3.1734184901109463,7,0.0
+9,gradual,CostAmortized β=8,11.942565765335056,3,4.0
+9,gradual,APSC,6.847666404119734,3,3.0
+9,gradual,"APSC, no cost model",6.847666404119734,3,3.0
+9,noisy,"Sustained (k=3, δ=0.2)",0.0,1,
+9,noisy,"no persistence (k=1, δ=0.2)",26.02087991432709,29,
+9,noisy,"no margin (k=3, δ=0)",0.0,1,
+9,noisy,CostAmortized β=1,26.02087991432709,29,
+9,noisy,CostAmortized β=0,26.02087991432709,29,
+9,noisy,CostAmortized β=8,0.0,1,
+9,noisy,APSC,13.961984986507293,5,
+9,noisy,"APSC, no cost model",13.961984986507293,5,
+9,noisy_drift,"Sustained (k=3, δ=0.2)",15.980471313729172,3,3.0
+9,noisy_drift,"no persistence (k=1, δ=0.2)",33.60770098840567,23,1.0
+9,noisy_drift,"no margin (k=3, δ=0)",15.980471313729172,3,3.0
+9,noisy_drift,CostAmortized β=1,33.60770098840567,23,1.0
+9,noisy_drift,CostAmortized β=0,33.60770098840567,23,1.0
+9,noisy_drift,CostAmortized β=8,15.980471313729172,3,3.0
+9,noisy_drift,APSC,39.75601011358203,11,3.0
+9,noisy_drift,"APSC, no cost model",31.750114464276646,7,3.0
+9,noisy_drift_L3,"Sustained (k=3, δ=0.2)",24.100531469773646,11,0.0
+9,noisy_drift_L3,"no persistence (k=1, δ=0.2)",-16.376240680523647,13,0.0
+9,noisy_drift_L3,"no margin (k=3, δ=0)",24.100531469773646,11,0.0
+9,noisy_drift_L3,CostAmortized β=1,-16.376240680523647,13,0.0
+9,noisy_drift_L3,CostAmortized β=0,-16.376240680523647,13,0.0
+9,noisy_drift_L3,CostAmortized β=8,24.100531469773646,11,0.0
+9,noisy_drift_L3,APSC,-11.292268286750684,13,0.0
+9,noisy_drift_L3,"APSC, no cost model",10.612679000739277,7,1.0
+9,noisy_drift_L4,"Sustained (k=3, δ=0.2)",27.717983992768282,11,1.0
+9,noisy_drift_L4,"no persistence (k=1, δ=0.2)",-9.992451092591281,11,0.0
+9,noisy_drift_L4,"no margin (k=3, δ=0)",27.717983992768282,11,1.0
+9,noisy_drift_L4,CostAmortized β=1,-9.992451092591281,11,0.0
+9,noisy_drift_L4,CostAmortized β=0,-9.992451092591281,11,0.0
+9,noisy_drift_L4,CostAmortized β=8,33.316194512480756,11,1.0
+9,noisy_drift_L4,APSC,-7.143574964803001,11,0.0
+9,noisy_drift_L4,"APSC, no cost model",19.097527255502,5,3.0
+9,noisy_drift_L5,"Sustained (k=3, δ=0.2)",-1.9991831975602947,7,0.0
+9,noisy_drift_L5,"no persistence (k=1, δ=0.2)",-23.34201512663432,7,0.0
+9,noisy_drift_L5,"no margin (k=3, δ=0)",-1.9991831975602947,7,0.0
+9,noisy_drift_L5,CostAmortized β=1,-23.34201512663432,7,0.0
+9,noisy_drift_L5,CostAmortized β=0,-23.34201512663432,7,0.0
+9,noisy_drift_L5,CostAmortized β=8,0.7136789920239694,7,0.0
+9,noisy_drift_L5,APSC,-20.467868862890505,7,0.0
+9,noisy_drift_L5,"APSC, no cost model",11.347922103999707,5,1.0

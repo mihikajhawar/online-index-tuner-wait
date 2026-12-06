@@ -1,0 +1,7 @@
+{
+ "runs": 420,
+ "pearson_r": 0.9147,
+ "mean_abs_pct_error": 12.36,
+ "mean_pct_error": -3.51,
+ "sign_agreement_sustained_vs_immediate": "58/60"
+}

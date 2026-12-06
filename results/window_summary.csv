@@ -1,0 +1,73 @@
+workload,W,method,pct,churn
+abrupt,10,APSC,3.8713903601054405,3.0
+abrupt,10,CostAmortized(b=1.0),3.3110296197055695,3.0
+abrupt,10,Immediate,9.503937130028264,5.4
+abrupt,10,Replay learner,10.261678107968327,3.0
+abrupt,10,"Sustained(k=3,d=0.2)",2.8674578377266196,3.0
+abrupt,10,WFA (WFIT core),16.60066385018672,3.0
+abrupt,50,APSC,8.046261458822318,3.0
+abrupt,50,CostAmortized(b=1.0),0.6229470682653604,3.0
+abrupt,50,Immediate,1.5842702889550941,3.0
+abrupt,50,Replay learner,3.957136022318193,3.0
+abrupt,50,"Sustained(k=3,d=0.2)",11.136860156620404,3.0
+abrupt,50,WFA (WFIT core),5.067344427186451,3.0
+abrupt,100,APSC,21.73570841697368,3.0
+abrupt,100,CostAmortized(b=1.0),14.008652940486126,3.0
+abrupt,100,Immediate,8.135535063213043,3.0
+abrupt,100,Replay learner,21.816002531832158,3.0
+abrupt,100,"Sustained(k=3,d=0.2)",24.578833291065273,3.0
+abrupt,100,WFA (WFIT core),7.623758703861805,3.0
+noisy,10,APSC,-0.990678893886674,33.8
+noisy,10,CostAmortized(b=1.0),8.766229844714918,33.0
+noisy,10,Immediate,-2.979514442333717,34.6
+noisy,10,Replay learner,6.758986055328153,31.0
+noisy,10,"Sustained(k=3,d=0.2)",15.163953671051093,33.0
+noisy,10,WFA (WFIT core),25.934115832198973,31.0
+noisy,50,APSC,13.845853727228988,4.6
+noisy,50,CostAmortized(b=1.0),37.52341374825759,32.2
+noisy,50,Immediate,38.903120674051856,32.2
+noisy,50,Replay learner,8.271960967437517,3.4
+noisy,50,"Sustained(k=3,d=0.2)",1.790926299309603,1.0
+noisy,50,WFA (WFIT core),38.7136184288057,29.0
+noisy,100,APSC,1.1339374903502275,3.0
+noisy,100,CostAmortized(b=1.0),14.632414170819334,10.6
+noisy,100,Immediate,15.743660362622677,13.8
+noisy,100,Replay learner,-1.716768910133466,1.0
+noisy,100,"Sustained(k=3,d=0.2)",0.13219123561238694,1.0
+noisy,100,WFA (WFIT core),6.126562434152835,6.6
+noisy_drift,10,APSC,-0.1360110480496445,36.6
+noisy_drift,10,CostAmortized(b=1.0),14.15745336307587,36.6
+noisy_drift,10,Immediate,-0.8436413952082544,38.6
+noisy_drift,10,Replay learner,3.392475896799536,37.8
+noisy_drift,10,"Sustained(k=3,d=0.2)",14.848001042142537,35.8
+noisy_drift,10,WFA (WFIT core),27.700491344288462,31.8
+noisy_drift,50,APSC,21.99585515887456,11.0
+noisy_drift,50,CostAmortized(b=1.0),35.49360678847088,35.8
+noisy_drift,50,Immediate,35.48329545238015,35.8
+noisy_drift,50,Replay learner,22.915473307792176,4.6
+noisy_drift,50,"Sustained(k=3,d=0.2)",5.224382335680045,3.0
+noisy_drift,50,WFA (WFIT core),30.456969344251974,32.2
+noisy_drift,100,APSC,16.296960346504342,4.2
+noisy_drift,100,CostAmortized(b=1.0),24.541611276080527,13.0
+noisy_drift,100,Immediate,25.856019677548716,18.2
+noisy_drift,100,Replay learner,21.16232128035262,4.2
+noisy_drift,100,"Sustained(k=3,d=0.2)",26.063969511949125,1.8
+noisy_drift,100,WFA (WFIT core),19.65092033318602,9.0
+noisy_drift_L3,10,APSC,-14.55904109971792,15.4
+noisy_drift_L3,10,CostAmortized(b=1.0),-11.780999942231983,15.4
+noisy_drift_L3,10,Immediate,-20.32789424752098,16.2
+noisy_drift_L3,10,Replay learner,-14.0813911435536,16.2
+noisy_drift_L3,10,"Sustained(k=3,d=0.2)",-8.7348601081409,15.4
+noisy_drift_L3,10,WFA (WFIT core),5.072507391220379,14.2
+noisy_drift_L3,50,APSC,-5.34758721688892,14.2
+noisy_drift_L3,50,CostAmortized(b=1.0),-9.561464937924528,14.2
+noisy_drift_L3,50,Immediate,-7.102312567066877,14.2
+noisy_drift_L3,50,Replay learner,-2.9848996664908456,13.8
+noisy_drift_L3,50,"Sustained(k=3,d=0.2)",27.535643821225715,12.2
+noisy_drift_L3,50,WFA (WFIT core),-3.6475936058348983,13.4
+noisy_drift_L3,100,APSC,8.064985055357567,4.2
+noisy_drift_L3,100,CostAmortized(b=1.0),15.560995946357234,12.6
+noisy_drift_L3,100,Immediate,16.91534751642695,13.4
+noisy_drift_L3,100,Replay learner,20.012379947384893,6.2
+noisy_drift_L3,100,"Sustained(k=3,d=0.2)",19.754241636100193,3.0
+noisy_drift_L3,100,WFA (WFIT core),18.860567016622213,12.6

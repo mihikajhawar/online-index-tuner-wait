@@ -1,0 +1,25 @@
+analyze,index,template,plan,uses_own_index,full_scan
+False,none,dept,SCAN student,False,True
+False,none,cgpa,SCAN student,False,True
+False,none,att,SCAN student,False,True
+False,idx_dept,dept,SEARCH student USING INDEX idx_dept (department=?),True,False
+False,idx_dept,cgpa,SCAN student,False,True
+False,idx_dept,att,SCAN student,False,True
+False,idx_cgpa,dept,SCAN student,False,True
+False,idx_cgpa,cgpa,SEARCH student USING INDEX idx_cgpa (cgpa>? AND cgpa<?),True,False
+False,idx_cgpa,att,SCAN student,False,True
+False,idx_att,dept,SCAN student,False,True
+False,idx_att,cgpa,SCAN student,False,True
+False,idx_att,att,SEARCH student USING INDEX idx_att (attendance>? AND attendance<?),True,False
+True,none,dept,SCAN student,False,True
+True,none,cgpa,SCAN student,False,True
+True,none,att,SCAN student,False,True
+True,idx_dept,dept,SEARCH student USING INDEX idx_dept (department=?),True,False
+True,idx_dept,cgpa,SCAN student,False,True
+True,idx_dept,att,SCAN student,False,True
+True,idx_cgpa,dept,SCAN student,False,True
+True,idx_cgpa,cgpa,SEARCH student USING INDEX idx_cgpa (cgpa>? AND cgpa<?),True,False
+True,idx_cgpa,att,SCAN student,False,True
+True,idx_att,dept,SCAN student,False,True
+True,idx_att,cgpa,SCAN student,False,True
+True,idx_att,att,SEARCH student USING INDEX idx_att (attendance>? AND attendance<?),True,False
